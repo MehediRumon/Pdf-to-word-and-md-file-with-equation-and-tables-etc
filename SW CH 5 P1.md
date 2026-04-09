@@ -1,2658 +1,1160 @@
----
+# SW CH 5 P1
 
-<!-- Page 1 -->
-
-د ملاوعلا" علسإفاهير كك ملظ ور
-
-(36 MM) ‏بض‎ ١ ‏ناته هذا‎ bho ] © Worl © Won ® MOolm® ‏الوب‎ ©
-‏مالس رعات ريصن‎ WAY) ‏هزئظ عتطلالك رجعلاته‎ fleloby | ‏دارثه‎ Bode bella Ite Qe ‏تكش تملع‎
-jis debi ‏علس خلسم هاسع‎ [Bebhid ‏ملعللض‎ heb Shifts ‏لمشنع‎ Made B21 ‏طْزيعا © اهنا‎ Bootie ‘Il!
-‏نر‎ mabe ‏هاطلئاط‎ Bibb) Qleei> foley ‏قالزنا ثاتملها حرها إج«رجماااماتن‎ | Wide ‏عادلظاقلثملة‎ 5 wiles
-
-“Ol BOS BRI! Bale BC 8 ‏؟؟‎ Win lads ‏حاتها اماك يع‎ BD bB Ye. tiginie I
-7 BEX © ay © iat oie ‏ملاهلاظ‎ a ‏ملظ‎ HOR RQ Kinin “8
-
-> زط ةنانا دتملا- جلما هلا للش علدس ايزا ‎ele}‏ | © عبرو ” , © عضرلا
-‎Inge] —dicln Bilas ٠‏ عأ “سينا بج بج ‎OF | Blea)‏ ,3113663 لالع ‎beh)‏ هلها ‎URED IR)‏ خخ مظع ,6(
-‎Kbit ‘kin © iy inde in © ee ee ٠‏ 0
-‎ells‏ «اللهلعا . © مفائعة :
-‎bitabyalme 5‏ متتل ‎Lefts —LebIb Blabih en‏ مالمزلفاة ‎Bam ® Sree careers‏
-* اياك ‎Be IIcriede delaliielle‏ رجها انا ‎lab‏ قا علعززهازج هعرعائط | 8 ‎Seodle BUIIAliepin bid)‏ حاطب ريهظ «لد«نلتهاءك ‎pM} leadle‏
-‎٠‏ علسماشير حتصا- عالسازهات زجعزاتعلظ مله اما | © !هلا © الهلا © لوط © ؟لردي م
-هزعا 8 $94 عامل ‎Qld) Bab} Yh Bilin Dipl‏ علزعظ؛
-)( عنتعلررههاما 7 © ‎sblailtelle “IH! © : pole‏ & علاط رهط ‎b|tee>‏ ضرءا ‎2b}‏
-‏)@ علسلطزس هاما © سسكا ‎٠‏ !1 علإطتطظ هللفظمر ه لعشا رجرعش ‎Oke}‏
-‏طعا : ش : ‎hI“!‏ ودمالع 8 تطرواظ ‎Bile bls‏
-‎Beal “O‏ عاطاط ‎“A | Buea blalielle Lb? [gal Bip Lebel)‏ علج هناما ‎waldo‏ حودظا- لضم ‎AA, le‏
-‎lablelora‏ مختظتهها' ‎ABMs tte‏ علعلاتها ‎dels © [86 lb? lets] ١ Dole taal lela Mel)‏ تجاه @ ‎Bigzlblie‏ 0
-‎Waa) b> | be‏ إتفطا علاليها «لعنها ‎Hebd) © lbh BleDead| sblalitelic iebiy‏ © «اعا تلط هقللج . . © ‎Rapa‏
-‎Dale dupe‏ <لتقناءا ‎[Ged biel [coke yee © lala “D> BD‏ ظا ‎A inle ,220101305, “| ٠‏ «إطوما ‎keh] U6) WED‏ 4/
-‎(pliallals?‏ هعلاط لطنطا علازعانا «تعما هن عاهدلئا زط ‎“Lets‏ تهداتما. © ‎SIDIIb feolalirie‏ إطواظ ‎Pialle —BIS‏ طزجوتضاط ‎(29h)‏
-
-١ Unde?) OBIS ‏علملزماضع اله جلمالتطاط‎ © | ______ ol B29 BEAD Bale 8 9 O AIP ‏هيز هع ملتفا‎ Eby
-
-| peblb led | eid mols 0 ‏ز ز‎ in [1 ‏ال‎
-
-* ‏لشظ يت 0 © دشيو‎ © | omnoner eat oe gis ‏تق‎ :
-«2 bela : i J J = ‏ها‎ 5
-
-طعا 9 ‎Bag‏ علعه| ‎Del‏ ملظو ‎faa‏ سس ميد 2 05 طهة واه ‎High Fast ike‏
-
-1 ‏علسلطزه هلط‎ [aie ‏تطازمات ومط‎ Bedlam ‏علباماهترزع‎ © © !!8!!4 © matr® twa: © tar ©
-| Bole] Ber aby Gate le ‏هاملما للا‎ —BIb ‏هاء له عا هاتمز ركملا‎ © * dOe Qtek) Bars
-
-| pele) ‏مامفها اعمط‎ O-felea ‏علعازماضيز طتعل|- إطتءلط‎ ٠ ‏درهاظ‎ Dijin ‏ه‎ Daim ‏هاملماضلاة‎ “Hl
-
-5 0 «إتطهادلا ملمعزله- مإإكرف عازه رهط ‎١‏
-
-| tre JeYlalifle b) —spbela Bled |eab|-fo lin ٠ه‎
-
-مع راطا ‎laibse/ —ke TEL TTP Ty‏ تشلهر 66“ ,96( - هلعا 8 وها علمماليوه ‎Ota‏ هما ع د و
-
-: areas wana © | ale - Un) ogy wa Bleaatin ‏تسم رطف‎
-SIAC)  fodlaliele. © | 20D) ‏ها تاس نئي‎ —La2a ‏علسلهارسهام‎ ٠
-
-‎AI ٠.‏ جار ‎ig lle‏ بتي ‎{Bla yd, bIolng "2 ea‏ هواتكاظ ‎belied‏ سإلطالع تطإازاتعلا هتشلئطة
-
-‏* علطضي تملا ‎beta‏ علطاماضتوظ هقط هلا ‎bb Yale ij]‏
-
-‎Usdllad|in Bedbipblelie DAF) ‏عليك.‎ —Lale ‏7مراشيزالهة كلما‎ *
-| lied} ‏هالفظا © طتسرهرها مااع‎
-BhueB julie ‏عاعاضإعلظه‎ MHuibbiste ‏نتملا‎ Dito? ‏ملسادله هنامز‎ ٠
-ai LA “ei Ble RIS ٠
-- 10h Bog ‏علبلا 2 5.9 علططا تائئلظ‎ Yala) ‏هفرع‎ Bar) | ‏ماما‎ cola lft ‏زطثالتفا-‎ [edie a ‏كوو‎ ٠
-| ‏دنئصطا- (سامالئاكا © عاءإظلئاا‎ lade de BL lel lel © : ; 0 1
-١ gidte) Pre ‏طامل‎ pill ‏ما هعلاط‎ iA Holla llediej ‏جاعم ستيه‎ 9 ee Paid ae ms
-Wie Gog vel dlallielle ‏أظظ مايا يليه علائما-‎ Ieddalile” 9 #)-
-Pd ‏إعائمطها‎ deeb, bln ‏علحلافازياهنايا © عاط‎ (ia) ‏سمييريه‎ 49
-‏عالعاإزهانة علاعلمسللهًا سللينا 2 .ماسإطقالا‎ —alele left, delolitelie 9 ‏0ن )( علس هاطاير‎ cb)
-| bye leliele ‏شملا ادها لدم إكلاء الها طلتطرة-‎ delle ‏علمالتملطا‎ & (ala) wos/ (bOI
-7 fp Ola ‏علسبا يو‎ 2.9 9 IB bully) ele} delgjilhc Lede? (site ‘lol@d ‏يوم"‎ ‘Iehllarg "6
-
-‏مسمس ميا مسو ا 7 و = ‎Semmens‏
-‏) (هله مالإاشافا ‎bhai 10 1 BOUND‏ مساو سه ‎i i‏
-‎i (2 j‏ الاهاائيا اج 4 تاهالا ‎native Und BOUL Bidaltle‏ | :اء] مالظ ‎Halts‏
-
-‏سه ‎Uplaliplelas (yi‏ وقلع الئل ا ‎pee Wan‏
-دقع ملمزبامزاكريا «لتسااهنا ا« ‎Gb‏ علاءلائاءا ‎yb Qe m‏ علملا( فيه هد ‎Waste YAS‏ رسال ‎LOA‏ 0
-5
-
-‎lallplelate‏ دراط ادرها
-
-‎“Flabby ‏مال رايا علئلاهامةع| اتاملها ماتلا ها‎ Bn
-
-‎39
-‎E
-‎S
-‎a
-
-‎<Syud
-
-‎a
 
 ---
 
-<!-- Page 2 -->
+## Page 1
 
-أك —
-
--© : Bab © 5007 @
-: ‏علعاثهلظا‎ 89 Bhs ©
-‏ختسطد تدده‎ tinier ‏شضالق‎
-‎, ‏هلع وتلتها هله! هملظ‎ Ble ‏هتما‎ GID ‏ؤثللايا‎ sdlaliieie ‘Oo
-© Ppileale Qu? ® prrleale Bid Gh)
-‏علمفائض‎ ial © Prileake hb ©
-‏جات '«تتدمم‎ Q0blIa ‏ثطزمط‎
-‏ملحتمتا‎ SIG OMI ١ MI |Iabbhe He} polasle ‏مالس زهاط‎ bois “ee
-6 QSralls Sainie )( Pleads ‏مللظفمازئلط‎ @
-lajb|plt diailtellc © ‏عاضيعط‎ dialitele ©
-‏تثائد! مهار‎ [Bee
-‏هماع :57 إتطلما‎ Balen bee) ‏هزه اهل ماحضااغ حانج‎ Budiehpyalkle “AE
-© LW ‏ملإططثطاظ‎ Astle ©
-[2b BidrIlls AloledIB le O
-[26> Bible GislokbIAs ©
-bibl KidIplle lala ©
-+ ‏(طتلواضطر‎ ord) ‏حلا‎ Bd
-dala 10)>) Shrke Blomdle Biedjenblialiele ‏هماه‎ \elPablialiele Waly) “be
-6 ١ +. ‏هتس‎ BLUME bebe © ٠
-٠ ‏جاجاتس‎ Biedhile dd! Biaalie Ble © -
-.  dothik Bude Besa ©
-ave bishlte ‏هلح ومارجظ عله ارتظ‎ ©
-aia ea: pace GAEIs Ginig (a “ae
-6 Seer hee See Sela (ots ©:
-: ١ ' ٠ ‏هلرولط ن«تك‎ Bigs ©
-HE ‏علعزماءم عاطتهظ ماسج‎ ©
-WIE ‏وإتههدااظ‎ dleliey @)
-"(te i Ge Bcd) W209 9, HBLabiM Sybille "De
-‏سه زجعن © رجهي‎ Baeyals 8 ٠
-00 _ bisa) ‏عراسي‎ "©
-‏هملكا تعرالماك ؤهما ند لسرلوة ضر‎ Bhrblaliele "8d
-. Heeb) oasis © blab] ‏عللسازواط‎ 9 ٠ bhi|eabjilele “Hk [Bb Msn Phas WLIO &. Mole ‏عله زهاك‎
-‏لنضبط‎ Blac © —-—-—leab ‏خذق-- علالمر هرا | © هلفط‎ Ueda OM} ‏زياف‎ ala Bp late dllle
-Meld talatts ‏زع‎ lide ‏مقعم عق‎ ypforr/ EBB BID ‏إجطهة إماظا‎
-
-Hie) ‏زططقلع‎ Bir ‏بض‎ ١ ROD ‏ملفلتعالطا‎ Hb) ‏علبالعاغط إططنا‎ 2, “OR a
-© Weesb{blatiete © feeble ©
-‏علعارطه ملام . : © علعإماضير‎ ©
-“(lalate ‏عمش ضام‎ lala) ‏طلا جلما‎
-
-ple fle Me 8 ‏مسا‎ ae ae le J aS
-
-Tle Bilal) il Blobia Blklo) RaW) Alpe Blebl.
-‘ | Bb ‏هاطيرهاطا‎ Werle S10 BOM Hel ‏تاطاماظ عله‎ | SAIL dOL ‏خنض|‎ lll ٠ |
-SEEN ‏اقباط و عط‎ ates ‏بطم ب عا‎ AR OY, hia [Alle gfe ide
-
-5 3 = : 5 5 its ١ = . 6 Peres ee ei sir 8 Se
-٠ -. ‏عللوظة‎ Qing Boney '  اهلطلطلط ‏(ماطروماد‎ BiB le- ‏كلإطاتطظ هاج‎ @
-DISS ‏علعلاجراما‎ Bb ‏إوزيفه‎ flake ‏هازوما‎ Ped “IH fbOS ‏هرهظ ه‎ BRI ©
-
-D226 Bied ‏علتفها‎ beDibeb|flei@ielle “lf
-IBD bade bIelbla ٠! palin ‏علإساهاغا‎ ©
-
-— ike 6 vga (gible) 2 (rt ‏فط نشم‎ Lalit) bl ‏علج هولتماظ هللتمالة؟‎ 0
-© ١ ‏مرصرسحىم © ملاضييره هملعا‎ © . 9 Wont © man ©
-lela © ‏علعبماضير‎ © ُ' Wat © Hat © |
-del Bldale) ‏نطلا‎ fla Bllabitdind ‏مالغ لعدلج‎ ARID ‏جواماتك‎ “DE able Ql) Bark}
-/* fb) kebhe/ ١ ‏علجاعلا انا‎ ١ way ab 7
-OYE Blaha Elba ‏هلها"‎ Bl sly Bitte gle ladle lad able
-wile Gale BRIDDA EI loeb) ‏عنتما عاط‎ BuIA BAIL ‏هلواط‎ lsat dBi 7+
-2014 BOD Bide Bab 56 5 DE Ae Adload Hil lab fo ‏حت‎ aka ytd] bd bic) ella sla asd 2
-Oe ‘slag © Liste ‏عاطا هاما‎ © |O Gliese © apa ©
-٠. ‏عاللهمله‎ © weal ‏علعازمازج هفاك © علساماضير © تا بج‎ ©
-[06 fale? ‏كلتل زهو إعائظ هالفظتواظ إججهةاهط <تمزتطهط رط فض‎ “BS Jajbelde) hb) Bem) bola ‏أ وااماتظ‎
-
-205 ‏م ٍْ ا‎ Peele Bllele) ١ uo in el at ‏معت‎
-
-رشقل جه #لطاما عفتفاة [منشل
-‎“gy‏ رهط زهاطا علاعا لهاك علمسرتطينا عناملا ‎Bode edhe DL) dela}‏ | ها
-
-‎i ee ee‏ لت
-| ورتقظ ‎INL [Malt BEI BAAD OytefPle. ted) jena)‏ طثقات< | هرفط
-‎aii i Lille BERE | “2]30g {‏
-‎fo‏ اد 1 7 ‎silane Jo sis ry aero‏
-' ملسا لماز ايلا | كلظ ‎sofdrouyeg ouiog,, — dite folie Blasio Gillin}‏
-‎lea 8. liable pie Of]‏ إشهتا ‎Wile HORE kala)‏
-‎bia) 9‏ حتوبتساكط © ‎Kala) ies)‏ 6
-‎Bin B)‏ ”عا ‎WE Re! © Biaeldifie‏
-‎bIeTal Jel loa‏ هلله زلجله تظاتهها! ‎fale]‏
-‎Baile, Sreleablialiele \eleabpaliele bio) “oy‏ عللعازهاك ‎BbIBAlin‏ '
-© هناما : © ‎"Jalil,‏ ©6
-اح © ‎ebb}‏ :
-‎So eee ee ae‏
-© هلظلد 2 . ‎balifie @ ٠‏
-‎“4g‏ ,420101305 بررتواظ جذمالج ‎KIS)‏ هلها )2 «اتعلتدة /تدينر
-‎wits ©‏ هتقاطاظ © ‎A asin‏ ©
-‎“ayalials) ki» © ; kepIG Lei ©‏
-‎bIcTa! lesb] Pam “bf‏ علعلزها زج هة ملت ديه[ ‎(uit8/ bb) ee‏
-لدع ‎Be sale‏ عالقا طليمهرهاءله ‎eps | bUBK> Bieri‏ |
-‎Benlmablialele Sli leabjaliele Bald} 4‏ ملحهاظ ‎Pn: Hid‏
-إههع لك ع ‎Bled‏ وورتماظ علعاهتقا |‘ ‎aoe‏
-‎Biededlaliele *b‏ هةإءاهرفاظ ‎laliille flelfiein —2I974 GIs‏
-‎Bieles Byedblalle “9‏ تعيزمات وها عسرمزهها ‎٠ ١‏
-هلتك علرجاته |
-
-‏ته م
-
-‎1!
-‎ae
-‎a
-‏و‎
-‎ie
-‎5
-‎F
-‎g
-‎3
-
-‎5 ae vt
-MEME 7
-
----
-
-<!-- Page 3 -->
-
-cave ‏ممم مم مومرو وروومومهو واومو ومو موصو مومه مالو وااو اسممممجووج م مسو طسوو سم اورم وزوز وفوا‎ same
-
-Babia ©
-Litabl-b paddle ©
-Malte WoT aii tain ada Bl ‏إجططتفاظ‎
-‎Mio) Ladle) ‏ناته‎ bile Mik] pbb] 9 lets dial) Bhi ‏هاتظ‎
-‎‘ ! ‏رطسزهطشاماتتظ طأ-لجهانا إجهلتءلع بلس هإئطط تاليا‎ Jola 46
-[gk ‏إزاساا الاق‎ ayy pun ‏نزت * ,لزلازراة مره‎ fo
-Apnyg ayy ‘MBojodoayjuy,, ‘MON AAI td JO MOT YL, ‏جرتد-‎
-‎hile Bhai Qithb) OO) Bid baka) leadl-k ‏«إتهدسل‎
-‎Mado) | ebb ‏هلسةزدم|‎ Wille ORS Leal | Meal dlolshin
-‏«لونتقواط‎ stalled) leet) ‏ها تطتطمط‎ % laos ple
-‏تطرهرتملهيهظ‎ kr © bub) bz ©
-0 Blelte Bb ® ‏”اليلما كدج تلط‎ ©
-‏علط‎ t
-‏تهنا‎ abla - iy Bade ‏علطا ه هلظ‎ Ueda bloat
-© . ٠ ‏عشاراطن‎ © babies ©
-ee beabipiie © bipabilaltte ©
-4 Zt i ‏حاط‎ bbe Bei :
-2200 ® BLED YE ©
-Hg i ® Bllelotte) in) ‏تملعما‎ ©
-: fetta] ‏تدغ‎ isla BleDleab|-be
-| flela ‏هلاككادز إطتشلطاماع‎
-Pee - ‏قل‎ a tis ‏مح‎ dbjlok ‏علساطاتها‎ flere "6
-Af | ‏علاهمة رهط ١ل -رههةرتماظ هفسا‎
-٠١ ‏«تلفط‎ Bian 9 iby sae Blas 5
-: | ‏مارج هوام‎
-: ejb ‏حرط‎ Isla Hy ‏ونها‎ eae 5 eile ‏ته‎ 2
-... | ٠ ١1 ‏الفط‎ bj) ‏هته‎ Uedlledin ‏إوائثا‎ lb} Ole ‏لاتحت يطلا‎ 8
-: ee ‏ا و‎ eS ee ae 5 /
-9
-
-#
-
-"bo
-
-* ١ elimi —pla diate ‏".رهاظ‎
-‎. | BlaRa) by ‏عجرم علط - ع‎ ١
-
-beleabl-be 8 ‏علعلاماضير‎ 4
-
-wal © ual ©
-
-© لوا ©كلاة» 16
-
-fi hh sR SH RD Hn ‘oa
-' | ‏هلظ‎ Jot olan, ‏شي‎
-‎٠5 ‏عسلتع مالعا‎ me mie inane ‏هقر‎ aie aba
-“W1@QYo dlalticike “plete ‏علسازهاك‎ ‘|2/eleblaltele
-Se ee Ee ‏يدان ماده بعالك‎
-i be) Bitte ‏ختمائط‎
-‏سو أو جلت ا لسو وي‎
-6 !!! ‏“!اج‎ © mat © walt © tat ©
-, ‏عالدة‎ Qed) Bark
-
-mW
-wamkeia 1 ٠
-‏وإإملهإططاظ‎ . 7
-‏لتظتد- (شهصة‎
-pleske Gils ple ‏ستل امارج ماك‎ ‘OR Bledelte) ‏عالتقا‎
-‎© wort © Hat © ‏!انلا‎ © w#ar®
-
-68
-
-دنه ‎Sige‏ خبج اهرهظ ‎Wit‏ و لايجا ‎Bde‏ لقا سم
-‎ant [١‏
-
-مفموم ممه سمه ممه وم مومهم من عه رموه جم مم هه وطممصفر حقة اطول اط فوم ألا موا لوطاو امتع موصو روه اموه ووو لاومو وو
-
-١ iil ied MAEM EEE Pe Lin EG
-rey sin 0d whatnot Bin Jesh ‏سا ع شاه لحان العامة‎
-
-‎bveevantvansasasasstogotcasevessesveeensedsesve‏ وو عمساو روسو ول ع ووو لوو ولوق ووو بعس اوري
-
-‎5 te é
-
-‎"88
-
-‎blaine *‏ علطعطلا ‎Blok Wille‏ ملمطزع ‎Bib [ta‏ (ضساة
-
-‎Bbbnp| ©
-Phe ludle ‏علعازهاهه الام هازجرهوظ‎ Bi ‏عكر‎ bby bib) *
-
-‎‘og
-
-‎ssvessecenrseonnvanncnneannavsehaccanssasiecrarssqusyusysnassueesnqvorsnsnnsnnisosnegedeussongssets epeonensdnenessnsyoqveseseven
-
-‎Woar® wor®
-
-‎Idd ghle diel Bar}
-be at ‏طوف‎ ma bg
-Bib hisb] ‏(عطاملونظ‎ blade ‏تلا‎ BHA!
-‏يجهلييا‎ OG) BeBIRS ‏عالعزوزه‎ BoE Bag“
-
-‎0 We wl © 1 Wan ©
-
-‎Bb dela,  '‏ رجهلا ‎Balle‏ علثها ‎Solille‏ حثملا ]8009 فم
-
-‏)© علعيفاغيره مسلمرمسلطا © مرجع © علسلهاظضير م
-‎٠ ٠١ bpabi-b opolalele ©‏ ©) حلمازقا لجف ه ع-رههنا
-
-‎AE ‏سودي ا‎ "8
-is ٠2 | BO ‏هيفس‎
-
-‎“plale diel‏ ملطلطلغيقاتها'. هدهل هانا؟ د عع وض
-كله تهنا ‎BH/a|b/end)‏ عماس هدك | ‎polbie Bibb)  ةيعط Bo)‏
-.| كامترباتك ‎ls - BIBI IS‏ شع ' ‎bila‏ لعتعلته ‎Rb‏ ه ‎Bley‏ عالسارماد
-‎Bledel‏ كلإجاتط ‎lale{b) Blab}‏ 8 ملمجزه ‎LB WUE, fodifleedbistie‏
-‎BURDIClle‏ فلس :عتهلا علاط هنإناظ ‎Wed GUalts GM lle Bald]‏
-‎“badiadle) bial letllin‏ ملاعالجهنا. ‎Lhe Hk)‏ <مارهها | ‎Bedi‏
-‎Blade}‏ جؤام اخ له لتقا ‎"HOU Bog BHI Bele 48 8 8 Yb‏
-
-‎mat © Mal © + Lal ©
-OO ge quis nag
-
-‎a We‏ ا ل د
-
-‎. bill © pia lal WE
-
-‎Aaa) — dao Bb We ‏اظيا‎ Gels
-‘AB.
-
-‎0 ‏اله !ا‎ 1 © . “nan © © » WoL ®
-
-‎ts ni petra nt ames
-
-‎aa Be ica nam ang :
-
-‎0 tant © wear © 2: ‏كله‎ © ©
-
-‎cy
-
-‎٠7‏ © عات وسييض ‎uo‏ يتم
-
-‏© خلإكاتطظ مللفظها ‎BlodRH2D|‏ هامس
-‎Meda Bk he? kau]‏
-
-‎8
-
-‎‘Wala fale ©( "  ةءاطاطلع‎ Mette ©
-
-‎kalo ©
-beets uae gust ‏سد‎
-‎١ Mean © spss ©
-hedlaile © . bleablialile ©
-| (site) ‏تيون‎ Bbb| ‏ومإتطائيا‎ Lela ‏«امضوط هلظ‎
-‏مان‎ Se NS
-balbia : © ‏نل -رإجهادا‎ ©
-‏عل رهط ري‎ endo © ‏أ -لجهعبطا‎ ex) ©
-7 aie hue aun ٠ ‏رطالا‎ Node Bud
-Baia © | Bepta ©
-lina)-b ‏ما رهام © علامطرجث‎ Sau) ©
-fea] died) ‏هلإئمالف!‎
-
-‎*eapi te lb bb) Hale) bible ‏ه ملاهط رع‎ dalle Baal,”
-
-‏9 5
-وللتقلغ! ‎ferblaliele‏ هزعا ملع ‎mt‏ «عورطء|-ظلطها نم
-
----
-
-<!-- Page 4 -->
-
+১৬৪
+| পাঞ্চেরী সমাভাকর্ণ প্রথম পর প্র একাদণ-দাদশ ৫৫
+২০৬টি বয়ুনির্বাচনি crear শর ৭১টি সাধারণ জ ২০টি ag সগার্ঠিসূচক m ১৮টি fen তগ্যঠিতিক & D>
+eit a as Ia জজ ৬৮টি অনুশীলনী a ৩০টি অধ্যায়ভিতিক acum Pepe
+rocker conkcenc ae এখানে এইচ এপি পরীক্ষার পরগ্োতর দেওয়া ভয়েছে। এগুলোর মাদাথে
+© ০১ ১/০৯০১১ Dn রর উপমোণ সরকার পানে
+Rg remarry শি... সর ক প্র SAAR 86৪
+HIGH? (সকল (কা? 48/ ৫ ৬ ge pit কনা scatter 4
+কে) chats বে) সমাজাকর্ম | পরিকর দা পাদ বররন এ
+৯ phi fae CH সমাজবিজ্ঞান ৪ অংশের পে করে। orion
+ও উতর সম্পর্কিত আরও তথ্য errr * “সমাজকর্ম গুরুতপূর্ণ চুমিকা রাপে_ সামাজিক পরিবর্তনের wy
+ag কোল্প্ু করে গড়ে ওঠ গানবঞ্জানের বিশেষ শাখা_ 2 ate er সাথে পারে নিতে । ০
+NS Tm IS He Rey Pe Sr Sea 2
+> aged el Hee দিয়োছেন-_ অধ্যাপক এল নর eh দেখ বং ও ene BoA সাও a7 |
+* অর্থনীতিকে semen বিজ্ঞান বলেছেন- অধ্যাপক এডাম সি চারার. A নার, সার
+». শব্দগত আর্থে ANG ছলো-_ নগররাষ্ট্রে বসবাসরত মাগরিকদ্র [| ১2৮45 |.” seed mate nee
+আচরণ ও কার্যাবলি সার্োন্ত বিজ্ঞান। pol পুরুষের ইতিহাস, সমস্যা সমাধানে Parr
+*  পৌরনীতির মুল লক্ষা_ রাষ্ট্র বেন্টরীড়ত মানবর্জীবনের আলোচনা ৮৪৮15184581 পদ্ধতি প্রয়োগ করে।
+; করা। Gi) Oe 0) ee
+৬ sree গেলা ছিলে etre উহ. উনিপ শতকের (1) আলোচ্য বিষয় মানুষ _ 1 (11) আলোচ্য বিষয় A]
+Crees | $
+*  সমাজাকর্মের _ সমাজে া » : ITH TE ১8/
 1
-
-ٍ ae gates man © [@ + ‏تسريه مسطريسف‎ © ane 8
-Backs a A! Weal ® ‏ماه هط‎ ® 5
-Agence te ‏علروطة‎ Geli? Ban} Pepin nd er renee ee 1
-
-Meal Ble MO. lites © adi ©
-
-5 ‏مإإهرسيسلما‎ © polark ©.
-
-000 ‏ا‎ Wallin Butlelle BIB? “AD
-© ae bywabjale @
-ae Melle © Gigpia © '
-
-(Nee i a ‏رشا‎ kid 8 ae eg Ba 7)
-e kage © , . bee ©
-pblaltic © alesis) ©
-
-Bie ‏إبزتتا هلائمالكهاا‎ lole|fele & ‏هل زيلضرظ" خورطز‎ BbIB|elle “AD
-6 .: BORE Blin di © Boia kia @
-‏ع هن تمتروتيط‎ © : Bicdlaty bla ©
-0 ' ١ ‏/ودي‎ di ‏وله‎ - Bible) Ba.
-Bb Usa ‏ذ ملا‎ Se ‏عاتم هله عضا جنا‎ BE, ‘DD
-9 3 ‏عصيزه'‎ © . 2 ٠ ‏عل رهسن‎ @
-oo diab © wjeapiiatle ©
-(Alt tala ‏تإفاضع‎ litte] ٠
-+ Upfabla ‏هلط‎ Sy lb) Bldiyblalle pl IRIS lia ‏علعماظ‎
-‏تالدع‎ Whip lobia ‏هلئاه‎ ladle ‏طط 5 علعليدظ‎ “Gib ‏علعالاةاه‎ “8D
-© Saale © Palle] - 9
-511 Sa © ddd ' ©
-Cn  ”هاعط[ ‏علعزإظظر ه كلتل إإجهةاتماا علمماط تطعلطة‎ “OD
-uo |© 22 ٠ ‏ظلتلجهس‎ © ٠ ‏علتايجهساض‎ @
-‏ا‎ “nib © 7 ‏علعرماضتز‎ ©
-‏مل خط لا يعر‎ a Banc My hdd ‏و اط‎
-eo... . ' fpeblaitele- © Ae? ®
-
-nog) Baba BomdIe Slats 46
-
-© مسفريسبييا © تسرجسع
-‎dlalthia “bM‏ ملاتهط ‎bb)‏ فاط ‎Ajplea)‏ :
-‎bIIly GBD lib [sb Dajp}btn‏ | /بالصفيع ‎ale Sse‏
-لعففايا ‎le) Berle‏ يلها ‎ee BLO Ble & bli lo} Bam‏
-‎Sbb bled‏ ماضهاما ‎dlee|he‏ تلو زهت إهتهاظ ‎Qe) JaleliS|,‏ هتملك ‎١‏ ا ‎aS,‏
-‎[eleae) MIR} |‏ لعتلئط ‎OOble‏ إعرنا ‎SUBIC‏ صما ‎BIRD Be]‏ ماقاسر
-‎bP) | -‏ هلظله| له ظهز ‎Dolfin [Biddle lady Blader’ | Bah [Bb dale‏
-‎tas BP Hoel Bia.) HA bah Ll as‏
-‎YbIF [Als gira Barb}‏ هط 8 49 ‎BOQ BUDp Babe‏ مارة:
-‎mart ® : “Mat 09 —‏ : ]>
-‎tal ©‏ ا - © ‎mar‏
-
-‎Behl |!‏ د ‎beara A‏ اق
-‎justia) —wDg ts Bone) BOYLE “AA.‏ |
-‎Mart ®. ١ Mat @ —‏ 1 © .
-‎coats “wal ® 7 2 Hab @-.‏
-
-‏: تفش
-
-‎=>) ae i ‏عالت علطملا‎ Bpdbtatle Yip alee 8 ‏تملا اله‎ as
-Mart © oo Met ®
-Mal® .°. - HOT ©
-
-‎"apa ‏مرق‎ igo iam tg bet ld sh x)
-O00 bleed) Bige © bab) BL 09 <
-5 - 7+ ‏يرجهلا‎ BRIM © fa Bin ©
-a ae nk 9 ‏حاط ان عط‎ DUGG BaD 801003453, “oD
-
-‎| Re ‏حفر‎ Catto be} Lente pbs
-‏ملهلماظ طعي‎ ‘rbj ‏هت زوعلناتظ‎ oy \Boyoyatsy josouay fo .
-MOMOY Y, ‏عللاها علط الماك‎ 500 | I lobby tee] ‏تطعا‎ led
-‏إطضلعا‎ Tale} ‏هلفقم"‎ Yall eke | ‏إ«تعلته إوزهى تضم‎ bleadf
-' BLIBGI bhi SislsabiisTe Meg pj lad ‏خاصزطط‎ bite 7
-© , | bled) ‏8ل هل الههاطا © علفاساهه‎
-5 leak) ‏سروك‎ © ٠ ., lead Blas aia ©
-: fai89f BhetS Ie
-"98
-
-‏عل العلتعاظ ‎١ Olo|islela‏
-‎—°A‏ علطلهاضي ملطاثاظ يلها ‎Lal‏ عنه- ‎allyl)‏ 6
-علمراعلها دنهلا ‎Lelie‏ مطل ‎Yala‏ |
-خا ‎[lea‏ بي هك مضه |
-تملا مارت ‎le ODEs‏ ماله ‎ious ny inh) able‏
-عله اهاي ه كلتس إجهورتساظ ‎—sbleske‏ «اطم| اليوط |
-‎peedtaltele‏ (ملعزاغا خلئئلته- ‎Rite}‏ علملاتهاه 8 علالجسلامل |
-خلء]نهظا <إزداحه هازه ظتداغا هلهله عا ‎—BID bebuiceio Bile‏ ءا رجهفاك |
-,5 م, ‎Bern‏ بهدهالهدله هاج هباغ ‎Mead)‏ |
-لالص د م ا ‎ages‏
-
-‎١
-‎eae na yan es Bs “08 0010 ‘wes ‏ملمالعاغط ه‎ 44
-
-‎bee plate Elle) YI lle BOYD} BLIGH pdlke Blend tall
-
-‎Bille
-‎i it bt ‏تخالا يلاما خطزة‎ Bee
-8 ‏بذ‎ b | Bl ‏خطتد‎ bain KO) BOM BIW! ‏ختظ ملعاط‎ [Warn |
-Hel ‏حلت قط ضر :8 بط‎ | BIDS Sib) Alto ‏الهاي لجط‎ Bldiia “8
-6© ‏د له نابج ا‎ wear@®. |]
-IA! © tal ©
-te gle Qld) Bey
-Hay ole slgie Be Ree
-Peale oA dialielle ‏علفلعلكاة/2 طازعظ‎ “N
-cP Sales ‏باط اعد عا ازول‎ ject Beales Rie po
-: (blade —\e82> \ibShlo \lpblaliele blab iy "©
-6 ١ : moaut® Mal ©
-Wor® Nal ©
-dbGlle Abele) Barbe}
-‏هملظ‎ BIRDIE [5] dB acB lly “TH!
-, ‏لجضلشاظ هملظ‎ & Biles ‏علزناتهظ‎ !!
-‏هملظ‎ Bylo ‏لماهلا‎ 1
-٠ ‏طناك /متاوضر‎
-saps vious ge o elas oaeuce ‏ده‎
-‎ae Bhddloliele ‏ه‎ kleablle G) Bprblaliete ‏علتكلإزج هرما ه‎ ©
-Bblcllele ‏ه‎ eblalicle ©) ‏علماإعلتسلظ‎ © bleablialtele ©
-‏/متعل‎ Uéalalb? Baie ‏هافي لط رفظ ه ماله زمالجه حاتماظ‎ 9
-© ‏هلإإشاط‎ © 7 pk ©
-loeb. © ‏مبيعماط‎ ©
-
-‎o
-
-‏3 ته م ‎AAS‏
+৫ *. সমাজবিজ্ঞানের আলোচনার প্রধান প্রতিপাদ্য বিষয় হলো — সমাজ | €) জনবিজ্ঞান নাগিন
+২. জনবিজ্ঞান আলোচনা করে- /গক্ কোর্ট ১1. 2/ 5 প্রশ্ন ও উত্তর সম্পর্কিত &
+i, জন্ম, মৃত্যু ও স্থানান্তর fag thal তের: 7
+॥. জনসংখ্যা AA ও কাঠামো ee নি uth wait salad
+iii. জনসংখ্যার ঘাটতি ও বৃদ্ধিজনিত প্রভাব ae [বেষণা — পরিচয়ভিতিক।
+নিচের কোনটি সঠিক? . 3 i 38৮ els aaa
+ay লা ০, নু দু ] - জনসং তি
+39 ও গছ | amen ghar en emt
+© জানবিজ্ঞান প্রত্যয়টি প্রথম ব্যবহার করেন-_ Achille Guillard,  @ rents জান Hes ®@ wr
+*  জানবিভ্ঞান হলো-_ জনসংখ্যা সম্পর্কিত বিজ্ঞান | € পূর্বপুরুষের ইতিহাস @ NASD নির্ভর
+* জনবিজ্ঞানের মুল প্রতিপাদ্য জন্মহার, মৃত্যুহার, জনসংখ্যার i পুরুষের নির্ভর ও) সংস্কৃতি নির্ভর ra)
+স্থানান্তর প্রড়তি। ৃ ie এ রর
+Sr ATR মাধমে জনা ঘা জনসার গঠন কাঠামো asia 7828 = ER জাতির
+3 এমন সস 2 e
+সুনির্দিষ্ট পদ্পতি প্রয়োগ করে ব্যস্ত, দল ও লি সময momen | ৭ তি কে
+না tag ll cc a Pl , 72
+অনুসরণ করেছেন, যার গুরুতু সমাজে দিন দিন বৃদ্ধি পাচ্ছে। reer রো / @ ea Cae oe |
+৩. উদ্দীপকের wae ফিদা ামিন এর se কোন re বিজ্ঞানের a নি ৪
+i ne 1৮ নৃবিজ্ঞান আলোচনা HCA 7407 রোড-28
+@ সমাজবিজ্ঞান @ নৃ-বিজ্ঞান [ও শি পার জিও দিক দির
+@ মনোবিজ্ঞান | সমাজকর্ম | রি রা রড ক
+প্রশ্ন ও উত্তর সম্পর্কিত আরও 25০ রি নিচের কোনটি পিক
+৪ সমাজকর্ম হলো-_ সামাজিক বিজ্ঞানের ফলিত রুপ। @ iii @ ii iii €) iSiii 2 2 Ba
+* মানুষের সামাজিক কর্মকাণ্ডের বিজ্ঞান বলা হয়_ সমাজবিজ্ঞানকে। ৯, কোন অর্থনীতিবিদের সংজ্াকে অর্থনীতির অর পা
+ৃ 4 ali প্রথম ব্যবহার করেন-__ TRAIT দার্শনিক papel lant ie
+৪ ৬৮৮1 @ জন Pav মিল @ এল. রবিল ৪
+* মনোবিজান হলো -_ মন বা ee eo বিজান। ই টি জর অলিভ
+৪, গাজী বিষ রুপার wees «| CR or
+| সাছাজিক পরিবর্তনের ফলে @ @ ইংরেজি ৪
+| ॥ পি নগরের ফলে field sry ae ২১২ Hey ee উর দাও
+| , TE afry ও র হ্রাসের ছোসেন ঢাকা বিশ্ববিদ্যালয়ে এমন একটি বিষয়ে অধ্যয়ন করছে যে
+bo Ao eat রাঃ Se ep aie ag
+| ® Visti Mien ৪1,031 @ HT করতে হযা। /ঠল্ল বো ১%/ ০০১০০
+| * পা:উ.মা, সমাজকর্ম ১ম পত্র ৬
 
 ---
 
-<!-- Page 5 -->
+## Page 2
 
-3 امك له كه ‎eee eter‏ :51003
-
-‎mana AA Br 7‏ و
-
-‎%.
-‎al I RT? 570
-@ 7311 * © aret
-@ 771 ,6 Weatfewatet 9
-vo, 1315 Orme mica Tent feat ACT | URC OCF ‏جه"‎
-‎BAS AACA — ater
-7 ‏الح‎ 1
-ii, 111
-ii, TS
-5059 557
-© 18 11 ©1181 @ i iii © iii iii g
-‏.ذم‎ PM Hauser and Duncan-@ WS, SAAT GAIA 777
-: [e700
-i, RRR Stare fice
-ii, UNG 5-01 fre
-oii, TGA Ve Free
-faces ?
-© iii ©1811 .@ ii iii © iii 6ii g
-‘| 78 cpt oe be 6 wo AER clea Bea Ute:
-
-‎aia 3151 ale weer 51075 | PA Ca 03707 ‏جد‎ 06 Shere
-Bement Alfie Braga Rea ‏تجرد‎ 57 ACA way
-HSH Fat Sat Ata, wis 99 Bea | [cio ‏حب جب‎ FB, TPA
-
-‎WR
-
-‎eee ee
-be Fret? stones wer re —
-i, Fa Ue ١
-ii, Aiea g Fe
-He TR et
-iii. Ria conte =) ;
-_oiei Oi oe @ ii @iir. * @iieii ©
-reer So te Denied “4 = Cts HH, © 5 ‏عن‎
-‎00 Wey RA
-
-‎“nae ter arg 065 eat om are of
-
-‎ot itera ea —fefeer. capt |
-afSaty FRC! Sea Teas — ye stata ‏د‎
-‏ا‎ comity HATS oem
-Bila Babli ae eM 9+ aera rer
-
-‎_ aR orm Re ‏مم و‎
-
-‎HIER. 51/35 5 5 ‏ديو‎ wat I
-‏ا عاد‎ El ‏كك‎ :
-
-‎SG Ok eS Elgg
-
-‎; WR 5 1551 Bor chitcee ‏ا‎ Fat ‏و‎ Bet noe
-&
-
-‎FReAT 1‏ ا ته هريدت ‎Grat‏
-
-‎ee
-
-‎TET A. FAR FT TANT 1. OF CORE coi cot IB
-
-‎FACS 71557 ig ‏و‎ rea aR ‏قوب‎ Te
-fofeent
-
-‎v8
-
-‎: ve.
-
-‎© wearer ©
-
-‎Wet. 0‏ @ الاك
-‎ee ere.‏
-
-‎@x 0 g 1 3
-
-‎©8587 : 0
-/ oak Gaol ‏الح‎
-
-‎@ omen eg ene
-
-‎© were ‏جوت‎ wie @ ates ha | 8
-THR eo ebay com Acar on rete BT,
-
-‎va.
-
-‎0
-
-‎el
-
-‎- Ol,
-‏ديد‎ eee TATE OR Ahem, Ae
-
-‏م >
-
-‎An Inquiry into the Nature and Cinises of the Wealth of Nations’
-afer aory Fre |
-ROMS ‏وى‎ Ben BoA Are HHS Ren fers ffs
-ACT — BAN 553, AS 550/7 8 THT 378 ATA |
-SATA 0 HENS te ‏وجا" جب‎ 38791813 513 9991 |
-‏تومه نتمم‎ gem SAA BAT— Achille Guilard )
-‏وم‎ Seale AAS ‘Demography’ MFTR— fF "17 Demos
-5 Graphia CATS |
-“The Study of Population’ arefba aofwet— PM
-
-‎Hauser and O D Duncan.
-
-‎NTI BTS OTA HANG Phe
-we Re
-
-‎oR 0 ‘fe
-
-‎@ wears apie 9 ary qe
-© om sr © AA .©
-‘An Inquiry into the Nature and Causes of: the Wealth 2
-Nations’ WARD CP ‏جر‎
-‎© avty Fre © weary are :
-@ oF arr ١ © FF WPT ©
-1/707 TOTS FG, FR, TNT
-© @ win wER, Fis HHH ‏م‎ HEAT ‏9ج‎ 7733
-@ 58 ‏ب‎ arate areal
-@ we Cache 6 ay
-
-‎© ‏م تجممم‎ wea: @ afar 5 aes
-
-‎@ Bors ara fret
-
-‎© Vous ayes 51559 Fry 51505314
-
-‎@ 5595 Oikonomia CATE 595 - ٠
-
-‎@ Beak orice weet ea
-
-‎WAT FS ANA Achille Guilard wafer ere aaa
-
-‎© sree 75 ®@® ‏نكال‎ :
-@ Sdd8 15 © spe a | ١: ©
-CHF CHA“ CAF Demography’ "7165 Verte RAR? ‏بهار‎
-‎@ Demo © Graphia @ Demo 5 Graph
-
-‎@ Demos 8 Graphia © Demoes8Grapia = @
-"The Study of Population’ 2/073: AWN CF Para”
-
-‎© PMHauser and Duncan @ EM WhiteandGloud ~
-@ Mak and Gloud -® ‘Aedrian and white @
-feat aa 25713 ‏(58ؤذ-<50ذ)‎ KIM ee 5156 '
-wrfaeart | fir ‏وجوج‎ cafe 1 for Pree, Reafermrercra
-OPC lal ‏51م‎ 71557 1117 7159 tere
-
-‎PATA | 517 AT Faas 33077 ANA 5915- “The Study of
-Population"; "Study of Urbanization"; “The ‘Population
-
-‎. Cer RE ce a RE TTT
-
-‎: BRC AH PAN VAS ‏بس‎ HS Re 475/7717
-
-‎.© Berm, 75585 It
-
-‎: sree Shee rar co of CET
-5157150 5097 ‏تجنر‎
-‎@ ‏اه اسدكهيك منت‎ aT
-
-‎yer
-
-‎Fok ‏)تبرج‎ 8 TENG, 515/51 6 Cea
-
-‎١
-
-‎Yo.
-
-‎Ww.
-
-‎48.
-
-‎1 SU? /era/
-
-‎9¢.
-
-‎4,
-
-‎PF
-
-‎Dilemma."
-‎44, wrafarca ‏اد تمجاه‎ ebony Fm Bp ‏ورم‎
-‎© uma 7015 57 ' © wea 70/455 wy
-© 5474550 © ‏95د‎ [| 77455 0
-
-‎av, WC ANG Arar OH ‏ور و‎
-bik Ty BT
-
-‎135171 ©5771 /azerza/
-7
-® 7
-
-‎©
-‎@ 01
+1 দি ue we ২
+পমাজকর্মের সাথে জ্ঞানের বিভিন্ন শাখা এবং পেশার সম্পর্ক দে 3 বই
+১১, উদ্দীপকে জাকির হোসেনের বিষয় কোনটি? ৪. মনোবিজ্ঞানকে আচরণের বিজ্ঞান বলেছেন ] ৃ
+@ সমাজবিজ্ঞান € meet ০2708875885
+@® অর্থনীতি @ পৌরনীতি গু @ জন এল ভোগেল @ স্ক্রাইডার. | @ bs
+১২. উদ্দীপকে জাকির হোসেন যে বিষয়টি অধ্যয়ন করছে তাকে বলাযায়-. | উদ্দীপকটি পড়ে ১৫ ও ১৬ নর প্রশ্নের উত্তর দাও: |
+i উপ | ১৮৮7৮ ৮
+ii, সমন্বিত হয়েছে ভাঙন পরাধসহ বহুমাত্রিক
+৮০ | সমস্যার | (A বোর 8 ali নাহি,
+সঠিক? ১৫. উদ্দীপকে উদ্লিখিত পরিস্থিতি মোকাবিলার জন্য কোন শিক্ষার প্রয়োজন
+| @ iii @ i Siii | @ সমাজকর্ম @ আইন ;
+ও ii ii ® iii @ iii @ @ সাংবাদিকতা @ পৌরনীতি ওসুশাসস . ©
+১৩, নৃবিজ্ঞানের আলোচ্য বিষয় কোনটি? Ara care ১৬ ১৬. সেবাদানকারী প্রতিষ্ঠান ও কমীরা_
+ক মানবীয় আচরণ ্‌ i pele সচেতন করবে ৃ
+@ মানুষের অধিকার ও কর্তব্য | ॥. সামগ্তস্যবিধানে সক্ষম করে তুলবে |
+@ মানুষের wey দৈনন্দিন কার্যাবলি দানা ee
+উর ০১০১১ 818 রক 37731, @
+if ১১ 8 রর পাঠাবইটি গড়া অথবা ॥ টি দা A
+বিষয়ক্রম অনুযায়ী প্রশ্নোতর. . 32 ০71
+Hk সমাজকর্ম ও সমাজবিজ্ঞান eee TOP ২. কোনটি পাঠের মাধ্যমে সামাজিক গঠন ও পরিচালনা সম্পর্কে ভানা্জন
+১. অগাস্ট কৌৎ সমাজবিজ্ঞানকে প্রতিষ্ঠা করেন- স্বতন্ত্র বিজ্ঞান ' করা বার? লিজ রর হা |
+Sociology FAB এসেছে-__ ল্যাটিন ‘Socius’ ও গ্রিক ‘logos’ শব্দ থেকে।' @ সমাজবিজ্ঞান - সমাজব্যবস্থা eo.
+তু. জিক আচরণের র্‌ ঠ চাশান ২ |
+ই ০ ae
+৪. সামাজিক সম্পর্কের বিভিন্ন দিক নিয়ে আলোচনা করে-_ সমাজবিজ্ঞান @ আচরণবিজ্ঞান . [০ ৫
+৫. সামূজিক গঠন 'ও পরিচালনা সম্পর্কে জানান করা যা়- সমাজবিজঞানের |. @ সামজিক রতি =m
+পাঠের মাধ্যমে | 2 হাত) সামাজিক ব্রন প্রাকৃতিক বিজ্ঞান 91৮
+৬. সমাজকর্মের জ্ঞানের মৌলিক উৎস-_ সমাজবিজ্ঞান: .  ° | সমাজকর্মের জ্ঞানের মৌলিক উৎস কোনটি? fer he
+৭. সমাজকর্মের জ্ঞানভাগার গড়ে উঠেছে- অন্যান্য সামাজিক .. রাজনীতি বিজ্ঞান :&, সমাজবিজ্ঞান
+টি রস অন সা ও জেসন ও বিজ 9)
+৮. সমাজবিজ্ঞানী প্রদত্ত সম জবিজ্ঞানের সংজ্ঞার মধ্যে 3 রি ঈ 1 এ হু
+54, won বিজ্ঞান হিসেবে সমাজবিজ্ানকে প্রতিষ্ঠা করেন কে? far @ সমাজস্থ মানুষের অনুভূতি দ্বারা... |
+edmee . € এমকোভালেজক্ফি | Oromo । ১
+ম্যাক্স ওয়েবার @ Bree 91] | ® অন্যান্য সামাজিক বিজ্ঞান ও কলার জ্ঞানের সমন্বয়ে @
+১৮. ‘Sociology’ শব্দের উৎপতি কোন ভাষা থেকে এসেছে? for? «| ২৬. সমাজকর্ম কীভাবে মানুষকে স্বাবলম্বী করতে চায়? (জব
+ও আরবি ১: &ল্যাটিন ক অর্থনৈতিক সাহায্যদানের মাধ্যমে ৃ ৃ
+@ fq : @ae °° . @| ও উত্সাহ প্রদানের মাধ্যমে -
+১৯. ‘Logos শব্দটির অর্থ Sr fay) ; |; সুপ্ত প্রতিভার বিকাশ সাধনের মাধ্যমে .
+@ বুদ্ধি ৃ :ঞ& বিবেক টানি + প্রশিক্ষণ প্রদানের মাধ্যমে me @
+: tgs! পট সাজ. : @ | ২৭. বিভিন্ন সমাজবিজ্ঞানী প্রদত্ত সমাজবিজ্ঞানের সংস্ঞার মধ্যে বৈচিত্র্য লক্ষ
+০. কোন সমাজবিজ্ঞানী সমাজবিজ্ঞানকে 'মানুষের সামাজিক আচরণের | করাযায় কেন? (ুর্- ৃ
+অনুধ্যান' হিসেবে আখ্যায়িত করেছেন? /ঞ্দ/ দৃ্চিতক্তাগত পার্থক্যের কারণে.
+কে আর এম ম্যাকাইভার' @ কিন্বল ইয়ং © @ গবেষণাগত পার্থক্যের কারণে |
+@ টিবি বটোমোর , .. € কিংসলে ডেভিস. @ @ পরিবেশগত পার্থক্যের কারণে
+[ মার্কিন সমাজবিজ্ঞানী ও জনবিজ্ঞানী কিংসলে ডেভিস ১৯০৮ সালে : ভি সময়গত পার্থক্যের কারণে | ও .
+টেক্সাসে জন্মগ্রহণ করেন। তিনি বিংশ শতাব্দীর অন্যতম প্রথিতযশা | ২৮. সমাজবিজ্ঞানের অধিকাংশ সংজ্ঞার মধ্যে কোন বিষয়টির ওপর গুবুত্বারোপ
+; inert । তার বিখ্যাত acraa স্পা Principles করা হয়েছে? ১৮৬
+ratification", "A Structural Analysis of Kinship", “Human সামাজিক সং' সামাজিক কার্যাবলি
+| ৯০০০ রতি ১৯৯৭ সালে তিনি কযালিফোর়্াতে মার ধান। ১4৮৬ ৮৬১১ @ |
+| Sind leit পাটির রে রা গা নি ২৯. রাকিব সামাজিক সম্পর্ নিয়ে গবেষণা করছেন। এক্ষেত্রে তাকে সবচেয়ে
+| ভালোভাবে বুঝে বেশি জানতে হবে. (ডে
+২১, সমাজবিভ্ঞান সামাজিক সম্পর্কের নানা দিক নিয়ে আলোচনা করে। এ @ রাষ্ট্র সম্পর্কে @ সমাজ সম্পর্কে -
+@ এটি একটি agi বিজ্ঞান ৩০. সামাজিক উন্নয়ন করতে হলে প্রথমেই কার উন্নয়ন অত্যাবশ্যক?
+© এটি সমাজ ও এর মানুষ সম্পর্কিত বিজ্ঞান (ee? ফগজা! কছেত Arne
+, @ এটি বৈজ্ঞানিক পদ্ধতিনির্ভর বিজ্ঞান তি রানের ৪) সমাজের
+| ও) এটি একটি qari বিজ্ঞান 91 ও) পরিবারের @ বস্তির ৮১. সী
 
 ---
 
-<!-- Page 6 -->
+## Page 3
 
-acme | ‏(ملسااظ علاشكا‎
-Vii eli eet ‏ملعللهاضيتطك عملا طلا‎
-0 ri Belle ‏هاميزازه‎ — BD, ‏شللته‎ ijalelt
-Spiele ‏هيار‎ Migula BAA? ‏انشع‎ lela 4
-Mun Min i ne 0 Wie goin Hoh
-‏(مامارق اروس هرا‎ pela tele balbizb ite}
-ee | ‏إسهرريا‎ sbi |fabSbe ‏طتملا- الهلا‎ Jedelal isle
-| Sb2|dhjib tlie Hh ‏ع ماهلا‎ Polke. Blade? ‏علا (ط اها‎
-oh ‏حا مها‎ ae le lame
-«(othe ale lle? © alle. Me) Blea
-fublalele ‘plaale Bilals? ‏علاط لياط ها‎ 6 feeblaliele 3.4
-bleabjern © sees
-- Moapuidsia, © fpeblaliele
-2 fades ‏ققدم‎ b\ealpT
-‘OUD ob BuO BH Lib) tog ‏تق اهليااةا مإاتهما‎ Blbiye 4
-0 Mime © ٠. ‏ويعصريسه‎ ©
-leap © islenbjalieie ©
-tlie ‏جه‎ BOA) bhi) karin Bion SHR) Llib? bie 1
-| obi MHA ‏هاتساضو|‎ Bifleteke Be [oI ‏#تلالهليزلةا ملطتددما‎
-WO) ‏خط | جتضتط‎ WIG 8. ‏دقتعاف كمامطاة ههه‎ Tele} debs ‏تاملاضاظ‎
-‎.| ٠ Hb ‏لجلا عله‎ tel ons inl Hob) Sule) ‏عاالعاماتطظ.‎ | alee
-٠ ‏هلها‎ Be) ‏قلعا‎ Tele} ‏مإطافظ‎ kD Leo) ١ pede ‏«اههاما‎ bie
-. .. . . ‏طلة:‎ BOQ BRI Bale ‏4ط‎ 5.69 Sbin [Ale qjbimaTola BY
-@wari® | '1@-tar@® + 2
-Pee ae ARIS ea
-Be ‏ل‎ cage qwuypsiic *!
-. ‏تاهمله|‎ Lauds 2b take poy 0 03 7 0
-“ida liek Geile ladle ‏_علامطط ا زواضاظ مزهاتاع رجض اتظظ‎ “26
-© 5056©. Mar® mar® war ©
-ce ee ‏7د الله عالعظة‎ Bare}
-: 00 ede BEDE m
-‘lol ‏تهلءالتطلدا‎ plc BeDicdebla) TE
-Mile) Jst89 BSED
-‏عرض‎ —$yb lalé bich) ‏لالطهط/ تضم علءازماضييروإذ!‎ “8
-© tau ® .mau® mar@° gar®
-: allel) ‏إملتفظ‎
-‎Wa) gas ee Li 30g
-Bib [pBkebio Oils Gitlcl/sOb) Inked BOD"!
-dlskiolfledblelte ‏تملعل‎ BOR 7
-
-— ‏جاه ليقت‎ tne ١
-ent ‏مذي‎ ke ١
-i Why ‏هد‎ we |
-. ١ ‏نهم‎ deg ‏هثتا-‎ Mada ‏مللاإهاشتزتظ‎ [lao ‏انا‎ 0)
-© . ‏مهمه‎ © woes ©
-sun © aobyrik ©
-‏01011111101281ا0‎
-‎: ١ ‏علجزهلة )19,6 هنرمك‎ BIL ‏هلزنا‎ MiGs ‏عازعظ‎ sdfolalsla ‏هغتمانا تلطه‎
-‏(ولتملتك سرمي‎ fHtbic) ‏فنهرتما | خالدفتان‎ lola) Qh oh | ‏غلا‎ Md
-dlp BIA Bild kbjlo fpolalle Bie Bod ‏طأجوضاظ‎ Ul Ws ‏لعن‎
-‎“Dl BA BK Bale OCC & GOK YbIP [Ads geben Bar}
-@ mani © ‏إن‎ © mor® ware...
-bole Qh) Bar
-Bib dalle LGvbiclbike ‏هإهملهط‎ “I!
-
-‎ed‏ مادا
-
-‎'@ waur1® - mean mar® ‏!ها‎ ©
-IsGc geld) Bade] |
-
-‎Rib? ‏هإظلح‎ BOYD “TH
-
-‎RibUbAS 8 Ash BAY “IT”
-
-‎© wars © Mar® MWar® war®
-eee doled Bare}
-‏ماإريلظ‎ alice “HE
-Bidhito BIlelthllo “I
-‏ضاجاسعا‎ Bib ‏؟‎ 7
-5 ‏عمسم‎ — wate hipriiak Byrblaliele "Q0%
-5] © ‏عت رإجصامط‎ © babii 9
-polainte © ‏عنعلاهزهعورط‎ ©
-(amy ‏انك‎ Melee tte Blak) db lel Sialic ‏هلام‎ SIGIR) “DOK
-[Be Blarale © * 2 plata, ©
-‏مالتتهجواع © رهظي ملاظ‎ ©
-(tipo) Weld’
-Haske BlecBls ‏ضما إتماظ‎ dlaiielle & felled ‏طاز سردي‎ BiIsbla “BOC | .
-e bebiRis © Bip ©
-fn is ith ipsam ‏سزيوه‎ EDR abla =o ‏علعالعاضير‎ 4
-Higa ‏تطتعلظ‎ gob ‏علطلعطكويق‎ Atle BuO ihia Elle bie) 61 ry Bek SCoe ee
-© Beaute © Buna © ‏منطته دالا‎ jes © ele) Ba (Blab ©
-
-‎BLD ‏جا‎ LIM Bibb Bile Ade ele ) Jalllic. BID "SS
-© ١ ‏وبتهططاهييا © عطقا‎ ©
-55 ‏تعلطا ورطإناضلعا . © دسف‎ ©
-
-‎di Jb lscb pl ‏إجتمائط‎ ial) BED LID) ‏ملعززماطجزتك‎ agin “Ce
-6 akg © apps ©
-‏بورهعها © هلزنا‎ ©
-(ita) 1
-{eb ald ‏هاعالهط طإعااع إجتعلئط‎ Bhdblaliele ‏تمل إإدله‎ gueid? 7“
-© ees : sue 8
-Lalu ‏هبوسعينها‎ ©
-‏هلال اسم‎ Nad ‏«الهمرتث جا‎ Fie lated ‏“هرون‎
-
-‎pose © biplane )©
-Hee / BEDI Sly ‏«اططإغظ إلهتامط (إتعلئط‎ & Bow Albin loin] bib) “COC
-‏علزيع ت‎ Mladic © ‏لمات ملضها‎ ©
-Wek ‏مللطالضك‎ Arba ©
-Held teleie 22) ‏ب 6 اليك‎
-‏مالع ؛‎ Soplelb? ‏علاطمرا ميا‎ Sh2ke ‏علزذط زياغها (ملمراع‎ B ‏عل لإعاظير‎ “OOK
-. © Blehic bien © Blobiin aisgin ©
-' [PlolBe} Siatinile Blohiebie @
-' Ht] LPAI la ‏علاتط تامالع‎ Bilal? ‏علرضالياغها‎ “RR
-© ‏علبلإطغعر‎ @ ladhipri ©
-[Oddie © ' ‏هونا‎ ©
-
-‏بلاط طلغ/3قاط تسد داه / :'
-‎Hale) “AR‏ حطوملاظا ‎fae‏ وطططزوها حضتا ‎|b)‏ (ملمزاظا خلط علحذ! )/عدر
-
-‎pindtiele. 4“‏ هنطررجك 8 هاطهل الله هاطمطا مانا ‎ith Wee‏ جلهائطة
-“كالمل جيرنر عردم جورتلظ ‎ple Bll? SBP Lele. BY‏ و
+Ra, | ACER সমাজকর্ম গ্রথম পত্র গজ একাদশ-দ্বাদশ a
+৩১. সামাজিক কার্যাবলির মাধ্যমে উপলব্ি করা যায় /দুবদ/ ৩৯, মানুষের সামাজিক ও সাংস্কৃতিক জীবনের বিভিরন বিষয় CHT Ae,
+1. মানুষের আচরণ | আলোচ্য বিষয়? /রগ/
+ii, সামাজিক সম্পর্ক @ দৈহিক নৃ-বিজ্ঞান €) সাংস্কৃতিক নৃ-বিজ্ঞান
+iii, সামাজিক প্রিয়া ] @ অর্থনীতি : 9 ভাষাতত্র .
+| নিচের কোনটি সঠিক? ৃ Bo, পেশাদার সমাজকর্মের বিকাশ ও অনুশীলনে প্রয়োজন কোনটি? | &
+@isi @isii Misi 7,191 Of, ' @ দৈহিক নৃবিজ্ঞান রি
+৩২, স্যামুয়েল কোয়েনিগের মতে, প্রকৌশলবিদ্যার সাথে ঘনিষ্ঠ সম্পর্ক নৃবিজ্ঞান @ ভাষাত
+) দিনিব্যার ৪১, জাবেদ সমাজ এবং সমস্থ মানুষের কল্যাণ নিয়ে কাজ করতে টা
+ii, জীবাথুবিজ্ঞানের এক্ষেত্রে তার জন্য উপযোগী বিষয় কোনটি? /%/%/
+iii, পদার্থবিদ্যার bd সমাজবিজ্ঞান @ সমাজকর্ম
+নিচের কোনটি সঠিকা? 5 al. @ রাষ্ট্রবিজ্ঞান... @ মনোবিজ্ঞান ৪
+@isii @isii @ ii Siii 7710 | e রি
+মালিহা কলেজে ভর্তি হয়েছে। বিষয় নির্বাচনের সময় সে আবশ্যিক হিসেবে : @ frag @ দৃষ্টিভঙ্গিগত' Y
+যে বিষয়টি বেছে নিয়েছে সেটি সামাজিক বিজ্ঞানের অন্যতম গুরুত্বপূর্ণ একটি @ সমস্যা সমাধান... লক্ষ্য অর্জন.
+শাখা। এ শাখা সমাজকাঠামো, সামাজিক সম্পর্ক, সামাজিক প্রতিষ্ঠান, এ Q
+সামাজিক কার্যাবলি প্রড়তি বিশ্লেষণের মাধ্যমে সমাজ সম্পর্কে পূর্ণা্জা ও . .| ৪৩. সমাজকর্ম সমস্যা সমাধানে নৃতান্বিক প্‌ হি ee লেন?
+. বসুনিষ্ঠ জ্ঞান দান করে। .  +_ - উর রনির লা 9 OF ক্লোজ, Dray
+৩৩. মানিহার বেছে নেওয়া বিষয়টি সামাজিক বিজ্ঞানের কৌন শাখাকে নির্দেশ | ১১৬৬১ era .ঃ
+: ০৪ বাজান @ শহরায়জজনিত সমস্যা সমাধানে...
+€ মনোবিজ্ঞান © Far €)| :ওে সমস্যা সমাধানে AAD তথ্য সংগ্রহে , ৪
+9g, Ba বিষয়টির আলোচ্য বিষয়বস্তু হলো-_ ooo recy | 8৪. নৃ-বিজ্ঞান আলোচনা করে-- /দট ডেল ডিও কলে ঢাক!
+1. মানুষের আচরণ .... মানুষের উৎপত্তি নিয়ে' ৃ
+॥. সমাজকাঠামো. | me tC : .. ....:::৮১
+i, সামাজিক সম্পর্ক . | 1, সামাজিক পরিবেশ নিয়ে. : 25
+| নিচের কোনটি সঠিকা? = 0 -,: নিচের কোনটি afar, . ২8:
+@isii @isii Misi | @iisii @O| . 1... &১1ও% > @. iii @ iii 8 jij i)
+সমাজকর্ম ও ন-বিজ্ঞান হা খামু 8৫. দৈহিক নৃবিজ্ঞানের আলোচ্য বিষয়বস্ভুহলো- . .
+টু ইতি ইস ০১৮ eA বু TREAT FAOT একাডেমী এভ কলেজ FOP, গজাপুরা
+%] ১. নৃ-বিজ্ঞানের জনক- ইবি টেইলর। . - i, মানুষের উৎপত্তি... ... ie:
+od ২. নৃ-বিজ্ঞানের sis অর্থ__ মানববিজ্ঞান। . নিন ee Oe CA 5০:১4
+৩. নৃ-বিজ্ঞানকে মানুষ ও সংস্কৃতির বিজ্ঞান বলেছেন- ই এহোবেল। . |... ih, মানুষের দৈহিক গঠন: 7 রন
+8. মানুষের দৈহিক গঠন ও বিবর্তন নিয়ে আলোচনা a জৈবিক নৃবিজ্ঞান. |: MMe : - 3
+৫. মানুষের সামাজিক ও সাংস্কৃতিক জীবন নিয়ে আলোচনা করে- সাংস্কৃতিক |. 191 @isii 1731 @®@iie &
+৬. পেশাদার সমাজকর্মের বিকাশ ও অনুশীলনে প্রয়োজন-_ ' 4০8 ১
+সাংস্কৃতিক নৃ-বিজ্ঞানের জ্ঞান। 2 ভা 1." সাংস্কৃতিক ও সামাজিক পরিবর্তনের ধারা.
+৭. সমস্যা সমাধানে নৃতাত্তিক পদ্ধতি গ্রহণ করা হয়- মানুষের |. প্রচলিত প্রথা প্রতিষ্ঠান: ১১১
+SRT RCO Ns naire আদর্শ aT ...::: --:
+ক নেইল জে স্মেলসার €) পিরবার্টসন oes @isi : ৪1917) 7317 @iieii -@
+১ ও উইনিয়মপিস্কট .. .. &) নিজের উদ্দীকটি পড়ো এবং ৪৭ ও ৪৮ নর প্রশ্নের উত্তর দাও:
+oe নু বির সাদিক অর্থ কী? foe), | জানিস ও রায়হান নিজেদের, পাঠাবিষ নিয়ে কথা বলছিল। আনিসের
+০৬ ডা € পাঠ্যবিষয়ের লক্ষ্য 'হলো মানব জ্ঞানের বিভিন্ন শাখা হতে অর্জিত জ্ঞান
+@ হে মনোনিার... 'সংশ্লেষণের মাধ্যমে নিজদ্ব কৌশল ও পদ্ধতি মানবকল্যাণে প্রয়োগ করা"
+৩৭, SO সে রর ও তর অরিন: টিটি লোন জলি সন
+যার! /ভাদ ৮0:21 ea বিজ্ঞানভিত্তিক, আলোচনা wa) কিন্তু দুইটি বিষয়ই মানুষের
+@ এমিল ডুর্খেইমের @ এম স্মলের ৃ [ও সম্পর্ক ঠামো প্রথা: ়
+@ ই এ হোবেলের ঘট এম কোভালেডস্কির ৮৮১১5187785
+Rag মার্কিন নৃ-বিজ্ঞানী ই এ হোবেল মিনেসোটা বিশ্ববিদ্যালয়ের এমিরেটাস | ga, উদ্দীপকে কোন দুটি বিষয়ের কথা বলা হয়েছে? /7%  *
+অধ্যাপক ছিলেন। তিনি ১৯০৬.সালে UPAR! করেন। একজন @ সমাজকর্ম ও নৃ-বিজ্ঞান : €) সমাজবিজ্ঞীন ও নৃ-বিজ্ঞান
+আছে-_ "The Law of Primitive Man", "Anthropology: The Study ৮ a ২,
+‘ of Man", "Anthropology and the Human Nature" ABS | ৪৮. উদ্দীপকের বিষয় দুটির মধ্যে সাদৃশ্য হলো-_ /উচ্চতর দ্ষতে/
+৩৮. ঢাকা বিবার বিজন বিভাগের শিক্ষক জাবেদ চৌধুরী * 1. Dork মানুষের সামগ্রিক অধায়নের নীতিতে বিশ্বাসী
+তাকে মানুষের দৈহিক গঠন ও বিবর্তন নিয়ে গবেষণা করতে গেলে কোন il, Bony গোটা সমাজের ্ক্ষাপটকে বিশ্লেষণ করে .
+বিষয়ের ওপর দক্ষতা অর্জন করতে হবে? /%7%/ so ili, দুটি বিষয়ই মানুষের সামগ্রিক কল্যাণে বিশ্বাসী: ৃ
+@ সাংস্কৃতিক 7am  ঞ) জৈবিক মৃ-বিজ্ঞান নিচের কোনটি সঠিক? ক
+€). ভাষাত OR : | isi ৪13] 9191. 777 ৪
+PS গঠবইরে rest লাইনগলো দাগয়ে রাখলে গঠিত বিষাগুলো মনে রাখা সহজ হয়। এপ AANA লাইনের তথসমূহ Top Tine Rare |
 
 ---
 
-<!-- Page 7 -->
+## Page 4
 
-1 ' : © ‏جلهلمظ.‎ - ©
-‏اهم‎ pale BD © aan of Lung 2400 ©
-Wey) © a resp © ‏سكوك‎ Laypib) bob
-٠ dgyeies ‏ل«تعائط‎ lle} | ab i>
-. ‏اك‎ get epegeen penny ee eg Fs ‏ع‎ ameelagr eer oie
- @- Une? ‏لولجهلا‎ © ..٠ ‏لاا : 8 © علا راههز تمن‎ panne
-. Hebe? ‏جللهط‎ © Male ‏علبإإطشير‎ © |. 0 tse ibid aja) — bla ‏:طاو‎
-‎plc Kladiie BOT} Udo? Bla) Bk Bole lls) lb) 66 5 0 6
-‏ا الا 0 5 اي‎ ae eS Emel ©
-Well JORG} ‏طلإطتماظ‎ ABA © . ‏عللعزوز» طزيوهله! تمللغم‎ alae} Biddle BUILD Lett’ Bll
-. ٠ ‏هلط اة‎ eit ‏ملعلا عالط مطامط‎ blac 8 ‏كزان‎ 1 “iano yn a aS
-thE © sickvniedis © ‏ملرقفظيجرعه :8 عبعهه قفد‎ © :
-: : ADU ‏خنظ‎ dolls BBY bho bolted i> 1 ebb) ‏؟ج عط -إطوة تملظ وإتهطدلا ملمطلج‎
-tel) ‏هاواظاه إماظعلتها‎ Biles) 8 ‏هلز وباط غل ءاخر هاماظ اج‎ “@Oc = ‏ا‎ more ee gang
-e - aggtiae oa sowoneg 81 © , ‏هتنا ‘ لحن 09 40531111 هعمو‎ 6 © ١ War ©
-‏نادم ]مامدد‎ ٠7 ‏إط هقاط _- 0 © 07 ومإززعم  5" ,© ل‎ 6
-: ١. ‏دلططاظ تكماة‎ kh ‏وزجكشله‎ 6801300130 99° Aad |. He a la Ay ae aa hs ©
-6 de bbe ® DEE © , |O - elke DEE © ble 8085 ©
-Ladle AACE © . bile 2246 © say ERISI> S>Ole Fr Lele Qed
-“Ui ‏حظا‎ Blabih hhisble aytfors 1481260: Loic ob "5 {iste —Uplaliiad Blr|eab) ‏<3ماءا علل الماك‎ blsb|BA-b, “Ede
-© Aydesousqeossojouy ©( AydesBouq eoojoyotsy )9 @ ‏وزدس‎ fA purqooepW © _ POH VA ®
-. ‏يي‎ 1 © kydesBoutsq eoned © ; aIWOD aisnny )©( ‏وإمم نقد‎ urjyuesy ©
-: a ee eee ee Mt WOE | tai Ua - Gate Gea a
-© ‏علمالضه رجه‎ ROVE ‏إططا:ه‎ ‘dg bulk 8 ‏خلإ« مفرتمدع‎ ©
-: . ‏علدم لجرك إجهقاط‎ Bibles © [Meleloble ‏هاشعراطها'‎ © © Beattie © punt 5
-٠ . ‏علمزلده لطعاط‎ Inb|-mab ‏علإفظط ه‎ © | Hold BiD|sab bib)
-Lele] ‏علمازهيه‎ Uedeb}4y ‏ه عملت‎ PENG. ©) ‏ظل‎ [elie ‏علطة «اعلتطظا‎ [8b ‏علاقزط‎ haa praia eelcdle Sled "ee
-1 30 11 (7 ‏ا‎ e - 2 ‏مإحصط‎ © Meabjate Sayin ©
-© | ‏عسيرعظ.‎ © Beak © 0] babyaitec © isan] ‏مويه‎ ©
-. ‏خلوؤمس مض‎ @. —_Bbdleabatle © , ‏هادا دن ظللهاطة‎ Balt) ‏؟ 1 علعل زه اط ريإظا <زهط «إتظإتواةا هالا‎
-Elle ‏علهط‎ [Bed ‏علإطزج؟‎ bIeTite ‏خلهلوعانا © قلغا‎ Jo} © ‏ف علبعز وتتاطرظ‎
-ite 8: ie ele laine ‏سبع يفا‎ Sig BOD) ang AgawIaw) rp © IL) alsa ©
-© ‏و‎ i MEA bayteYta © ١ ab) ‏ل/0[41 11/05 وزتيجاظ دوه‎ 241450 “OSs
-1 00 EO ‏خرهاومطرجط‎ © - ‘pipdle pray ©
-5-8 "ig ‏اط ماروا‎ ins © 5 ee 32 ‏لهقه‎ A ‏حلاماه‎ ©
-MEG diaiiicle © ULBid> ‏علط زهازههدرماظ مالغلج‎ “ACE
-de HU ‏هللاا‎ ede ee dle ‏هف‎ Qs OOS © DIL) dellsin © Bk kina ©
-©  . .. Bete © ” ‏كتفع 2 :© © . عاطامات ظرجمامر‎ Ligh © ‏(#مهمازهرظ‎ '« 'Bialian © 0
-‏عللعلاط‎ © att ‏إجهذاا - جل له خاظة.. © هلط‎ BLOGG ‏طتملا عتلعازهاط‎ MEDD] dialieie, “DEC
-١ ‏لتساتضلة‎ Janne opti, ‏حاط يون‎ bela ‏ارون + © فبووسط . © 6 لغلا‎ ©
-6 bead) Byrd © bead) ‏حروادرياظ‎ Sadia © BRE © ' > ony ©
-‏ا‎ 1 ieee) bale © ‏ملتعاتد! | © ولط ملعو املطاظ رجهلا‎ IR) ele Mlb? ‏مإطلق‎ SMOG, “gee
-‏إجهاعاة‎ EDEN ‏هطياله يا‎ “idle ‏هاما عازه ءائماظ‎ lolita ' ‏ه‎ ou) Budblabuie ©
-:© TENE ©( . AID 9 1 ١ ‏وثزؤاتماظ نط‎ Llwele ‏علانطط‎ (G)
-‏ا‎ woud © sn © > = bb BOJb) ‏إجتساكتساظ‎ (AB), .
-+ [ae ‏دإلجماط‎ laJEDE BAPE) "OOK seh) HOJb} ‏علدماتطيظ‎ dlalinite ' €
-© -  srese © sibs © ‏لظاة‎ elLedin 2} kb bea} lalille “OC
-‏هاماعلكازية‎ © ara © 6© Qjltepsian . b1eab llaltste 2
-voll eels Sees Eine ‏تخبط‎ EERE 5 Ud [ab / areas yo ‏لف‎ HL PreHd] bid) “See”
-© asia © aa) ©
-‏كاله‎ © gr © |e wre» ee
-Bie DGllsdke Weta) ‏كشرع‎ Hldhilbblte © blellale 5 ‏علكالعا‎ : 58 0 segs
-6 ‏زهت‎ ® halk © ee
-
-Uae) Dye © nc | Maj ‏جات 8 «إقداس وه‎ DINE ‏تعالطاطط‎ belied | ©
-
-3 هالكظتحاظ ‎blithe)‏ إ«تعلتط ‎CAield Bd lal‏ ش
-
-ا ‎IBA Le‏ اال قد جر ‎teen 000 [Epi‏ بجعي >
-سمه عن ‎AS POSER SIR EE RUBS EG‏ اد لصحم سي من مد
-
-! ERIS Balb) ‏هلءاظاما‎ lyse ‏هلعا نتملا حلئلي| اماما‎ b TN? hy : $ 1
-eee sing ona ads ‏د‎ woe .  BRIBDIAls Qujltedota LIN 7 ١
-
-. . 5
-0 000 [S126 cor _ 9
+সমাজকর্মের সাথে জ্ঞানের বিডি শাখা এবং পেশার সম্পর্ক. 2.
++k সমাজকর্ম ও মনোবিজ্ঞান, সমাজকর্ম এবং : ৬০. রাষ্ট্র কোন আন্তর্জাতিক প্রতিষ্ঠানের সদা...
+পৌরনীতি ও সুশাসন ৃ /গাগ্ঠীদিদ FIAT FMD A FTE, FON. গলি Rey
+১. মনোবিজ্ঞানকে আচরণের বিজ্ঞান বলেছেন- জন বি ওয়াটসন।.. তর a whee 4
+2. ‘Psychology’ শব্দের উৎপত্তিগত অর্থ আত্মার বিজ্ঞান। | অংশীদারি ; @ আশিয়ান রা
+তু, SAREE aR আচরণের SER শত CEI ক্রে-- AAT Ne উন oe
+৪: সমাজকর্ম পেশার রয়েছে- নিজজ্ মূল্যবোধ ও নীতিমালা । ও ও: steed 43 নর @ সমাজকর্ম ও সুশাসনের Toa
+৫. সমাজকর্ম ও মনোবিজ্ঞানের সম্পর্ক- একপাক্ষিক। _ সির রথ ৮৯৬5 গু) |
+, পৌরনীতিকে নাগরিকতার সাথে' মল বিষ বলেছেন_ | ** গরিকল্পনা ও প্রণয়নকালে ্‌ ৫
+| রাষ্ট্রবিজ্ঞানী ই এম হোয়াইট | ছি ce ate i চিনা বিশেষ গরুর দেওয়া ,
+|. ৭, সুশাসন হলো- গতিশীল ও চলমান ধারণা। i, মানবীয় আচরণের ওপর 1:87
+৮. সমাজকর্ম সহায়ক ভূমিকা পালন করে_ পৌরনীতি ও ॥. মানুষের উৎপত্তি ও বিকাশের ওপর |
+সুশাসনের অনুশীলনে। নিন 11 4৮১7 ;
+SS ae
+ET হা Cy a STE 1 iii 1,311 মর
+৪৯. উনি রাহ জ্দকা রানা রিতা ৬, সা bala hia! ae তি oi
+০৫ বান : 1.7, ব্যস্তি আচরণের সঙ্গে জৈবিক এবং সামাজিক উপাদান সম্পর্কে. :
+অপুিজ্ঞান @ কাঠামোবদ্ধ ্‌ গু iii, সমস্যাগরস্ Pisa সামাজিক সম্পর্ক নিয়ে 8
+মার্কিন মনোবিদ জন বি ওয়াটসন মনোবিজ্ঞানকে প্রথম আচরণের নিচের কোনটি সঠিক? হি Ee
+aaa হিসেবে চিহিত করেন। ওয়াটসন প্রাণী আচরণ, শিশু বিকাশ @ isii ; @ isi
+| উজ দি eNO Ae ne রে 117, 7737 9.
+ts) eral Psychology’ তে ওয় টস নকে বং, . শতাবীর অন্যতম f ৬৪... “জামানের রাজনীতির প্রতি ঝৌক
+পুরোধা মনোবিদ হিসেবে আখ্যায়িত করা হয়। Se ah ay aire ক যা পা
+৫০. ‘Psychology’ শব্দের উৎপত্তিগত অর্থ কী? Paw হই সুভ্দ এত ক্লে চাক? Se বিষয়টি নিচের কোনগুলোকে নির্দেশ করছে? Aer cor বলে চক্গ...
+. ৪ প্রাণের বিজ্ঞান .: 8 প্রাণীরবিজ্ঞান ..২ - 1. 1 ১০ = ০ ae
+৫১. জ্ঞানের কোন শাখা মানুষের বাহ্যিক আচরণের TE রীণ iii, বিবত ৮১ র . be
+@ সমাজবিজ্ঞান: : @ মনোবিজ্ঞান হা eS O19 ২ |
+@ পৌরনীতি 5 ge en ee 9151.
+€২. কোন পেশায় নিজ মৃদ্যবোধ ও নীতিমালার প্রভাব লক্ষ করা যয়? /6r9/ ৬৫. পৌরনীতি ও সুশাসন এবং সমাজকর্মের সাথে APO দিক হলোনু, (/
+emu  @ eam |. % BOR নাগরিকের কাপ সাধন করে নি
+Owner ... 8) রাষটিজ্ানে::. ... |. i সমাজ ও রাতের বৃহ কল্যাণ সাং করে. টা
+৫৩. সমাজকর্ম ও মনোবিজ্ঞানের সম্পর্ক কেমন? Mogae : .: |... 1. রাষ্ট্রের উন্নয়নে কর্মসূচি প্রণয়ন করে
+ও. একপাক্ষিক _@ fetes - ' নিচের কোনটি সঠিক? . . eke Pt
+@- fants . @ বনুপাক্ষিক Se rarest গু ০ i Si সি @ iSiii . = ON
+és. canon a Anion Uevreniccenns 1G So ee eo
+07৮৯১%৯১ i রাজনৈতিক আচার-আচরণ |
+@ সমাজবিজ্ঞান @ নৃ-বিজ্ঞান | 505 |. মানুষের রাজনৈতিক সম্পর্ক নিয়ে os ae
+@ মনোবিজ্ঞান . @ অর্থনীতি: el. বি = |
+৫৫. 'নাগরিকতার. সাথে জড়িত সকল প্রশ্ন সম্পর্কে যে শাস্ত্র ‘ 1১ ০ রর
+| TE eae Se হানা ৃ
+[ @ জন মিলসের  @ ই এম হোয়াইটের Te 87:11: Lie. ss" @
+| €) জন লকের ® Hutter  @ নিচের অনুচ্ছেদটি পড়ো এবং ৬৭ ও ৬৮ নম্বর প্রশ্নের উত্তর দাও. :
+৫&. নাগরিকের অধিকার, কর্তব্য ও সুশাসন নিয়ে OY সাবেরা সুলতানা দ্বাদশ শ্রেণির ছাত্রী তার মন-মানসিকতায় য় বেশ কিছুদিন.
+রে পানা দরে, | থেকে অস্বাভাবিকতা লক্ষ করা যাচ্ছে। কলেজের একজন্‌ সহকারী অধ্যাপক
+@ পৌরনীতি ® সমাজকর্ম কঙদেজ/ | যিনি বিজ্ঞানী হিসেবে পরিচিত তিনি সাবেরাকে বেশ কিছু বিষয়ে পরামর্শ
+| উপ ১ she ও ইন
+৫৭. নিচের ও চলমান ধারণা হিসেবে চিত করা যায়? Re ee arama ties eee eee eae “
+.@ অর্থনীতি @ সুশাসন (or | ৬৭, অধ্যাপক সাহেব কোন ধরনের বিজ্ঞানী ৰ *
+hy | ৬৮. অধ্যাপক সাহেবের গবেষ্ণার বিষয়-_ টং ae
+@ সমাজকর্ম © জীববিজ্ঞান 1, মানুষের আচরণ | ১
+কির
+৫৯, ¢ ও সুশাসন কোন ধরনের ৮ ট
+'' ক মৌলিক সামাজিক বিজ্ঞান ১১১০4 : 98 ১
+] @ মৌলিক মনোবিজ্ঞান @ মৌলিক পদার্থবিজ্ঞান, ৪) 9 ॥ও॥| @ isi 3১০২ স্
+টি pre 1১ ও) 1378. oy. +> গু
 
 ---
 
-<!-- Page 8 -->
+## Page 5
 
-© Blom ‏اله هلا علمارجيته‎ O ‏طلعدلا' إعلشفا' لهك‎ GB)
-‏ش‎ | sh apie ay ©
-‏هدعلا 8 علتبائظ‎ sbellbIBlby ledearle “ ‏عا‎ Leta
-ie |, Bbthfete' sb ithe) atalpale &
-DI biblh ‏علسازهيه‎ Ydodie ‘aly ‘elegy wela shir ©
-Gils ‏علط ضرعا علعمازطيه زجه رس رورهط‎
-Oddie ‏عالسرقاك ه‎ WH bole del) ‏ودماله"‎ Bade ©
-: ' [lee leloabj-b 6
-© 503061 wh sou waste ©( BOT spin sdompuy paytle G
-BBoT by sodomy de) )© ss0T ww 5021703 dp) ©(
-” 2 ‏بودمازع تضلط علط تطئدة‎ Bled Adopodosmuy, ‘one
-
-HEM Sl Unde? bale plea ‏ملطاماخوزتث‎ 6
-
-!! © - ! ©
-- ELA ‏تمه‎
-‎Hite ‏ب‎ cake & ag Ae
-* belelelte ‏ه وهنا‎ Abb) Boyllabllie “1!
-lle ‏عللعلزولظ‎ Bub labielte 7+
-Ress - ‏هدماج عتم‎ Bajteloab| arisia “esc
-© war ® man © HU © ! ©
-er ‏ا‎ Glib) Badte
-Belleable “1
-BIH ‏عالطملا‎ bile BUDIeOR| ‏بوإشالجله رض‎ breed 6
-٠ ١ ١ ‏إطهفلط‎ eb ‏هلرتطللكطلج طتطا‎ bbe] lb) ‏علممااحيت‎ [alS Ais,
-. ‏بزعف” عللسزماك 5 علاضظرعف رجفي علط‎ Sura BI Ble OP thle
-
-© wori® . ‏!ذا‎ 9
-
-manr® Wer® ‏نوا © !5و‎ ©
-
-‎alteld9‏ عازوظي؛
-شاط عله ياعشيانا 6 ‎ina) 4 Sb JL‏
-!4 علهع عيهرتهاه ‎Bib Oplla‏ ;
-‎BRIA 1‏ جنسه ‎Bld‏ .
-‎٠‏ 686 تملاظيل لج :8 ‎—Ahdts Brite loleltale‏
-‎.wau® nar ©‏ 9 !إن !!!
-
-‎Want ©
-2 a
-
-‎SUbIBls ‏عالعلازعات‎ BRIE 7+
-
-‏5" هلججسرج١‏ هالفغمم ‎ABAD‏ هلخ -
-‎ua: ©‏ © !!ه!!! ( !ه!! ‎١‏
-‎Bare!‏ تطلس لع ‎belle‏ 5
-!!!"هلزج عالط لفاك ‎BUIRLD‏ «زجهجهها مهنا
-!71 ونلتلما مإإخطشط! هله ‎labslole © balla [lb BIDE‏ قلطلا
-‎Blodiele IIe) >!‏ هاتتعاظهاظ ‎Rbk Bib‏
-
-‎Ula ‏هلها‎ Bieojenp|-f ‏جا إمله‎ “286
-Wat © "a! ©
-‏علريظ؛‎ Qlelb) Bare}
-‏علسائض‎ bd) ‏جهو ه‎ ‘alas BAIS “H!
-
-‎Walt ©
-
-‎Mout ©
-
-‎Wal ©
-
-‏5 ' عا زوعلا ععامطلكا علعلزهازع هقلط هاجائاها ‎BIB‏ | هالع مإلتوظ ‎ble‏ نما
-‎Bb, © >‏ © مره
-
-‎Rs © ‏علكلها‎ ©
-
-‎5 , eppia
-Use bd Leta Blain bo) ‏علعلاتماظ‎ Lee) ‏خخاته‎ bts ‏مالعا زهات‎ "OBS
-
-‏علعازهاط تير للدم وقلتملخا ‎[Pelle BAYS)‏ هلذة ‎Bllnls)‏ علعماض
-
-‎©
-
-‎“lait ‏عكءالعاماظ هدزما‎ & Sill ll) ‏تملعزاظ هلئكيزاماتط‎ BUIielaliele "D6
-
-‎© AC ADAC ‏عالص يعمس‎ © adic 8045 ‘HEA ©
-‏علاتمر‎ CBAC “Blbtelie WRIT GH) badile COAE “Ald? Mellen ©
-Ueb red ‏ملع ها زه هقينا تلطه ضجدا جروا‎ hb) Iehfeple ‏مالي‎ 420101305 6
-‏ملعلطدظ‎ SOR] pur ]91!505 @) ‏علولطئن‎ SAMO] pus 181305 9
-B2Bhle AHO] ‏ملعلهتة )© 031305 #نام‎ SOO] puw 5901505 @)
-‏«اثمائه-‎ eeabjialtele ‏هلتج‎ belie "@DE
-© wari © mar® War © war ©
-‏هنا‎ [Bed [ob ‏عاذوازج إ<هاضا‎ 8 Llain ‏علككلها‎
-
-‎Bilal? DH aan‏ هلط علعاضارعه ‎Blecdi>‏ رع افا 8 علطيوظ
-
-‎: Bid Ibfob [bb
-BlBloicrrcl ate Bifickle Boajtele & lol ‘Bild ben Bilal) <١: '!
-© maitre Wal © walt ©
-
-‎bee gel Barty
-. BOD [BS ‏تاها‎ bIbblolissic 8 bata
-Jolktule ‏علعليوظ‎ 8 leh ‏هازع"‎ Bllasbi> agisricke MPA Bille ‏!!!ها‎ ٠
-BIDE [BS ‏مزتلاو‎ Bi fletele
-, ‏هلما طايه" ماما 8 علسليوظ‎ Bibelle BOyb) ‏(<هلاتماظ.‎ sdialiielle .:!!
-‏كته‎ |S
-
-‎lB ‏عأزيوتك‎ ble ‏علس رفخ تعيض‎ LoD ‏بجوو راع‎ Sialic {Hes 7!
-: ‏خاظط-‎ “Be Job bleab] ‏عابعل لاط‎ SBI ‏هط‎ ]< diblaltele "5
-
-‎j © Warr © mauw®@. mar® : 1 ©
-
-‎| Sele alleld) andy
-
-‎"Bib ‏هلطلعه‎
-
-‎Perle DAS ‏ه‎ Atle ‘Bedhlo ‘salio-biVta ‏!!!علا اإظتهظ‎
-
-‎Bid ‏عاتمهما‎ BIRD) Jolflew Bible 8 freee. .!!
-
-‏+7 تعلو إإطضاظ ‎HIRD‏ غلتدها هنظ 222
-
-‏لظ ما إططكات
-
-‎maw 9
-
-‎0 flea ©
-
-‎Gllericn BA BL Iain Bible "5‏ (مإظعاتط ‎1b) Bare}‏ هلعل اتطط
-‎G‏ (ملاشبراله & علمبلكلنا @ كلتا ره وديا
-‎lead) ©‏ © لرجهفاطا
-‎OBS Ble}‏ طتطة
-
-‏5 عاإتطظاظ هالفظتترظ ملعاال وطهزوتا ترما ‎BloQ BLIE BIRD‏
-
-‏للع ‎O26)‏ ورم |
-
-‏عللمه العف ‎Bla‏ هاإفظام ‎Qiisdicto elle‏ مله هغا لا | ‎JO,‏ جا علعلملا ‎DIR)‏
-
-‎| BIS ‏مهما‎ LO) oIBi> ‏هملاس‎ 8 Led ‏مإإطائظظ نطلا‎ bby BILE
-
-‎Us BI] [Odette | D> ‏ومالطاملفى‎ Died SSAPBlo pid [Bolle
-
-‎7  :ةزلم‎ Bog Bea Bho DDE 5 806 Arle ‏هاه تسسطلع‎ Barb}
-Morr © wau@® ‏لهالا‎ © ta! ©
-eb Olle ‏لسع‎ a2)
-Wokb2ls Ship ‏هاإتعطلفا رطا »علاط علعزرعاطرعلتعا‎ Bbisbb) a
-
-‎etal ‏هلظ‎
-
-‎Bip! elf BJ) ‏هتلاض‎ dbir Blab) BIO) ‏إجهتاءله هترضظ‎ “H
-Helpab dlaliclic ‏ه <لحه عاط‎ olen) sblaiielic lal)
-
-‎“ODS‏ علعالها هاا & ‎{lle Dlotthee) bhrdlaliele‏ «ثملا-
-‎wart © mor © mor® a! ©‏ ©
-‎Bare}‏ لاله عللوط؛
-‎bhi “I!‏ & للاطاتهظ صرطما-ي رعهظ ‎(eld) Lain‏
-‎@lalitelle ‘H‏ زجهورتاظ ‎Melle‏
-
-‎ned es Pero anlcside
-
-‎6
-
-‎coe
+১৬৮ | | _. পাঞ্জেরী সমাজকর্ম প্রথম পত্র শর একাদশ-ছাদশ থে
+ok সমাজকর্ম ও অর্থনীতি, সমাজকর্ম ও জনবিজ্ঞান eo
+১. অর্থনীতিকে সম্পদের বিজ্ঞান হিসেবে আখ্যা দেন - এডাম ক সমাজবিজ্ঞান . @ সমাজকর্ম
+ম্মিথ। . @ জনবিজ্ঞান PORIGIEIAG! ৪
+"An Inquiry into the Nature and Causes of the Wealth of Nations’ ৮০, শাহীন সমাজস্থ মানুষের কল্যাণ চিন্তা করছেন | এক্ষেত্রে তাকে সহায়ত
+্ম্থটির রচয়িতা- এডাম Fare | করতে পারে_&রগ
+৩. অধ্যাপক এল aay অর্থনীতির সাথে সম্পর্কিত বিষয় হিসেবে চিহ্নিত |. সমাজকর্ম
+করেছেন অসীম অভাব, সীমিত সম্পদ ও সম্পদের বিকল্প ব্যবহারকে। i, রাষ্ট্রবিজ্ঞান ৪.
+৪. সমাজকর্ম ও অর্থনীতি কাজ করে-_ মানুষের জীবনযাত্রার মান উন্নয়নে | ii, TEN |
+৫. জনবিজ্ঞানপ্রতায়টি প্রথম ব্যবহার করেন- Achille Guilard | নিচের কোনটি সঠিক?
+" ৬, জনবিজ্ঞানের ইংরেজি প্রতিশব Demography’ এসেছে_ গ্রিক শব্দ Demos @ iSii i Gili @ i iii ও 1374
+ও Graphia থেকে। ৃ ৮১, PM Hauser ঞ101)0087-এর মতে, জনবিজ্ঞান অধ্যয়ন Bea
+৭. ‘The 5%%'0/017/917 গ্রদ্থটির রচয়িতা- PM ভান ৃ ও [34
+Hauser and O D Duncan. ast . 1 জনসংখ্যার আকার নিয়ে :
+৮, জনবিজ্ঞান আলোচনা করে-- জনসংখ্যা সংশ্লিষ্ট বিভিন্ন র্‌ a, আঞ্চলিক অবস্থা নিয়ে
+we নিয়ে। _ Beare 1. জনসংখ্যার বণ্টন নিয়ে |
+৬৯. কোন অর্থনীতিবিদ অর্থনীতিকে সম্পদের বিজ্ঞান হিসেবে আখ্যা দিয়েছেন? নিচের কোনটি সঠিক? 7 গা
+রা [evn] 191 , ৪131. © 1711 @ iii sii &
+@ আলফ্রেড মার্শাল €) এডাম স্মিথ  অনুচ্ছেদটি পড়ো এবং ৮২ ও ৮৩ নম্বর প্রশ্নের উত্তর দাও:
+@ এল রবিনস © পল স্যামুয়েলসন . Q| রনির বাবা একটি কলেজের অধ্যাপক। তিনি যে বিষয়টি পড়ান সেটি কীভাবে
+৭০, ‘An Inquiry into the Nature and ‘Causes of the Wealth of | উৎপাদনের সীমিত উপকরণের fea ব্যবহারের সাহায্যে মানুষের অসীম -
+Nations’ SUCH রচয়িতা CBr eer “| অভাব পূরণ করা যায়, তার বিশ্লেষণ করে| ee সুদ we লেজ array
+এডাম স্মিথ: @ আলফ্রেড মার্শাল + |e, উদ্দীপকটি কোন বিষয়কে Sete করেছে?
+Oat = ও পলস্যামুয়েলসন . |  @ অর্থনীতি, — ... ৪ সমাজবিজ্ঞান
+৭১. এন রবিলের সংজ্ঞা অনুযায়ী অর্থনীতির সাথে সম্পর্কিত বিষয় কোনগুলো? : |. ) পৌরনীতি. OAS ১... 9
+=a , a /£রকারি বরহামগঞ্জ কলেজ গব্চর মাদরিদু/ | ৮৩. উত্ত বিষয়টি আলোচনা করে থাকে-_
+€ দৈনন্দিন জীবনের সাধারণ কার্যাবলি pce Taal Se ih, বিনিম্র ও বাল... re
+; @ অর্থ উপার্জন ও ব্যয় ূ রর ঠা, মানুষের নৈতিকতা. . :- . রি
+ৃ @ উৎপাদন, বন্টন ও ভোগ গা 9]. (নিচের কোনটি সঠিক? ee 8০7
+Pia. সমাজস্থ মানুষের জীবনযাত্রা মান উন্নয়নে কোন দুটি শান্তর স্সিনিতভাবে | . 1397 Oi - 8911 : 77310.
+| আলোচনা করো? /জদ/ ০ ek সমাজকর্ম ও চিকিতসা পেশীর সম্পর্ক...
+€ THe TEER: ও) FEES অর্থনীতি : 9 ১. মানুষের দৈহিক কাঠামো ও জৈবিক কিয়া সচল রাখার চাহিদা ই
+২... ৭৩. অর্থনীতি ও সমাজকর্ম পরস্পর HATS কেন? Abe cova, 787 act eS লা
+@ উভয়ই সামাজিক বিজ্ঞান ES প্রক্রিয়ায় সহায়তা করে সমাজকর্মের-_ দুটি প্রধান শাখা।
+© উভয়ই মানুষের আচরণ নিয়ে আলোচনা করে... . .. | ৩.. চিকিৎসা পেশায় সমাজকমীদের তুমিকাকে বলা হয়-_ সর্বাত্মক সেবা। .
+iy @ উভয়ই Oikonomia থেকে উদ্ভুত - ' era ১0185. সমাজকর্মের সাহায্য CHM: গুরুত্ দেওয়া হয়-- সাহায্যার্থীর নিজস্ব
+@ উভয়ই জনগণকে স্বাবলম্বীকরে fen a ৮5 828
+98. TENT কত সালে Achille Getard জবি রতয়টিকে TI on See as : মা salle কঠোর
+করেন? /ara/ ৃ ৃ্‌  '. আইন প্রণয়নের মাধ্যমে। ২:
+সের lear 1৭. আইন পেশায় নিযুত বৃত্তি হদেন_আইনজীবী |... ভার
+ৃ @ ১৯৯৪ সালে ঘি ১৯৯৫সালে a @ ৮, আইন ও সমাজকর্ম উভয়.পেশাকেই বিবেচনী করা হয়-_ টা
+৭৫. কোন কোন শব্দ থেকে ‘Demography’ শব্দটির উৎপত্তি হয়েছে? /ঞগ ৃ ৃ সেবা প্রদানকারী হিসেবে। Hoe = ১... “শট
+@ Demo ও Graphia @ Demo ও Graph ৮৪. মানুষের দৈহিক কাঠামো ও জৈবিক ধরিয়া সচল রাখীর জন্য RTE
+@ Demos ও Graphia ও) Denioes@Grapia =» @ ৮৬১৭০
+৭৬, ‘The Study 744) গ্রন্থটির রচয়িতা কে 1/গ/ : “.. |" ' করতে পারবে? rer গছ Gar ম্াবরেটেরি PROSE হাক্/
+@ PM Hauser and Duncan @ EM 1016 014 0109৫ . ... @ সাংবাদিকতা " : ' @ চিকিৎসা
+@ Mak and Gloud -® ‘Aedrian and white ee €.আইন' .. :. @ awry. ৫
+ফিলিপ এম হাউসার (১৯০৯-১৯৯৪) একজন প্রখ্যাত মার্কিন ' | ৮৫. চিকিৎসা ক্ষেত্রে সমাজকর্ণের নশাখা সহায়ক
+F জনবিজ্ঞানী। ত্রিশ বছরেরও বেশি সময় তিনি শিকাগো,বিশ্ববিদ্যালয়ের | . ১ 93 WT
+জনসংখ্যা গবেষপা কেন্দ্রের পরিচালক হিসেবে দায়িত্ব ' পালন @ x .'. @ র্‌
+করেছেন। তার রচিত বিখ্যাত বইয়ের মাঝে আছে: "The Study of ৩টি .. ৪টি . @
+Dien," " "Study of Urbanization"; mM Population ৮৬. পেশাজীবী চিকিৎসায় সমাজকমীদের কীবলা হা ae |
+৭৭. জানবিষ্ঞানের আলোচনার মূল প্রতিপাদ্য বিষয় কী? /৮%/ |. © FANE সেবা ane @ ১১৮ 9
+ঞ আচরণ সম্পর্কিত তত্ব" &) জনসংখ্যা সম্পর্কিত তত্ব .  €) সামাজিক সেবার অধিকার @® সামাজিক সমস্যা নিরসন :
+. € অর্থ স্পর্কিত তত্ব... @ সামাজিক সমস্যা সম্পর্কিত তত্ব €)] ৮৭. সমাজকর্মের সাহায্য রক্রিয়ায় কোন বিষয়ের ওহ পুরে নেয়ার
+৭৮, জনসংখ্যা AGG সামহিক চলক ও বৈপিষ্টের সুপৃঙ্খল অধ্যয়ন @ সাহায্ার্থীর বংশ মর্যাদা ha uy
+_. সম্পক্ির্ত বিজ্ঞান কোনটি? /97%দ% €) সাহায্যার্থীর নিজস্ব মতামত ও সিদ্ধান্ত ' ১.
+ও ধনবিজ্ঞান ও) পৌরবিজ্ঞান.. ; © সাহায্যরীর অর্থনৈতিক অবস্থা ১
+@ জনবিজ্ঞান © নীতিবিজ্ঞান |... গসাহাযা্ীর পেশা. ২... 6
 
 ---
 
-<!-- Page 9 -->
+## Page 6
 
-(©) دتخمظرتعاة جاروعظ ‎bikes‏
-‎‘ade ©‏ علجناتهاظ كتانج 8 ‎JB) Bible fella‏
-‎GO‏ علجااتهاظ ‎SRIfelle‏ رعكنا-هرجرعقنا
-© جم إطهفانا عله عللسرماك ‎DISS)‏
-‎Sy‏ جلااتهع هللكظم هاده علزمالعلة ‎[SYS‏
-
-3 die ‏هلزتملزه؟ إجهتاطظ‎ lake ‏ءا إجهة تملظ‎ “AAC
-© Lely} ‏مغرو‎ tia © Pela ©
-١ Meal “bj kia © ‏معطا‎ “b| “akin ©
-
-© ‏<تماتهطة‎ [elem die Ib) Ane br - ‏إجهو عل‎ BlnIBALI bofSab IIe, 5
-© Wise Mmal@® mar © 1a! ©
-
-bla BIG ‏هلكات هافش ١ه طاإلعتقع هملع يطاراف‎ Bare m
-
-2 ae
-‏علمماتر‎ Mlle ‏عالسازهاظ‎ Yh ALbIlefe ‏عللطس]'‎ 0
-Eds ‏مالعا‎ bee ‏جاعلا علممائط‎ EMIDDE I, ‏عالع الها‎ ©
-
-© وكا تنما عل ‎ely‏ اط د ‎as‏ هتكن
-
-® ل * لع الما ‎BABI‏ جلغبر ‎BIRD] DENA sb‏ عتطيه
-‎[Bb‏ هنا
-
-‎Bb} able Rb Sop dalle able Dated! Hele Sin ©‏ مللعطامط
-
-‎lke‏ & واإجعاط
-‎baa ©‏ علإناتهك ‎‘dleske Dlaliielle‏ علكالها ‎“[eUGle>‏
-
-‎dd) BEBle BLIND) diallnle polalklc 8 Labb “DAG Ea
-
-‎© 2 ne pak Son ait © bea Bake BO 5 ‏هقالع‎ 9
-, ‏إظهلط‎ Bladitele Sip eh © bead] Baye ‏كانه ه حاظ‎ ©
-‏ضير طتططما‎ laste leleablbe lab) "bE 6
-PI) 581503071 puw seidosppug ole ‏(خللع اكز‎ ®
-bp) BIGOT pur vodopUy ile dy ©
-Ik) SOTO] puw sdompUT deta belies)” ©
-2b) PTO] pue sdouy be dey S ©
-/ Bld Alole 430100011771017 ‘one
-Wat © Wat © tat ©
-‏عالعظة‎ gyi)
-: ‏مقاط‎ outa 8
-‏جلجلتك‎ B ‏جهنا‎ [bid] ‏عالكازهاظ‎ BA ‏غلءازماطاطمها «لذة‎ “MI
-9 ‏ماك حتقئده‎
-Ablibd) Bible ‏بههنا‎ « Bb Reb) ‏عالعازعاث علدماضونت‎ 9 lois 0
-‏سبتسررفه هنا‎
-‏زجه ةراض « علصا مالوتع‎ elaliells MIE) Dd ‏ملجازتهاظ‎ lalls) >!
-—bBlb Bolin ‏علط زهاج & علعزها زه املظ إجعتلطظ‎ “SA
-© wort © ‏إلهالا.‎ © wer © ‏له!!‎ ©
-‏علزوظة‎ gil) barney
-Rbihd! BilakbIy
-8 lelifain Wea} br ‏علساهاه هط «اجة هإنا عللطزوزة (مطترهرها‎ H
-‏ضيه‎ leo) 5 ‏عللجعقة‎ dialiielic
-wkebAbD| ‏ه‎ Qld ‏علعلاعاظ‎ “Pielke ‏عللعازعاظ «لعفاط'‎ “Hy
-‏مالعرهقعه‎ Bur|sOd) b bide] ‏ملطلتعاظ بيبطك‎ lalls) |
-[Bld ‘We lab ‏نالع‎ Gibb lalple ‏علطزتهاظ‎ SIbeablinlte 5
-
-‎BS
-
-‎6
-
-‎6© maw ©
-
-‏لوده ووو ووو ووو ووو ااا ووو و ا و 80
-
-‎(Fora ‏روس‎ HRA PESMOS fla ‏رجتماظ‎ Adelle SH ١ ‏فاتملا‎ JO]UZ doh IS2b WBla | ‏0م941 00للار2]‎
-‏هلها‎ Lin BEWARE Gb Bb allerogla ‏زع‎ BOUL Blelliebin BadklebiAll. Ih) Hdl abeIBlae
-
-‎i lok Mate nad aaj i 8
-
-‏اوم ممعي عا ممم موه وعد لمم ماو مسو مومه ملا مام 0
-
-‎١ 7‏ اللسس اس
-‎Cor feuaw) ae‏
-
-‎6 0007 Want ١
-
-‎: Wal ©.
-met ® 3
-
-‎Nal ©
-PANG
-‏متهم عه‎ iy gag aie» ae 1
-‏متهم‎ angle ‏ماتععسه‎ wile Boal 8 feos * ae "
-
-‎- We Ode Shite ARilolaliele 8 ‏هلطعلازج‎ BIW ٠!
-bbl BUR ‏كلو‎ glaale BUIcltale B bbl) & jedialiele- |
-‏زوتعلتط‎ Uhm BIC abe Oke ‏علق عمقت عاغتماة‎ eli Abs
-
-‎mgatt © Meu ®
-Wal -® ‏وك‎ ©
-dbGlle Aol) Bartel
-. ‏دلزججاظا‎ Siajitellc ‏ع‎ SAIMaIs LILES BleIBH Lab] Ww
-Moye IS} Biel.) Bible Bald) ‏علعلرتهماظ‎ “|
-able BLIGE ‏إطلعنا‎ RIRIS 8 ‏علطلها‎ 1١ ٠
-dee ‏ماتكهط‎ Lm lan) Mb) ‏ه علمراعها علطاعا ينظ‎ Qi 0
-. ‏هاساإههاط‎ © 22 Ajiepia ©
-bisabjaie ©  wepke © Db) ©
-* dif QI Babe dhlio ‏وماظ‎ Sled Bishb)
-" Lb) ‏عللالطشياتظ‎ bea] Lda Opie eB Mle Bld alas gb¢
-Sibb| BAYS blellele 8 ‏كإزعطا‎ lel) ©
-‏إططتاظ‎ Ribs ibe 8 bblia ‏عاذاظ‎ ©
-bblla ‏غارهاوسررجظ‎ & dlaiitelle ERI ©
-. * bblia ‏هلع عللطازعات‎ sep aide ©
-dh] ‏هلإتمللة1‎ BROAD) 7
-‏وه‎ hte kB ‘pis Bison dialile QUA) 8 pla abe
-22) ‏رط‎ 53014! puB HAID belts) ©
-he) bole. SENAID PUR SESIAID ‏مال الوم‎ ©
-2 bd ‏بررط‎ SEHAID PUR SITAID pits) ©
-ke) bole SEAT PUR SIAID ‏ماوعا‎ ®
-—BfodQ ‏ملظ‎ 521440 lajbBRE BAI UBlle) “SHC
-mgt ©( Mol ©
-wat ® eS)
-loge Ser
-bold dic|blte Seip ia ‏عمو‎ “jdbb| &
-REARS “eal I
-‏وكجهغم‎ thir ‏هلبتطىا ' هفرع‎ +!
-- ‏هإتماظ علداخله! «إنتلاهاءا‎ bd
-Hedland ‏عأزيوته‎ laste Dlsllale) pllle ‏علولملل|ةزتهعظ‎ biiiedialite ‏؟ ما ؟*‎
-© ‏رمحتت هااا‎  afnd) Both) Bayly © Sige ‏ماقلغت'‎ ©
-‏هلإكظتمرض هرسضرهما جطاغادلا كلتل إجهة راض ماإغرسقه‎ bie ®
-Bed ‏هازئمز روسل‎ HIM] ‏«الجتطسا‎ © JebIBilo ‘blblte ‘Laitele ©)
-BER|SI6
-HURL! ‏تررم‎ BIBS pug 8 ‏كلهي علتفهط‎ Kindle ©
-—hBlb lok Bip | ‏حاتم لاهو‎ eda sb ‏علءا رهاط تعزظ هف رتاظ‎ “Ob 6
-‏هار <ستهاج @ <ملعلادلك هفرعا‎ BRI ©
-Salta bein 9 ١ , ‏عللعاالهاك ماإغائطءا‎ ©
-pos
-1h sirom wojin 1 1 11030 ‏يز ز‎ *@A¢
-
-‏مللاهلقا ‎fecblaliele‏ «زعا مله ع ‎sata qt‏ طلا
-
-‎6
-
-‏ت
-
-‎0
+f | is ঃ
+| | ,
+্াঞ্জকর্মের সাথে জ্ঞানের বিভিন্ন শাখা এবং পেশার সম্পর্ক ene |
+WW. ই অজিত storie অনাথ দাহ ST ৯৮, Pel iil a নহে 3
+ক সমাজকর্মের মাধ্যমে. €) মনোচিকিংসবের মাধামে পা... @ শিক্ষকতা
+@ সাংবাদিকের সাহায্যে. ও আইন গরণয়নের মাধমে oO . . 8 সমাজকর্ম রা
+৯. আইন পেশায় নিযুক্ত ব্যতিবর্গকে কী বলা হয়? /জদ/ ১০৯৮: 3
+@ আইনজীবী ... & পরামর্শদাতা এ ee eh © সামাজিক নিরাপতা .
+@ সাংবাদিক @ গব্ষেক @ @ আইনগত অধিকার @ “itr অধিকার €.
+৯০. কোনটি পেশাগত সমাজ কর্মের অন্যতম হাতার হিসেবে কাজ করে? a নী ও বাজে কিট OTM A AE lie নর
+| @ চিকিৎসা @ আইন a জনমত গঠন @ পরীরিল রন্ধন ৭
+€ সাংবাদিকতা প্রকৌশল @| ০) মনসিক সুস্থতা @ কর্মসংস্থান সৃষ্ট ভ
+৯১. আইন ও সমাজকর্মকে কোম ধরনের পেশা হিসেবে বিবেচনা করা হয়া | ১০১. কোন বিজন একটি তত ও ্যবহরিক Fear হিসেনে গড়ে উঠেছে
+@ গড়ে উঠেছে?/ভদ/
+@ সেবা প্রদানকারী @ সাহায্যকারী — @ রাষ্ট্রবিজ্ঞান ০১০৪
+উন @ BRL og, শিলবিপ্রবোতর সমাজব্যবসথায় সামাজিক সি
+৯২. আইন ও সালিশ কেন্দ্র নামক সংস্থাটি নারীর অধিকার গ্রদানে কী ধরনের ghey am
+ভুমিকা পালন করে? /ঞদ/ | পেশায় কাদের অংশগ্রহণ বাড়ছে? /ঞদ/
+@ We করে তোলা : ) আইনি সহায়ত প্রদান @ সমাজবিজ্ঞানীদের @ seat .
+@ নারী ক্ষমতায়ন বৃদ্ধি . ও শিক্ষিত করে তোলা গু @ রাষ্বিজ্ানীদের @ মনোবিজ্রানীদের @
+৯৩. সমাজকর্ম ও চিকিৎসা পেশীর সম্পর্ক eR : era nee
+/ভাইড্রাল কুট Ors লেজ মতিরিগ ঢাক! সম্পর্কিত জ্ঞানার্জন করতে পারে? /er7/
+7. উভয় পেশা মানবকল্যাণমূলক : @ অর্থশান্্ @ নীতিশাস্ত্
+উজ ee ae ae nes হর 0] @ দরশনপান রাষ্ট্রবিজ্ঞান FY
+ae ¢ ae "১০৪. জনগণের অর্থনৈতিক কল্যাণ ও সামাজিক কল্যাগের পরম্পর সম্পর্ক
+রোগীর রোগ নির্ণয় ' ৃ oe) ae 9
+1 ROR সাথে CMAN . | ১০৫. কোনটিকে অন্যান্য সামাজিক বিজ্ঞান বা পেশার সময় বলাযায়? ny Le
+ii, পরিবারের সাথে যোগাযোগ রাখা, @ সমাজবিজ্ঞান € সমাজকর্ম |
+নিচের কোনটি সঠিক? কে তি sy, পট রাষ্ট্রবিজ্ঞান মনোবিজ্ঞান গু =
+@ isi @isii @Oisii-  @Liisi @ ১০৬, সমাজকর্মের মূল্যবোধ হচ্ছে-- /উদ্বধাদ/ চি
+১৫. মানবাধিকার লঙ্ঘনের প্রতিকারের সো ARS পেশাহন-.. | 1. ্য্ি স্বাধীনতা
+॥ mente ...:: 3... Re naire nity |
+1 সঠিক) ইহাই: নিচের কোনটি সঠিক?
+7. @iSii- ৪1. 7৩7 @| ১০৭ নে টি বাহ |
+নিচের অনুচ্ছেদ্র্টি পড়ো 'এবং ৯৬ ও ৯৭ নম্বর প্রশ্নের উত্তর দাও: : - - 1, সামাজিক সচেতনতাবোধ তু
+ময়িদা একজন উন্নয়নকমী। তিনি গ্রাম ও শহরের শিশু স্বাস্থ্য নিয়ে কাজ ॥, ব্যত্ির দাত ও কর্তব্যবোধ
+করছেন। শ্যামপুরের শিশুদের নিয়ে কাজ sae গিয়ে তিনি লক্ষ করেন. | ii, বসতির আত্স্র্থ বোধ
+এলাকার অধিকাংশ শিশু বয়সের তুলনায় উচ্চতা ও ওজনে কম। এক্ষেত্রে তিনি |  : নিচের কোনটি সঠিক! |
+জর রা =e @ isii @ isi ৪ 7৩18 - @Qiisi @,
+' করলেন? /27% ৃ তর BE পরিমাপ. | ১০৮. পৌরনীতি ও সুশাসন মানুষের মধ্যে (দু
+@ সমাজবিজ্ঞান ৪ নৃবিজ্ঞান "7. ভাতৃত্ববোধের উন্মেষ ঘটায় gfe ৭,
+@ চিকিৎসাবিজ্ঞান.  @ মনোবিজ্ঞান: ছু SS ae :
+১৭. ময়িদার প্রয়োজনীয় পদক্ষেপ গ্রহণে কোন বিষয়ের ওপর নির্ভর করতে: নিচের কোনটি সঠিক? জি
+হয়েছিল? (seer দক্্হে/ : ৃ . 13] Sn ens শন
+@ সমাজকর্ম €) চিবিৎসাবি ৃ 137 ১191 @ iii ®@iisi @
+@ পৌরনীতি মনেবিজান 11৭১৬০১৯৭৬৯
+1:88 রানা প্লাজা খবর আর ঘরে থাকতে
+Kk সমাজকর্ম ও সাংবাদিকতা পেশার সুম্পর্ক, সমাজকর্ম পারলেন না। দত ছুটে গেলেন সেখানে। আহতদের ষেবায় নিজেকে নিয়োজিত :
+atom বিভিন্ন শাখা ও পেশার Faw প্রয়োগ: করলেন এবং জনগণকে সঠিক তথ্য জানানোর AN ORI  .
+/, সাবোদিকতা পেশার মূল লক্ষ্য. বিভিন্ন ঘটনার সত্য উদঘাটন। ১০৯, উদ্দীপকে সমাজকর্ের সাথে কোন পেশার সম্পর্ক তুলে ধরা হয়েছো?
+২, সাবোদিকতা পেশার সাথে সংশ্লিষ্টতা পাওয়া যায়_ মানবাধিকারের | @ সাংবাদিকতা —-@ ute or
+2, সমাজাকর্ম হলো wou ব্যবহারিক বিজ্ঞান। টিকিংসা ; এ S
+৪, শি্বির্বোতর সমাজে সমাজকর্ম পেশায় বাড়ছে- মনেবিজ্ঞানীদের অংশরণ। | গু ও i
+৫. জানগপের অর্থনৈতিক কল্যাণ ও সামাজিক কল্যাগ-_ পরস্পরের ওপর ১১০, এ পেশা সমাজকর্মকে সাহায্য করে_ per কক্তা/..
+faa ie : | সঠিক তথ্য দিয় ৃ :
+&  সমাজকম্মীরা একটি দেশের জাতীয় অর্থনীতি সম্পর্কিত il. ৮৭ Wi ; as
+জ্যানান করতে AIC — অর্থনীতি পাঠের মাধামে। |. সমাধান কৌণ্ধ নির্ধারণে | :
+৭ সরগাজকর্মকে বলা a, অন্যান্য সামাজির বিজ্ঞান বা নিচের কোনটি সঠিক? টি
+IE hl Lest |S MON a তি @isi @ieil Oishi 1৩1
 
 ---
 
-<!-- Page 10 -->
+## Page 7
 
-عاكلا ز هف تلظ إطرهنا ملع راسمل هقاس عاع ا إقاطي تمان ‎WWidbE i,‏ «زدبئادا 5
-‎BI, ssbb dale‏ علا | ‎Baty‏ جاتعلرلجهةزتماظ وفرضاظ علصشلهر «زتلازمان |
-‎١ <1 Atl,‏ علإدلؤلما هلرفند ‎Irblaltele fobledd)‏ عاغلة و إلعههرثط
-إمالعزاها | ‎fyeblaltele‏ ١ه‏ عزتما زإطهةرتاظ ‎belle‏ خازكظادائط ‎Bib Bed)‏
-‎lebblia‏ سارملتعاظ علعااقاضز ‎She BAT Bab)‏ ولهاظ ملاظعمارئاظ ‎Plesk‏
-‏الت ‎Bladir|te lalrblia fellate)‏ مازع طإسدقه ‎beable‏ عله بها
-علعا اهاطعا ه كلتما جه رتماظ علمماض بلطف | ب
-
-تطلغرز «زتكزهاعا ‎١‏ عاتعلر زط هق لها جاجلتلتاظ ‎Beate‏ ها علط قالعلا عله | هرج
-‎Ihe‏ عزج ‎jab Ain BiG OIC Lee SID‏ علعهوبته ‎[ella‏ 8
-‎Oder | BIBI‏ عاتملازه قراغ ‎OAC 8 Isle‏ علهفله ‎BOI [BID‏ |
-‎IR) belsad! ialle‏ هلها ‎hale @IBlolavlea Blak Ab [oBalln‏
-‎ae‏ لو واد ‎ier‏ يوي
-علعلاهاط تيرك ‎earle‏ حلت إ< ‎BR slacks illest Bide‏ هلاه 0 .
-‎BY‏ جضاءات؟ جروادخه ‎Beb|‏ كله ‎blcabbe WDIb‏ هذ ملعاماضير |
-‎“hy “ti‏ حلرهمظا دزو تماظ ملإكسارتفاظ ‎alse)‏ علساإهظاط ‎١ ١‏
-‎BiIeOb|ledte Lede Blk | MAIS‏ يطلعنا ‎“BO! BIH DEA Biblia‏ حملا
-‎‘Yala ‘Yoke? “ioe ‘odale ‘aban‏ بجمإتط زعام ‎G4‏ عاضا زطهدرتظ
-خلكاإجهة ءات ‎JebDlel‏ حت | ‎“ablltn BUIIA bod) Bb‏ كاطقرج
-‎Ya) slo a‏ علخ" ‎Lolabltc “hel‏ درريعها ‎lodalenys Job2ltes‏ - (تزهداا ‎Jostale‏
-‏ها جلظتماظ ‎Boe Salter‏ هلظ هلاتطإفطلع ‎Lei edte‏ ,2
-‎[all> fel flea‏ ير جإخاضماظ. خاروظم| لظ ‎lb‏ هرططاته ‎Mb) bb) Bille QU‏
-هلظم ‎Bhi, 2b |lo Jb |fecbla Bad] | Bb alts le)‏ 8
-كلها هه إعزاتطاظ ‎‘ovate‏ علتعل ره وها «اكلدا «لضيه ‎Head)‏ جلا ‎Balle 8 [ol‏
-‎Ib‏ جلما ‎Bible‏ إ<جادلتط عات رههداط. حملا هنا ا ‎Be)‏ هائواط
-‎altel‏ زج هة ماخ هلله ‎[Lee elle‏ لض رإجهقبم! | هالهجللاك ‎pote‏ كلقا
-‎Berea IB‏ بي" جررهمام ‎Hab) weal ied Jase‏ مإاكطاسا منت |
-‎Sbip Lebalale‏ نعط ره رهظ هزإتمالكسل 8 وإتطهدلا لظ ‎ly‏ ©
-هاملعلت ل ‎BOYD] Br VoIP‏ ومالماس' تدعانا- ماشطظ' ‎Billie “BRA‏
-
-إ«هه مكلك هلاتم يفاض ‎SDN,‏ هاملعسضة جه | ممرجسيط | ‎١‏
-‏ماهلا علذؤنة رهض | ؛
-‎Bib | AY‏ ههايووله هاج |
-
-Wilby "| Bal BIDIbbdlla [s28ifallelsla
-018011130 ‏هزه جا‎ lgSRB ‏هاما رهطهع لظ‎
-١ ١ ‏هلظ‎ pbs 8 ‏علمهالطيه إهرهنا بج درم عليه هارتطابكس‎
-D ‏ها ملاحلا طلطة‎ “lle oO ‏أت عاد هفك عرس رمات زجمدرطع‎
-| ‏«إشقجهوما‎ baal ‏رجه رمن امرك رونك‎ Bib BY
-[S608 21) kes] ‏<لوضلغطلو‎
-‎8 | [de>
-‏وإإظعدالغط علغرط هلرتمرروسا‎ SAL ‏رجهنا‎ balay bola B
-© | [82d [halt ‏مزتضاة‎ blPlle, BIRD| ied) Lockie Lalablia ‏لعا"‎ “ly
-5 ‏همزته جر تطإطرلقاة‎ bsJeabitela “ke
-‏؟‎ 8b) bela ‏هل" خا إجهورتءاة‎
-| ‏ملعلا هاما‎ Soin [{letebe “ELS
-late Hebb] {alld Blo ‏تج إجهتنا مإإعمطاعا تنم‎ ele Lalabiio 9
-| Loe ‏حارعة‎ ‘lotle) “obi? ‏تمر هنبتطا' «تحلحطم'‎ Hed} ‏كارو‎
-‎Bale) aD ‏ملاكطاما‎ RRB) ‏ثم‎ ladle ‏حلزهكما‎ ‘ty
-
-‎somo uner an @‏ دياف
-
-‎2 DIDI OIA ‏ه عله علعترظ هابكانا ه‎ Leela 4/8 5 ‏ملعلا‎ OIE) OIC « Rip Lljblale 8
-
-‏علكلاماط ريرض عارته وقرتساظ ‎BEY>)‏ الها ‎dlesle Bille) Shin‏
-
-‎| ‏ذ-إههدامط‎ lle? Qlitieb| ‏هارخه‎ plllc BilaRbIs BOVIS} ‏ههلا لقا"‎ ysaile
-‏<تد< ا‎ QS ‏علمملئض مزهنا‎ falbble ‏علاط رهط‎ 8 slallielle
-- ‏ج هابرجتوايهاظ ودطلو'‎ SNC flaw | ‏كبن‎ SIR WIA ‏علعلعلكاءإتهلا‎
-‎BhYolblebla BIBT IAINa ‏كه‎ Robs BIA Ales) ‏كطاماتك‎
-‎1 |b} ‏لهعرفاظ مإتههمرظ‎
-
-‎lige ‘babynia “Sajbyals‏ 5 علهذرهت ‎Bhd}‏ مللهذرعه ل
-هلله حلطدظ ‎Bk}‏ وإتههدلا ‎[Sb‏ ها ‎١‏ كلازيات ‎Belt‏ عللسازعا»
-‎Bite | tld Well Heady E‏ ملاسخره؟ ط-رطهلط ‎peibe‏
-‎KABIls Job BiQilsdbbite‏ هاده ‎BUIG‏ هملظ ‎Be] DIDS Ble 2le‏ بال«
-‎Balj Bibby | BIS edad Bib} Welleels’ Sau B bled}‏
-‎LWA BH bled)‏ هاءا ‎Bd‏ هنا | جطزع» ‎BaIbite wsabl-fe‏ ودررد' '
-‎tir Salk) Sdvloabi-b [0b Blowdle|fe BAbIRD|‏ علاجخرجه ‎E‏
-‎blenb|-Le He} kb‏ هررتمرروس هده |
-
-‎YH ied SHIGE B Ink Bad} ‏ملعلامالعا‎ BOI Sh “Bib
-- “BibBile ‏عاهفره'‎ ‘Wegle Welly “alas Beilin | bt Bele hb}
-fglsdite ‏جزجانا‎ EDP | Ulla hove Gib ‏رجه للع‎ lolielle ‏عأ - ره هقلها‎
-| lea] Be were gid) ‏عللته حرفت‎ Babb Bodies] bala Al
-205 1١ه ‏هم‎ folate}
-
-‎dioliielc SIAN ‏طامتميع‎ fH | FGI ‏عالعالماك إجودضاظ‎ lke}
-lable bp bilo | Bid ‏جازتمارو‎ leloablibke OL} QIAD hibrilele Jali
-‘ou 5 3 Th | “Qeltele “Loa ' ‏هالغ‎ Ss | ‏علعزاتعا‎ [Aa
-
-‎| Juin O'S bland ‏عللعازعاخ طةم' دايع دعا" (سهدلا'‎ “etl
-٠ [palin ‏كاله قط إجعغلط ما"‎ frie Bike | ‏هنظ‎ biel SOlalielsap|
-Pleecle ‏عالعلزورظ هارواظ-هالكظور‎ BifolfS ‏ها‎ hells Bladitele eles il Hs2he
-
-‎; i B
-١ ‏عد زجسرضه نض وله‎ BY
-‏وعظ‎ Bile BRS
-[A608 ‏وذ نظ" ف قط‎ ta? ‏نعل لغ‎ ta) | 0.8 ‏اوفط‎ >
-:8 | [Bde ‏هرطضا كأعاالتها‎ BIO ‏«أطهاها علعززماظيلاظ هادا‎
-‏ختفاتد‎ Gale Based! b) ‏خا جكساءاتك هاما كاقلطظ عازه‎
-2 Bll ‏طلغدبا‎
-‎5 21% [lob ‏زجهقزطا‎ dialliellc ‏كلامل زهو اءاتك تخ‎ “he
-5 ‏ل" هاما -إجهع لظ لظا حشلوة‎
-| AIS ‏هته‎ Be ‏علعمالطيك هماه‎ |
-bheb 8 [Gb [pdicbla ‏هاشداظ' علقلطظ' عداطعظ'‎ Buia
-leo) ‏حضتت «تمد‎ ploliofs leh) Vale ‏علاتمط رهط عع رهط لعا‎
-8" ‏هلتك | هلع ةريهظ ودمليع' عالسازهات‎ Be | Bid SIR
-WAG ‏هاررعةوإبهاظ جلرط لهام رتماظ علعلعللاءتملا‎ Bd, tefowbIs Bia lx)
-(Ld Ody ‏عامط وإتطططلظ جلما‎ BIL) ‏جد للها‎ olde) ISI
-
-‏علخلا هضع :6 ‎Ebb. frie BleIlenb|lbedle‏ هولع علعماض إهمالكلاسط | ,
-ملهماه' ‎Pe) lledlleiin BSG‏ ههلا ‎BRD) Deli bolo ‘lb‏
-كلكا زهو إسلظ ‎Bab]‏ ملظ عامل ‎BO‏ زد اط طهلا ‎di‏ لتفلاه! ‎٠ ١ Bie‏
-علطلئله! ‎BAe‏ جزتك | ‎“Biblio‏ علئزاهاطي ‎Baal,  اعاءضت uals‏ خلاجلتطا
-‎Allelic‏ طازعظ هالفظةا ‎psdile‏ حلطوزه ‎She‏ علكازماطيزائت عنتما زط هعاط
-طلهدلثلتا “عالدلجا ‎Bib‏ | عالناتهظ عبتدى؟ ‎a\Sbio‏ هج هلفظها ‎YH‏
-
-‎PRN ‏ا تكح‎ AT ‏ع‎ 104 a NG ‏مان‎ ٠. ١س ‏ست م انج‎ a RA
-
-‏الأعلهط ملن فاظ ‎pLLMBle ia‏ [ملطتلطع & ‎Ile IB be‏ هالملته ‎BIB,‏ |
-‎fle? Lin‏ ماظ هفللا ‎Wells‏ هنئاء]اتطل ‎bh‏ و[غظ عاط | ها اثعلات كلاطاتعا ‎HID‏
-
-‎4
-
-‎32١
-
-‎ges m‏ مسي رفاسي ‎AICS m‏ هاج بخ زجلق١‏ عنتهما
-
-‏عأهامزيارعا خزومال املد
-
-‎4
-‎Obs
+| - 340 ete , ”
+| @ উদ লে রী সমালকর্ম প্রথম পর জএকাদ AO a
+| | © ০ নিত 7 এ fabri ab stl গুরুত্বপূর্ণ তথ্য ও পাপা]
+as Sr ernie renee পলা সা S|
+- 'Socious' ba ta a ১২৭. আচরণের নিয়ন্ত্রক টি...
+| সং a আবেগ হিলেনে কাল করে ফোনটি? সি)
+১১২ টনি খান : ১২৮ ১৪৪ a | ® তত |
+. @ 3১৬ Science of Society বলা হয়? 7 @ |@ এটি মানবাধিকার কয়টি ক্ষেত্রে সংগঠিত হয়? | ra) |
+; ২৯. / ৩) |
+৮১1১4111404 ও 04547 গু
+দা বির বি নিক | @ সরকার ও wre
+সম্পদ | )
+১১৪ নিত | ইভের নর ion aa ; গু
+রা, ea ০. | ১৩১" অধ্যাগক এল রবিনসের মতে 2 ৪
+৯৯, সামজিক বিজন হুলো @ চাইনিজ . | গৃহ পরিচালনার বিজ্ঞান ও) acer
+মুর র af wee . টি অর্থনীতিকে 'অগ্রাচর্যের গ
+বি ব্যাপক Ree Sarr |  € অধ্যাপক রবিনস . টি | |
+ও @ নাতিদীর্ঘ পে সীমিত এ teak aati ese Re ভা
+| এ ১১৭. Positive Philosophy গ্রন্থের ® সংকীর্ণ | হি সামাজিক উন্নয়ন it আশা করা যায় না?
+| @ অগাস্ট কৌৎ রচয়িতা কে? ও] 6 অরসামপ্ণ আর্থ-সামাজিক উন Sail
+7 ge গে লব 9 ডি, 4
+@ রাজনৈতিক সমাজবিজ্ঞান ও সিজন. 1:35 সাক সা সর
+১১৯, মানবিক সংগঠন সম্পরকে তথ্য সংগ্রহ করা এবং টা lh ece hed রর... @ রাষ্টরিজ্ঞানের.. : |
+@ Sr ২ এসবের ব্যাখ্যা করা ১৩৫.জনবিজ্ঞান কী? . . ‘@ অর্থনীতির - | কি
+Sine 8 লা
+উজ টার Reet উউটিকারা। Ee aud chien nce
+১২১ ০০৮০1 ® বি Comte ১৩৬. নিচের 2 ‘ ও ইতিহাস সম্পর্কিত বিজ্ঞান
+» নৃ-তত্ববিদগণ হলেন সামাজিক জানা 1৮ কোনটি জনবিজ্ঞানের শাখা? .. - €
+কত সালে এ মন্তব্য বিজ্ঞানের জ্যোতিবিদ'_: ইউনে | ৃ Political Demography  €) Hi es - এ
+ক ১৯৫৪ সালে করেছে? ইউনেস্কো ‘ ' @ Psychological Demogra ae . Historical Demograph ;
+@ ১৯৫২ সালে ও) ১৯৫৩ সালে ©. | ১৩৭. কত সালে Demograph ডি লা
+১২২. বিষয়বস্তুর ব্যাপকতার কারণে @® ১৯৫১ সালে ; “ . @ see সালে ey ২ ও
+৪ ২ভাগে | নৃ-বিজ্ঞানকে কয় ভাগে ভাগ করা; গু @® ১৯৫৫ সালে : ক ১৮৬৬ সালে 7
+@ ৪ ভাগে : . ৩ ভাগে ণ at ১৩৮,কে বিরহ oe a
+met ২৩. ৃ-বিজ্ঞানের গবেষণা পদ্ধতি ছে ৫ভাগে * Achille Guillard 0 ব্যবহার করেন? :
+pipe sabe isl gl 91. © Kingsley Davis @-WaA'Friediender’ «6.
+১ @ সময়ভিতিক. : নু অভিজ্ঞতাভিত্তিক  ' ১৩৯. আধুনিক সমাজকর্ম অপরাধ'ও বি TB মদ:
+২৪. কোন সংখ্যাভিত্তিক ব্যবস্থাকে ] peo ;
+রা নি এ.
+ভিন দি সস সর সর না এ. উ জি. ও ভি soe
+১৫৭ Rai nt S apres ১ rt pet on ৬
+সি [x এবং , ’ ae রা
+৭৯৭৬ mld 1. 5 লীলার এরি @ উতজীবনের িয়তাদান _ *
+কে) বটোমোর ; ? 4 ১৪১. কোন পেশা মূল্যবোধনির্ভর 1@ সামাজিক সমস্যা নিরসন
+@ অগবার্ন @ সরোকিন ৰ ie ০৮ - @.
+১২৬. সামাজিক স্মস্যা বি x @ মারভিন হ্যারিস . 9 . সমাজকর্ম পেশা. করে? ব সমাজের সার্বিক
+ৃ উট ধানে সমাজকর্মীদের নির্দেশনা দান | €) সাংবাদিকতা পেশা . ® রা, “i
+Stier @ meyer ১৮৬১৮
+€ রাষ্ট্রবিজ্ঞান - রি পৌব্রনীতি ঃ
+‘ | . - | ‘i : @
+uray এ
 
 ---
 
-<!-- Page 11 -->
+## Page 8
 
-و ‎tiki‏ ا
-
-نظا ‎o>‏ كلما ‎Lule‏ | «اازفكظ ‎DIAD bal.) BlsIBAlia-Pidlia‏ إطهاظطايا
-هللكستماظ تلكا ته ‎lal‏ سلزة ‎BIDE LUBY JolBElAIa Lb‏ ها ‎Bldebllte‏
-‏إطتسلظ فالكظما ‎Bids‏ جلكاززطك لها ‎BIed el rslelotr BOD SII br‏ | <ازعاظ
-علسلئط كاتعل زط هلعا هدلا عاؤترع ‎$Id‏ | علاط ‎Rind]‏ ملرغإعد ونه ‎Md)‏
-‎Medea tte} Jobsite‏ طنتغا | طازعلط هالكغادا |<#2لهتداظ ملاججاتها ‎QNolalledte‏
-‏علئناهارط 32 كلظ همالكنا ‎Lfelle.‏ تملا جلتعا ههلا | ها ‎Bilis & lle: Bile‏
-عل زرط هق معزت ‎Bb Gb)‏ هلاهيه <نه< |
-
-آم ‎BUND‏ باتعلا «التاملاظ ماه علعززها زج هدرتماظ ولسلهطا عللها
-‎BlleGlledito‏ للع | :
-‎Bib lobe‏ | هلع ‎blead| sdlalitic ‘Bik lab‏ علكلاط ‎Qd>llaske‏
-‎BDIecle ialilic oH‏ إطتمله ‎Aral 5 Lajadllr Blak} DIU)‏
-
-, | ‏علطللها‎ bled} sblaltisiie AOS | PAD Bltelle BAD] Ble7leMb| sdiailielte
-
-PIR) ‏#زتكيها‎ ORE] 2 locked Ile SH|atelend| BRIlte ‏علجاتعاظ‎ <7
-lolele [bee) | Be lad ‏7<هقلولظ ملاع‎ Slatele Dake ‏إ<هة متك‎ dia elle
-| Lob lelamin| diailisile 210) Bllel4
-
-sige © Melgbi Lies ‏اليا‎
-
-‎blo Plale) Baw Aydosopyd 3672500. By‏ هاذزلعة تزه ا
-‎Bad Bide Bab ©‏
-ح فد ‎ie]‏ قشل" كذ مطل" كذ مطل" & )10 4000[
-مغل - وبعوة حصادها ‎ole Ble}‏ هاهظا ‎I‏ 8
-‎‘bh‏ علكلائهاظ ‎bladb pile soab‏ علءاإماضيراظ ‎fela‏ بهضاءاتت
-‎Bb Bb)‏ هرجه ‎Bare‏ ها هلالا ختضا | 32
-‎‘Is‏ جساملتظ بعلتلعا »الخاملاظ علط ‎Bhs) Slojltelle‏ (ه ‎‘pital‏
-‎ODlob bslomd| sdiallielle "5‏ > (طاضلقاه ‎١‏
-‏لج ‎bd) hile Brads Aydosojiyg aanisod,‏ © 6
-‎dis0's‏ ملكتملا جطهروم حضر | ;
-هللفغما ‎dick) BIS ladedIbie‏ جلإفظتد|ظ (ملهتما ‎bleh)‏ وإلمنا عالع
-‎Bd‏ عله ‎LI) LE‏ جما | هلظ ‎WR Rie‏ علاتءاملاتءاظ ‎BUIRGIe‏
-‎AbOr ELIS Lola Slade] Dore‏ عله هلزته | ‎bfQ) Sloe) lobe hele‏
-‎lalede> belgedD) LLotblle Lele)‏ إوزطاط | لعلفظها ‎Unde) BIG‏
-
-‎١ ‏هرهاة مرتتاإمايلة‎ [Sed ‏هونا‎
-‏هرما‎ BhIeObiblg ‏هما‎ Rb] ‏عرصامقه‎ bud ‏هاما‎ Siedialiere
-‏علجلعلاا تكااط١ا زهمالة «اجهاءط‎ Dedjferic [della ‏علق"‎ [ab Bie!
-| Hilo ‏جللظدلا‎ BIRD) ‏ها علط‎ USiigeblalicle Ik) ‏جاه رج هعرد‎ | Maso
-lobia ‏مقر علسلا لسع‎ sel “hae Umea ‏دما اانه"‎
-MBS ale Ww) oe HAVA Glele ‏«عداقغطلدا‎ “lle |S
-‘jlile@dR ‘lplflablele) BUdieialivic ‏ههلفا‎ | Be Mala blag Sh)
-‏هام رهوة را‎ [Bitedioligle PIlucke llasbl> bipliele 8 ‏ذ هلفحا‎ 0
-‏عجرم‎ bias ‏قله‎ (Bie ‏هاعاضل'‎ lis) Blade) ١ ‏هنا‎ DBE ‏مله‎
-‏علجزإماطوراتظ جاهدالع هادارجهرنا‎ Dd ‏هلظ «اعلط علجلمللا علعلاجادا‎ | Sed
-‏هعلض ااظ ذيونض علداتط هادا رجهذ اما هلاتماركس‎ Dalle ASS) > (Cia
-‏إجاددما'‎ B|bbIlo BIS ‏إعتمله‎ | HD ‏هلاعنا‎ BIS lo Wleadliela a
-Bld, ovale QIGalhe [etele LI DUDS ‏علكلعلا|‎ BaP ‏هسلملاهن‎ HI
-[QD Bhesble Usifellleisle ‏عالكازهاه‎ | BR OH ‏هلها‎ LAr
-‏علعلعلنا‎ edialitelic ‏علعاتهاظ عااناتهظ‎ SBD) ‏عل اهاي تماقلاظ علحانها‎ Bllallals)
-[Bid [alilalc ‏باسركاته‎ dieedialiic Mao ‏ممرهوة مض هنم‎
-١ BB ade) SIvlepb|tela ‏ماطلهك علاها‎ BieDjemb|ialile ‏ها‎ | Bae
-QBS Be LoD ‏علساز»‎ bMb 8 ‏«افاتها‎ Bilfedlciela ‏مداساعظ'‎
-‎‘BRIAR © tla ‏هاعنا مكنظ ما- توإلهاظ‎ Blaby Bla SIA RB) S2olng
-١ QS 5 ‏علحناهاها‎ [Lhetebe [hdc
-‏طوس‎ “UUGebGls ‏حدلإطاهن' لالظ مللغره'‎ BUR ‏هاملعلت‎
-‏ع سوم + رص اجر ب‎
-Udit Les} ‏عاهغلية إجلعنا رجهنا‎ lls ‏«اغ‎ SRO Uhdictela ‏هعرج رط‎
-| ‏هالع عاتم هرم‎
-‏<زما‎ BIBI ‏هراج‎ Been BeIAeHP|ela ‏همزا‎ Rb) API hele
-
-‎bigeye BRAK O tela QSO/ay bold ikea Bidlalle ‏ألم هماما‎
-
-‎865
-
-‎"| leis Beth ‏لمسسرورعة‎
-‎SHIRE] Bld) NE le ‏هازفاظ-هالفغطا‎ eptelle ‏ها حناوياظ‎ Rlblte ladltele
-‘te Heb: ‏هلع‎ | Blab) ‏عنتس ارج دضاظ هامرم سرع‎ GUAR ‏ضام‎ [> taille
-‏اوسا جا جد جللقغما" لعلهلا‎ TER ‏يا‎
-‏ل ا ا‎ Bole Ib BAITelle ble] kD Giele
-‏لان‎ sbPbeleob] Cgbjleale kek ONled bled pir Sblipailin
-| ‏هملا هنا‎ bles) BisIB ilo ‏جللطاتطظ‎ Srioload] MIN BR
-| bik, ‏هاج‎ Biri. sodomuy, BR
-Bog ERI BAL 8
-[BtOC? aie A ees he ae
-ite? ‏لذ‎ 2 2 SBI yw ‏روز‎ ١ ‏<الشلفط”‎
-‎8 | [S2e> jabeteId] —BIDBU leblfe fobs BIRD! 9 ‏علعلزماخعزاتماظ‎ “h
-3 1 1 [B2b ‏عللطءلامادإة <لا«لا‎
-ellie ‏تكله عللصلظ‎ Bedleab) ‏عللعلازهاط‎ Ath!) APIs ‏و" علإملاظ.‎
-< ١ ‏حلام ضر‎ ZB ‏ههلا‎ lead) Blo2Alio SII ble) *«
-6 tke db ‏هاج‎ Baie. Sodompury “yg
-Dll ‏علعمزتماظ‎ © bead ‏علحماما علهيمط' |<|#لتغلاء!'‎ MEd ‏حاظ‎ AY,
-2 ere | ‏ولغهمادا‎
-‎Piao ints ‏هاملا خلتسل زطود رفاظ هدعا‎ Bipedla|iele ladbr lb b
-| SflebLtO ‏عاتم رجو رتداظ هدعا‎ LIBIDAD 8 okIS Ble SLeITapruls
-
-‎edlaliele ‏عاإطتساظ هامر‎ lolflod> ‏علاجطاتها علعاائعاظ‎ Bib lolfsltele [fletele ٠
-
-‎dIoloab|Lis7he‏ لملتطع ‎BEYd} Bladitele | BIB>‏ هنادز- كاتس على لماي
-‎bend‏ لعلحفظ ‎Kiletblle‏ علط دتمل عللءاتهظ ‎[Be> JodebIble foBAlto‏ ها
-ققإها ‎p ٠ Leb fleBihe bate‏
-درط علطزفلها ‎١ BI‏ <ز هادا «اخهاط ‎Biedlaliele‏ عتما ره هورضظ
-بالط رفاظ ‎WII | BIA Lele De‏ نكا زطهةاكاظ هفسا ‎Piledlolicle‏
-‎[sla Hl] OBS‏ لظ . ‎PHO BIB Lh Bifleiele [edlbhilo‏
-‎[elo Bile | Be OI bale WINOe blll. ‘bias ‘ese‏ هاماعاجاط
-‎‘Wl Biilctele BhItedloliele fislaiy | [Bb llebiledlte) [Lette Bab]‏
-«لتقاءا ‎Bibbs ‘lel “Bit feule bikie Biyeloltele | Be [Be‏ © علواائماظ
-من | تم روإغهلا" ‎"Tele‏ ملظ هازطث ‎Pi aks ahh‏
-حارفظتماض ‎Bib Bb) bid] Bald!‏ حاتسل رهوراظ عالدنا ولئة
-هالتطى' هافيك ه هلزكظدزتك عارعطورئط ماإضد املك ‎blalle | Ik, QIBe>‏
-‎BISA BOD‏ مإصلط نا علقتجله ‎Wer | Silo Dilla‏ علءارماطئن ‎Blade}‏
-‏هالفظم| علج ‎Biblio | Ble Coble‏ هاعاورإمااظ لاجاتعا هاخا علعلعللاة/ع
-قا | كلتسل رجه لالظ ‎IR) ben‏ علعللعاطئياض ‎BUI‏ هللتدىر' جلمذره 5
-
-‎١ Del ‏هلاتطىا [ملغطتدر‎ Bled} ‏علجاإماضيرائط‎ BIBT pellicle ‏علجلعللا‎
-
-‎| Ble ‏علذغا2|‎ WIEDE> 8 ‏جزدلقاسا‎ Led SIL,
-
-‎[flebele‏ علعلاجزاتها علطلتلهاظ ‎belle‏ عالعزازماط ‎folfler>‏ علاجها عورخ | «ائئ ونا
-عاساماضيياا ‎“hie “OGY‏ علعليودلك 5 ‎Bale]‏ هلاد-ىاضالعالي زط
-عق — ‎QU}‏ سسعر ا
-
-‏وساي جا يد لأسو بد وما
-على التعاظ الام «اططنا عللاططضييظ هنما ‎Hien)‏ |
-
-‎| wale ‏هرجه‎
-‏دعلا عالئا' جضامائطة‎ EO | Bd ‏نالجام‎ Joble> ‏طلئلا‎ ale) ‏هلظ‎ bin
-bdebipel, JobObo BYU © bbl Ble|eabiliedhe beled) | Bb edhe
-Rilo bllisIle Atsbb| KeIln ‏هلظ ها‎ | BI 14:0) ‏هططرواماظ‎ [Icke
-Yo) ‏خرتذرتد‎ Bile Usleld bled Kab) ‏هالظامظ‎ Beale ‏حلهلفا‎
-‎‘Wb JodebIple [0 13133 ‏زد‎ 6
-' | Sai lento silk OUD) RDA ‘pili ‏وله ايع‎
-
-‎23,
-
-‎N2I31L, inlielle ‏عاط علعزية'‎ “Bb ‏علمللطفط.‎ (Alain | 8
-diy, senayte udp Talo ‏علي علرقة‎ “jake
-
-‎| 184 pata “adele ‘UR ‘Lote lide Lessa
-
-‏للدت
-
-‎| ‏زلا‎ Lyle ‏تزدطئز عزعز لها جاح زمار‎ blade [Sine
+সমাজকর্মের সাথে জ্ঞানের বিভিন্ন শাখা এবং পেশার সম্পর্ক | | |
+১৪৩. সামাজিক উন্নয়ন করতে গেলে সমাজের 7 Me
+oa? un কোন অংশের উন্নয়ন প্রথমে করা | ১৫২. সমাজকর্ম ও নৃবিজ্ঞানের মধ্যে লক্ষ্যগত মিল হলো-_ |
+ক সমাজ a8 1. উভয়ই অনুসন্ধানমুখী
+. sea @ af 9 ii. lbh thie Hy
+ae iii, মানুষ ও মানুষের জীবন-জীবিকার
+১৪ মানা রোদ সসাবিজান জবান বরছে। শি পাঠের মেসে নিচের কোনটি সঠিক? Spon
+ie রানে সান | +e oan ’ 91157 শী po ৮77 ও)
+| 1. রাষ্ট্রের উৎপত্তি, বিবর্তন ও বিকাশ সম্পর্কে 4 ah all cde
+নিচের কোনটি সঠিক? | ॥. বিষয়গত জ্ঞানের ভিত্তি নিজস্ব এবং জ্ঞানের ভিত্তি অন্যান্য বিষয়ের
+i $8 ii ® iS iii @ ii 8 iii @ 711 ra) ওপর নির্ভরশীল
+১৪৫. ফলিত নৃ-বিজ্ঞানের কাজ হলো-_ 1. বিষয়বস্তু আলোচ্য বিষয় শুধুমাত্র সমাজকাঠামো এবং গবেষ
+: (কোনো সমাজের Sura কারণ নর নিচের কোনটি সঠিক "
+ii, পরিকষ্টানা বার্থ হবার কারণ উদঘাটন ও সুপারিশ 131 ৫১131 @ ii iii 1131
+এর সুপারিশ প্রদান ti ও iti i, ii @
+ie tee হল রর 72৮7৮ ৃ রি
+| ৪) 131 @isii Misii: 17,197 @ নি সেনের রন ও bed ১৪ |
+ei ke ও ii ee কারণে তিনি এখন হতাশাগস্ত।
+১ : ১8 ঠা ংগতি লক্ষ করা যায়। তিনি এ সমস্যা থেকে
+1. মানুষের মূল্যবোধকে ৃ
+টি Seats ১৫৪. সাবেরার আচরণের অসংগতি উদঘাটনে কোন বিষয়ের
+নি কোরে | aed a sesh
+ক isi ওঠ er ও নৃবিজ্ঞান
+@isii 1917 7,197 @ পীরনীতি
+A ১৪৭. পৌরনীতি ও সুশাসন মানুষের মধ্যে- i, ii ও iii @ ¢ ও সুশাসন মনোবিজ্ঞান @ .
+i. ভ্রাতৃত্ববোধের উন্মেষ ঘটায়. ১৫৫. সাবেরার আচরণের উত্ত অসংগতি নিরসনে নিচের কোন জ্ঞানগুচ্ছের ;
+1. ব্যস্তিকে আত্মনির্ভরশীল . . পৌরনীতি ও সুশাসন এবং সমাজবিজ্ঞান
+নি কোটি কা পরে কোছে | :-উ gener রি রি
+iCii ৫১171 @ iii i ii ও ii নয র ॥
+নর অনুচ্ছেদ্টি পড় এবং ১৪৮ ও ভিলেন Rl নৃবিজ্ঞান এবং সমাজবিজ্ঞান . | ৰ
+একদিন 'ক' বিজ্ঞানে seems fetter নিয়ে বাংলাদেশে বসবাসরত ১৫৬. সমাজকমীদের পেশার অনুশীলনে পৌরনীতি ও সুশাসনের জ্ঞান প্রয়োজন,
+Fea জাতি-গোসতীর chemo, দৈহিক বশিষটবল,কৃষি-সংস্কৃতি ও জীব ৃ
+প্রতিষ্ঠান জানার উদ্দেশ্যে শিক্ষাফরের আয়োজন করা হয়। সফরের 1. ভোটাধিকার বিষয়ে সচেতন করে ‘ |
+আগে শিক্ষক শাহের কে, তে বাট উর | রিকি কর |
+নি ১ ইস অল |
+say. উদ্দীপকে উল্লিখিত 'ক' বিনে সাথে সদৃশ রয়েছে ্ং নিচের কোনটি সঠিক? .. ৰ
+৯ poe বাহ রি Splits eae |
+নিচের কোনটি সঠিক? রা 2 Be i যা DAMA ast eR
+@ i ০) €)11ও1॥ isii 5) ii aes | es
+১৪৯. উদ্লিখিত বিজ্ঞানটির তাৎপর্য হলো-_ ॥: সামাজিক বিজ্ঞানের বিভিন্ন শাখার জ্ঞান AY, দল ও সমষ্টি
+i মানবজীবনের সামগ্রিক পাঠা ২২ SRNL রা ছে ia
+eee | eee
+iii. সন্ধান .. এ are ;
+Co ুিদ নিব র চু না নিচের কোনটি as, . বি |
+Si OH ৪15 itew @ নিলি
+্‌ ্ রঃ By ধু i : ‘ ae পেশা বলার কারণ-- ২
+© ড উত্ম রুমার দাশ, শাহনারা বেগম, সানমা লোহরা oa SESS. দতস রা
+১৫০./০07০০1০৪' শব্দের উৎপত্তি কোনশব্দ থেকো! রঃ sare সকল ছে Maree ভুমিকা ্‌
+@ হর এবং 1085 পে) গ্রিক Anthropos এবং Logia’ ees iii, এ পেশার জ্ঞান সুসংগঠিত ব্যবস্থায় ২
+০০৫ রা ee মাটি তন @ দিলে বা |
+@ মানুষের উৎপতি, দৈহিক' গঠন নিক ও সাংস্কৃতিক ৮ @isii @Misii 70৩) @ |
+_ ক্রমবিকাশ সম্পর্কিত বিজ্ঞানভিত্তিক . সমাজবিজ্ঞান এসেছে_ |
+@ মানুষের জীবন ইতিহাস, aioe, সংস্কৃতি সম্পর্কিত ধারাবাহিক @ Socious and logos সমন্বয়ে i
+ও শৃঙ্খলিত বিষয়বস্তুর oer ' ' @ Social and — ; che = টি
+@ শিক্ষা, সংস্কৃতি, ইতিহাসের ধারাবাহিক বর্ণনা ও সংখামের ইতিহাস ১৬০, Sociology THO সর্বথম কোন সমাজবিজ্ঞানী ধক
+সংশ্লিষ্ট জ্ঞান : | @ অগাস্ট কত, pod গু বি সা
+@ স্বাস্থ্য, শিক্ষা র ২
+্রতিহ্য ও ইতিহাস সম্পরবতি জ্ঞান 91 © we, ১৮৫৪ সালে ও) ম্যাকাইভার, ১৮৫৬ সালে ©
 
 ---
 
-<!-- Page 12 -->
+## Page 9
 
-,
-
-0 D ‏قلا ملاظ‎ | ASOD Ib) Leable
-“a ‏ملسن‎ BD ELSON Ib) ball) b> ‏رهاعللها'‎
-‏ماعط د‎ ip | LEON Alb) ‏ظلهاسااج' هلعلااما‎
-
-DPrre
-
-[0000 lb? ible lebih ‏عل‎
-‎'g | Yedda) ‏عإجرتةا‎ tlhe [Se ‏«لتقلاء!‎ |
-{bral ‏هفنا‎ Bedead| sialic Isl) ‏علكلعلكا. علعلاطاتكة‎
-
-| ‏«ززههجاتماظ‎ eblelelte Helle leh) Look. Bie ‏كساماتظ‎ "<. |
-‏هدض | 0 م‎ [spelt ‏إماتة مللتغاة‎
-
-| ‏علطفلها‎ lem ‏رطهفرتكاظ‎ elailielle ‏علعززعاظيياتك تطعا‎ Fd ‏ا‎
-‎BIBS ‏خظته عللدج1‎ LEA SpA SAK Slate |
-e112) BODIE ‏جالظدالك‎ tele) ‏عللكلالعات‎ “|
-is "db plo ‏رئطظ‎ Sodompuy “S|
-| WB ‏علزدج؟‎ QED [blleDidls ‏خضت ه‎ Jobat bila |
-DUB lfedlaliee barby beled | belts ‏هلح‎ MIGOVID ‏إجتعله لعلهخا‎ |
-
-| <اطمها ‎IBS‏ <تط ‎GIB |led]4) SbIp‏ <تذ | ‎bib BIB‏ هزتظ «اطره |
-5 حشتملظ كمعلاظ ليج خط | هل هلتك ‎Ldele} Rladb|‏ «رإجهاتط ‎Bldele}‏ | .
-
-هلتك ‎[bib Bia‏ «اطهامز غلا ماك ‎BISla‏ تطذ اما | حإهاظ ‎BUR Madd‏ أ
-كاقلاظ ‎be) | BAb BC Lelk>‏ علعاط نلعي ائطظ ‎dike‏ انعا ملغاتء لاعلا !
-
-lea ‏هادمي رهظ‎ fila. BUIeelaltske WA | Bln ala ‏ملزظماظط‎ Bleacthe
-‏كاله‎ 5 jeblaliele ‏علعملق تن"‎ AIRE] Hr Rieger FABI6a
-| ‏صخر‎ heble ‏طظاته‎ [6H ‏مإمجإجظ‎ 8. 8A ‏عاءزاهاط تعرظ‎ bIaBedHled adsl.
-‏هلدزفا. «اههاطر‎ ٠١ ‏هنا‎ BO JIBAABL betloia ‏كلرجوته د رطملهها‎ 552ebi>
-‏علبمرتماظ إجطظ‎ BI | ‏.ملاظ‎ ODA Be BID ‏خلاجالتعا هزق ام رعظوراما‎
-‏<أ<<تقظا‎ Werle Bal} ‏حل هنظ حاظ‎ Bd ‏هقادا <اطداظ‎ Boytetaia ‏ه‎ laleske .
-‏علحض< «تودوه جلؤمي احظ هناما علعززماضيزاتظ علطفله $2 | «اطهلءا علعازماضييا‎
-| ‏ها‎ bfilc ‏حدللقيا علكزهءا‎ © DRbslpIk Bifickle Qik ‘bd jos
-BG Bele Barkecle Gtelile Iedlaltele {darko br | ‏وخر‎ Adelle
-‏علدمزئماظ عاتطاقها طاطواظ‎ [19% {dele BRI le KOA Dilla § jpedlaltele
-. | 2202 ‏تهزداعاط حزنة‎ lela thks
-BEle BOD Hb] ‏هاإجتعهط!‎ dlacke sdlalitelle-flto BRITolte | teh Leb!
-S421 Soylisfo H Ieblaltele ‏هارواظ-سرفظم‎ BRIbIe OPalb laltele
-| BB [Be ‏هللكظمر 8 <عللادا إبلتنا هازتمازقعل‎ BRIP|te hublaltele SO halle
-BOM | ‏مدا‎ JoloABle a Bier{ead) silaliielic fedlalicle ‏ه‎ Aiiterlo
-| BOY [d[h bea HIRD) Dllspka BUditeedialtele “in [ab
-DIINO Speake Sbllasblls Sibi ‏علد ماهير ه حاط روة‎ [EY
-| 5 batty Beran Lil ‏رعق مار‎ neste
-‏(جهورزظ‎ alte qb apie | REDS BGIa ‏هيف دزفرب‎ “|sLED}E}
-ee be le ‏كرد‎ De Ele ee 5 be ‏عقا‎
-‏ولهتطكاتعا‎ 8 ble blake ibis ‏عاتطاعه <احدائطظ‎ Burjecke DBE
-DIGK ‏علكلاها‎ 8 Gb ‘Halk ‏طقلا‎ BID ‏إجتانهم‎ [earke BIS | ware
-‏عادض رن‎ bIJaHalb) ‏هاطع زع رهما هدع زعنظ‎ Baldy | ‏وده‎ tI ‏علعمريق‎
-‏حلزظم‎ APR] Ele ‏إجتثلهدا‎ [eA ‏همالع مرختد | منجسااجظ‎ [RPh
-‏هلالد‎ Lo) “kdb lel) Rb) | I> [ale WAM) ‏علهدرع‎
-‎DYlc Burkle © bead “lollidiep} ‘blalo ‏علدلا‎ 2G ‏هعم‎ BIER
-9 | BSS Jolla HRD] Gd OI) ‏زه ةإططااملةا‎ [dla ‏لاملا‎ old
-| B28 ‏إجهتا ]تلاج‎ br ‏هذا | بجعامائط‎ [Bee ‏لج اهرها جلرتماركس‎
-‏لا اا‎ oa (otis) ‏ه<م ااانا" عاجوا" تهنا‎ Laecake ‏عاله! طاته‎
-‏عط رع‎ bier ‏عللكلرلعاط. رجوق كرض‎ ١ ‏لظ ماوع روخ رجضلما <توده‎
-BL) biplacle ‏جام ماعط‎ dh) fl OBK ‏علدمزتحية علطتفتنا‎ sdlallisile
-| ‏عللته عالط ساماد[‎ on ee
-
-‎Gibb} DElo Bllelts D DRA hola‏ عللعلازعاظ
-علكازهات تعرظ عللتط هرهاظ ‎Seleale Bllele? ١ها« (Palle BOJb]‏
-
-‎1 13/010288 ‏ل هلو‎ ٠070000-٠٠
-* Lpoywoo'eauslued ="
-L}9/woo-eaalued"""
-
-‎> 1 ‏وبع هته‎ QJald) PZEMOS ‏طالعفه هروتمغ هام‎ BloBD | ‏2نا(8ل كلتما‎ Behr ‏طظا‎ bo Bld ‘Ag:
-- Lopuos’eavalued ‏هارما حرضدى‎ BEIUAAIE Od) Bed alledeAla ( BONIS Bldulbls Gib) BEIAM ‏تطاتظ & عرعاط‎ 0
-
-‎payuyy-8-yawayy}
-
-‎| bie
-
-‎b|tecdlaltele‏ انار زج هةرماظ ‎KpIdialiele 8 bloH‏ ملمجلجظ ‎[IWS‏ هواتك
-مالغثءاتط حملا جلا" ‎dicliolle‏ <إرجطمجا إعل«إتماظ ‎[Pelee‏ علسا«زاط ‎bob)‏
-‏علعلاتها جز إهازطظ هااطناج مانا هفات مإإغلاح |
-
-‎_ ‏هلظا‎ Ll GOES OGlbo} ‏علعرإضت <لطعظ ا‎ BLD ‏هامر جا‎ Bhaja} ladle
-Bible] ‏جزره< إيجحاظ‎ Siclolte ‏غلطاته ملزنظه | عقراظ كانه[‎ lokIA jf ABI,
-‏إهضلتعا‎ diclbolic ‏عله‎ Baja} ‏تمزتدم | «زهرته علمرزهاضييا‎ Bb hedale ‏نظ‎
-‏جادظ‎ Bp ‏تعالذ | إهجمالةا‎ [fictele Seb bl ‏علهما علط رخلها‎ Blolalts7 ‏جلها‎
-‎BIH | bb ‏إجضات! عدخلا‎ dicliolie ‏طلغ تداج عللعالاةع لعلعاظ‎
-
-‎٠ Diollacbi> ‏«نضهعا علعااطضييا ,كزع‎ | bP GK ‏علهتلكلفا بإطاغدر‎ |
-* ‏عاض رجوة رمس‎ Gated “slots AS ered |}  اقإاو‎ BI Ib Shela lel]:
-
-‎, BLBP | Bille GM disele ‏هناما‎ Shleablive HNwI | bye GIS
-Blob} bh Billctle BIO Beis ‏دتما‎ Olio HII} MIblla PdIAIR 8
-‏علعط‎ DIG SIRI Uasbla | Be ‏هل<تدزمله‎ pIYGedialtieltc ‏لملعاضا‎ led
-| bie ‏مادعا‎ Qibule br UNL) SUI R-bOY dlclbelte [ork BIER | ‏علا‎
-‏حضر‎ Jovsfele (UPN) ‏عالدتهاجزات؟‎ 52S bBledIn Dale dele ‏لاما‎
-
-‎"Jo DSI | PIB [bhID Bebid Hiorto MIibltele Biftctele Cvdlfesle
-
-‎lado 8 OSH bblie {IRIS Able BeIsab|iivte 8. fedioliele
-. | ‏طتط‎ DIB Geel [st DBltele SlePleAb| ‏علكلاهاطع ا 8 كلس‎
-. ‏«إجطجاتاظ علطا علعاجاتط:‎ Sigiele look BIR S264 ‏قم‎
-‎: : ‏عا عات ال اا طق‎
-
-‏غل< حملا هلف ‎bP lu‏ ج يلمك كقاظ علكلعلًا علعناجاتها حاص زههة انماع أ
-‎Bite‏ علعلعلااظ ‎Bb Lied] Obie‏ نما حاطلفيا حاطعه! ددا ‎bile IS‏ |
-‎by lebb?‏ إجهتقة ‎“Is5} BipOblle elke BuTlaly) blade} love BBR‏
-ها ‎BLIBh‏ جلاء علط ‎lal ke] ISOS 8 fable Bima‏ دظ جاتب | ‎RE‏
-‎Jabl> ١ << SOB ladle?! [abdllo BIB b2le2ite‏ كنا إطووامط إلء]زماء ‎BOS‏
-‎|blleTldle 8 fpbdlin pbilaik deh. fedaliele‏ ناته ‎Bd hedule‏
-فتك كلظ إطتعلط عازه 8 ‎bob Bilsat | lolBI BipBils delle‏
-غَليط ‎[abd Bio HRB be‏ هملاس ‎Blade):‏ جلتها ‎DPUGIE‏ ملكا | ‎Br‏
-‏امات ‎dlejille blab Wh ebb Bab BC‏ < الج دمجا | ‎Bilelo BLO‏
-قرع ‎BIedlaltele‏ ودرتماظ ‎slellte)‏ وها |
-‎(S21 OD fadlolo palb “(AMOayL Jeon ApeuW-OYoASd) Be Jodutele‏
-‎fodelel ‘(QoayL Ayyeuosied) 8‏ هة ‎“(AsooyL SUITES T)‏ برضل
-‎SEbIb [eee‏ هنا | حلهلفا كلتل رجهدرتظ ‎BEIBW> beh) BO Bald!‏
-‎blalte‏ :فظو علدمازضيه 13119[ علعلعللاظ ‎ode MIibetele‏ رهطو رتاظ تكلعافا 8
-كلكا إطهة تملظ حامر هااتمللكا ‎plete [lee ebb]‏ هللكظا | هلع ‎fpoebloliele‏
-‏حلت رطف رتماظ علدلفلهز إعاته مإإتضعر |
-‎Suk bread PB‏ ضزهازطظ هلرفظةدز عللدلجلا ‎Bod) KIBO‏ علغااعاضييا
-علكللها ‎Seb|laske‏ هازتعا ملاظ ‎Ble‏ |
-طليوكره! 8 ملمجزجته (إجتعزعاها ‎2b‏ | هلع ‎‘Ile Web‏ عللعرززهاظ ‎JeOb|‏
-‏عللعلزهاط ‎Sb laliele lela}‏ عالئلالهاط علدماتطيظ ‎blab)‏ إياك' ‎Blobel‏ -
-عتكيه ‎sblaliieile sb!)‏ (إجهاتلظ بطيعظ عللدالظ ‎Qi | POA‏ +
-علعللطا ‎Blaritele bir‏ حالءاتطظ ‎BIRR) © bodubIbl, Poloieloob|‏
-‎Qik PIvlear| dialiielic‏ علعترتماظ ‎Dio|leab?‏ ولع ‎ele) | fe Ileb‏
-‎[alte‏ 4إمللخا هرئط عابعزز رهاط ‎Web ole‏ هنا |
-
-‏علكلاتها طعاط عله عاإعكبائطك ‎Bob}‏ تا إطهذلها ‎blelleleto‏ 8 ولعلعطا-
-‎BBY‏ )210 اه ‎sodospuy‏ هيز علط ‎١‏ »
-
-‎Bag Bila Bale 2
-
-‎DoS
+১৭২ পাঞ্জেরী সমাজকর্ম প্রথম পত্র একাদশ-দাদশ বে
+১7১১110774০ ১৬৯. সমাজকর্ম ও মনোবিজ্ঞানের আলোচ্য বিষয়বস্তু অভিন্ন হওয়ার মূলে |
+1 গোটা সমাজের নিখুত বিশ্লেষণ এ বিজ্ঞানের পরিধিভুন্ত . রয়েছে-_
+ii, সামাজিক প্রতিষ্ঠান, সম্পর্ক, সমাজের উৎপত্তি ও বিবর্তনসহ ক) সামাজিক পরিবেশ. “ @ মানব আচরণ |
+সামাজিক সবকিছুই এ বিজ্ঞানে রয়েছে €) মানুষের জীবনবোধ পেশাগত জ্ঞান ৫
+i, সমাজবাবসথা এবং তার সামগরিফ বিষয়াবলি এ বিজ্ঞানে অধায়ন ও  [ ১৭০. সমাজবর্মর জ্ঞানের বৃহৎ উৎস মনোবিজ্ঞান। এর মুল কারণ-_
+নিচের কোনটি সঠিক? ; ead নাকে সততা SOL SETI বিনে
+@isi @Misii Misi’ 1,131 © a ce ca. লি oe Oa wat Se
+১৬২. সমাজকর্ম ও সমাজবিজ্ঞানের বিষয়বস্তু অভিন্ন কারণ__ @ মানব আচরণের অধিকাংশ ধারণা মনোবিজ্ঞানের পরিধিতুন্ত
+| i. culate নিখুত বিশ্লেষণ সামাজিক বিজ্ঞানের এ শাখা দুটিতে শারীরিক, মানসিক ও নৈতিক দিকের বিষয়সমূহ এ বিষয়ের দীন &
+॥. সমাজ ও সামাজিক সম্পর্ককে কেন্দ্র করে এ উভয় শাখার বিষয়বস্তু | ১৭১. সমাজকমীকে সমস্যাস্তের সাথে পেশাগত সম্পর্ক সৃষ্টিতে মনোবিজ্ঞানের
+প্রণীত হয়েছে যে জ্ঞানের সহায়তা প্রয়োজন-_.
+1. সমাজব্যবস্থা এবং তার সামগ্রিক বিষয়াবলি উভয় বিজ্ঞানের অধ্যয়ন: i, আবেগ, অনুভূতি এবং উদদ্ধকরণ
+ও গবেষণার বিষয়বস্তু 1. প্রত্যক্ষণ, শিক্ষণ এবংব্যন্তিত্ব.
+নিচের কোনটি asp * . BS airs aie Rear sangre
+৪137 @isii ৪7317 7,737 @ নিচের সঠিক? |
+১৬৩. Anthropology শবক্টি এসেছে_ ॥ ; চা . 98
+f& শব্দ Anthrops and Logia থেকে @ ii Siii @ 111 Siti গড
+€). রোমান শব্দ Enthrops and Logos থেকে ৃঁ ১৭২. পৌরনীতির ইংরেজি 01৬105-এর উৎপতি-_
+@ গ্রিক শব্দ /1111009 and Logia (Ate. ল্যাটিন Civis arid Civitas শব্দ থেকে
+© রোমান শব্দ Enthropias and Logosias থেকে ও @ রোমান Civits and Civitas শব্দ থেকে P
+১৬৪. ই. এ. হোবেল নৃবিজ্ঞান সম্পর্কে কী বলেন? €) ল্যাটিন Civisas and Civitae শব্দ থেকে
+মানুষ ও তার সংস্কৃতির বিজ্ঞান €) ধর্ম এবং সমাজের বিজ্ঞান @ রোমান Civil and Civitoes শব্দ থেকে . @
+@ BAS ও এর সম্পর্কের জ্ঞান প্রকৃতি এবং মানুষের সমাজ পাঠ € | ১৭৩, সমাজকর্ম ও পৌরনীতি সামাজিক বিজ্ঞানের ISS, এর মূল কারণ Boy
+বে Se ও মক সমাস Rec অত ফেনা বিষয়ের আলোচ্য দিক_. .. ... .. ২?
+Ls ও উভয়ের Reng নুর সামাজিক সম্পর্ক, সমাজ কাঠামো, | প্রকৃতি এবং আর্থ-সামাজিক জীবন. . -
+প্রথা ও প্রতিষ্ঠান @® মানুষের সামাজিক ও রাজনৈতিক জীবন. -
+© একই সময়ে বিষয়গত ধারণা সৃষ্টি এবং একই ধারণা নিয়ে পাঠদান @ নগর জীবন ও নগররাষ্ট্র বিষয়ক :
+করা হয় | ৃ
+; @ মৌলিক চাহিদা ও সুশাসন প্রতিষ্ঠা বিষয়ক -@Q
+@ SSE PR গার aR Eo হতে ১৪ সর সে আইন রকি উৎস হিসেবে সমাজকমীকে কোন.
+@ বিষয়ের জ্ঞানের করতে হয়? is
+৮8 @ পৌরনীতি ও সুশাসন. €) সমাজবিজ্ঞান
+, সমাজকর্মের জ্ঞানের উৎস নৃবিজ্ঞান, কারণ এ বিষয়ের — © অর্থনীতি . RE ' ও
+= সমাজকমীদের-_ ig সার ১৭৫. পৌরনীতি ও সুশাসন সমাজকমীদের কোন বিষয়গত জ্ঞানে সচেতন করে?
+7 সাংস্কৃতিক ও সামাজিক পরিবর্তনের ধারা সম্পর্কে জ্ঞান দান করে _ i সমাজ ও রাস্ত্ীয় বিভিন্ন প্রতিষ্ঠানের কার্যাবলি
+ম. সামাজিক আদর্শ, মূল্যবোধ এবং সামাজিক সংগঠন সম্পর্কে |. . ॥. সমাজের বিডি স্বা্থবাহী গোস্ঠীর ক্রিয়া প্রতিক্রিয়া :
+WE জ্ঞান দানকরে - সা - 1. বিভিন্ন ধরনের রাষ্ট্রের রাজনৈতিক ও সামাজিক গতিধারা
+| iii, মানুষের আচার-আচরণ ও ব্যস্তিত্বের ওপর দৈহিক গঠনের প্রভাব . | নিচের কোনটি সঠিক? : |
+সম্পর্কে জ্ঞান দান করে 55 @ isit- ২708: 13 iii. ই
+নিচের কোনটি সঠিক? নিব ও 871 17737 Loe
+iSii @isii @Misii '®@ iii: ১৭৬. কল্যাণমূলক রাষ্ট্র সম্প্রসারণের ফলে বিষয়গত জ্ঞানের শাখা হিসেবে '
+১৬৭. 'মনোবিজ্ঞান আচরণের বিজ্ঞান'__ এ কথাটি কোন মনোবিজ্ঞানী বলেছেন? . | , সমাজকর্ম ও পৌরনীতি ও সুশাসনের সম্পর্ক ঘনিষ্ঠ হওয়ার কারণ'_'
+€ ডব্লিউ. বি. থমসন © জন বি. ওয়াটসন . 1. দেশের অর্থনীতি.ও সমাজনীতিতে মানুষকে সচেতন করা
+@ থর্নডাইক @ wp OD)  ॥. অধিকার, কর্তব্য ও দায়িত্বে নাগরিক সচেতনতা সৃষ্টিতে পরিবেশ
+১৮৪: মনোবিজ্ঞান দামের hab কী | 0.১ সু bree es ae
+@ মানুষের আচরণ এবং মানসিক ' “2 1M. মানবা Is ও মানবকল্যাণ প্রতিষ্ঠায় প্দক্ষেপ গ্রহণ
+@ ধর্ম, বিজ্ঞান এবং সামাজিক ক্রিয়াকর্ম | নিচের কোনটি ae, | |
+€) সমাজের মানুষের ক্রিয়া-প্রতিক্রিয়া ‘| ,@ isii ; @isii '. . .
+প্রকৃতি, সমাজের মানুষ ও অন্যান্য প্রাণীর আচরণ 9|. Osi. 17317 . @
+© মোহম্মদ শফিকুল হক ও মোহাম্মাদ মাবসুদুর রহমান | দান)
+খু ইন্টারনেট লিংক থেকে পাঠযবইসমূহের অনুশীলনীর প্রশ্নোত্তর ফ্রি ডাউনলোড করে নিতে ব্রাউজারের ত্যাদ্রেস বার-এ চু (জন)
+€ 299০9০71011 টাইপ করো এবং Enter চাপো। এরপর কজিত ফাইলের জন্য 398524 কোডটি টাইপ করো | RENE)
+টি আই হল rue আপ রান টস টে @LE
+s iT [টি বর পল সঙ্গে জেনে.দিতে পারবে hid ae Online চা
 
 ---
 
-<!-- Page 13 -->
+## Page 10
 
-كلاكاظ سهازكغاما عاذعا ‎Bibb Bod!‏ رجه مره رهظ ‎beats‏ |
-
-cbiaielle Biol ‏ها‎ Rlslie ‏علكلاتها‎ Abr | ‏هللكتاما‎ plete ‏هلاتملاةا رططتًا‎
-lok ‏هادالزماتك' خانم زه هرات‎ | Lalo ‏علاط« لظ اغا‎ AAs bale ‏ملاتهة هادا‎
-leds dlalltelle © Wlelb-leblia ‏عللع إذهاماظ‎ BhIfelie ‏علجززعاضيز طتصا‎
-1 , ١ ‏[طللظ»!ا8 (طسالعلاكا‎ + allied lexan
-“Wlleflad| ‏مزاع علمماط‎ boleh) ‏«اتاظ كلاب‎ I ‏حلتماز زه هق عا 5 علعلاعاضير‎
-‏حهامتس‎ ah Heb) Ags Boiler 5 bali ة١تلماسج‎ [EY
-١ ‏تمللهه للها عضن رهوعرعر‎
-‏علسرعارجهترتاظ‎ 2 ERE] Ao ‏<طا هلك" هرمرعاتساع‎ BiG | 52>
-‏ولعماجاط‎ Joble> [llr Pale) BY SBI lodab Iolo ‏ايلاع جللكظما‎ > Rlaiie
-PWleab|llbdke ‏(طعاملا‎ | Bled ladle] ‏كلاس رجودرسطتط‎ Atied| Bre «
-BIG | BIS 144) ‏إجرم! تعاءاتملا وطهروعض‎ AINE Dlx [bella ‏تعلط‎
-‎LBL) BlISalio Bele LARP | BS ‏ملإتطكدا‎ [Sin SRIelte
-We Edie! Bich 52d ‏دلفاتعلعلا‎ Ate] hb) ‏ته‎ belaltla Bbolng
-‏<ارع' ملما'‎ aclalicle JAPA | 86 ‏مالغ(‎ BAbIRD|’BieDleab | ‏«ا نتملا جلتملر‎
-Wee. ‏ملهلعقام #رعشاءائمل‎ BidsIBd) ble ble) ‏هالكخضاظ‎
-‎“Big ‏مله | «إإجاك‎ Lek Biv Be Bidedliin ‏ها‎ 22S Ise
-‏ها جلهتهوادا‎ Dx ‏ته وامضلا‎ WVBle) ‏هالكضتداظ‎ sb fall | Bb ‏هامأعلسجلانا‎
-‎BOQ BEI ‏م‎ MisDd|IMe Bd ‏ولفظما‎ Ried} bed) ‏مالع« له20‎
-
-Rledd} Bhi, ‏هنظ ا‎ Bde MG ‏عضا ايجهانا‎ Pele Disialdte 7
-
-g
-
-3
-
-1
-i
-
-Mere
-
-‎Ib} [alain‏ جزاتمالكسس ‎Bb‏ | طازعا؟ هيفعط ‎BIBI}‏ جلاجاتطا
-‎[Lal tele‏ 516712 هادللهها ‎[alle‏ «تملا كلسل رج هعاها | «ا ‎Bile‏ كلانه 5 ‎BUS‏
-‏عنما رهاس ,| ‎ORD‏
-‎bona Il‏ جزمرهاماظ ‎Dll‏ هشاع علعزاهازجهاتماظ هامالهه عزلها
-‎oleae ted} Jal birch‏ تاركس ‎Vile Bde‏ *
-
-‎8 ‏وهمايع‎ SLUGS 8: IR ‏مقلع‎ Joh “BIb “BidBIL, ‘a|bedle “Leavy
-‏هاما‎ “HOB ‏هاطا‎ BRI ‏عللطاقداك‎ |e [ed ‏ولجاتالكسل‎ SIBIr
-
-‎١ | & Lowy ‏تمتك‎ lead), pia 0807, win abi pin sodoupuy
-
-‎be ‏زياف‎ th | Mojodopuy, mam als iyBDe saleable
-| ‏إجهفرمرتظ تطلؤرلقا‎ ShIbite ‏<ماتك‎ Lien! 8
-| Qyefaten ‏هلع‎ Be ‏ها رتفا )2 مالع هااتطروسل‎ BIS ‏هيوم‎
-‏هلهزط مإخلاماظ “هادا وإهبمااتها‎ Phir BEIebI> Galpile ‏علدداتماة‎
-‎Die bY lajtele 8 ‏دنتحصفي هزع‎ plain ‏مسجم‎ FY
-Bog Bila BAL OS
-[ible ‏مقططة‎ a) bp] 0 Slashed) ‏ج‎
-‎8 : | ‏إلظداما تا‎
-
-‎“Hallich? thik Bajh Bad) Delo BeIbIk 8 ‏معريك‎ ‘a
-
-‎© | [82d [fob ‏مالعا هتفه زط‎ BAYLERE] ‏هلط زعلتطة مامه‎ ‘ls
-0 | Olds lala ‏ه' طاألعهيكة عادرودة‎
-5 | ‏مزع‎ ladle BAYER ‏هذ‎
-‎| ‏إجتعلئه ازغ زوج‎ lado? & ‏هه‎ “bisBR) ‏عللاه‎
-‎OP [hk VID ‏ملغلتءريسس‎ Me} Hehe) Seablb Yoh ‏مقع‎
-‎‘Bie2lemb| laliisiic ‏رهد رهما املتة‎ EoD ‏هج منتغا‎ bin Bay
-| Bid ‏«ارتمارفس‎ tk} @alkub ‏#يدما' عاعنة ه‎ “lsbdits ‏هلفقم"‎
-‎Bylo © BEis wy ‏مقع‎ bedleae} ‏ها تجالمات‎ BIBe> ‏دلشاتعلاعنا‎
-‏ورتم‎ Gag) ‏مشاه رطام «ه سحن‎ Wig ‏مض‎
-
-‏ان
-
-‎| reblaltele ‏+اللهزتضساظ ملف إشلرظ إ«هشلع‎ lef ‘elk
-
-‎Bb GIO) [felele Halised!‏ علعاملنا علعاجزتداظ «زتق14 ‎١ BULA‏ هبج هفنا
-‎‘loa Kad]‏ ملجزله 8 تجزءاتماظ علطفلها ‎le]‏ طلفظ ‎١‏ حالما ح_الكركض
-لما ج ضماغ علاجلتها ‎IbRIA dlalieile‏ مإإفاتها علضعا ‎DAI | CD Bed‏
-‎fpololtele | Bd‏ علععلاديع جالع ‎Jb‏ علزد زج لإجاتظ ‎١‏ خض -علس راص ‎١‏
-‎aby | bl BI} blbltele‏ علءازهاطتعيظ ل دااعلا 8 وتشدالتظ ‎UGE‏
-‎B leh “Bid Aled}‏ علخايوظ ‎Old) [letele‏ هنظ ‎Spjaielead) BIA‏
-حضاءاتك ‎BA blalih ello‏ لعاذهداظ ‎KA)‏ علمماتظ ‎BIA DD MEI‏
-‎beac‏ علضعا ‎Bilal) Be‏ ماتطاج ‎dalle‏ خضيظ ههه | _
-
-‎Galle Bifletele dloiiteltc bebBiblle’ ee pad.‏ هذا 1 ‎bY‏ علط علتلعللا
-
-‎Hele ‏عللعاهظعلا‎ Rll Basle dialiielle b> lelleClls tele ‏هلعلف‎ Rete
-‏علعاتعاظ‎ ١ Gb Abs OEpIerls Dlallills tiie ‏علطماز مازع طعوطيراها‎
-‘tate bitte | JoB ladle ‏علمولتطيظ هلك‎ dBllacblls Britt ‏دنعلا‎ lallele
-| Peele} Bh2eblaliele ‏للهلا‎ lols ‏جاماتفظ‎ FB
-. ١ Hol8Db| ‏علععالك؟‎ bist Joloablfe BIG) | 52> ‏مره هفرعا هار مررمسس‎
-‏هفيج هما 8 «رجعاتاظ هدايع 5 مسرهضاء! إولنظا‎ ‘ph AIS ‏لهاع"‎
-‎‘QSadie “Rove ‏هنس‎ ‘EABIle ‏وقد | عاناتطظ هاما‎ bh) ‏إجهنانا‎ pio
-$080], Sbip plete puto OGONPUY ‏علط‎ SI} Ala. | ABojodompury
-‏عدتضزها <العماط‎ bh telah] bble pin. bball ‏ملاظ‎ beable
-* | BB [lab ‏إجهاط‎ Delisle blolle Ih Ler
-Bib Ubdlterite Hake ba ‏تارك ه-عالعارفاك‎ Bhd bleabll BY
-FSIS) Gallet ‏طلعزعات‎ lib Silo bidleablialile 8
-Mies Pega be Se 3
-‏ف د‎ Sees ‏اس 1 عد رو‎
-8 © 2 ١ ‏هنظا‎ eB] ‏علدماج‎ de Bate] ‏كلللجاتعظ‎ .
-kilo B2b ‏روليفك‎ Altea! Beal Lely Disa Sond ‏د‎
-‎© I Pele} BIIB ‏إططتفاظ لملسفدة‎ ff) elaalfle lells BbIswa “Is
-5 Slee) BY [lob Joab] Odilecale ‏جا" أرط إدطتظ كارناط‎
-i 8 db) dbvla ‏علعززهازطهة ملظ‎ “b
-١ B2e> ‏جازتما روملا‎ Bk] BRebib Delle ‏إهإسلتشلاءا 8 علممزتاظ‎ |
-Keb ‏علسملط" تهاءا'‎ Site] ‏إجلكا <ملتمان' ,هالكلاظ‎ WIE BE ‏علتكاما‎
-‏+الرهلكاتظ‎ [ole | ‏طاتضى‎ DA} elie ‏رجه اعوط‎ BIA ‏هنظ‎ Slay ‏؛‎
-‎Welle ‏جاع" مامز & علعازجوخ‎ alti] Bitelio,, ‘lela ‏كلللهلكا‎ kyle ‏هنظ‎ ١
-‏(ططتناظ ملاظ ا‎ bib) ‏عالماته فرعا ته إجدا‎ Be ‏علالهانعلظ‎ lols tis
-WE ‏بملفليا‎ ١ ‏سم هتمه فط‎ Una © bined kyle ‏لكك‎
-
-‎BAD |‏ علكلعلكا علحلزجاتهط (جلجنا ‏ ملمجتلوظ ‎B2e> [elt‏ |
-‎LOkeds 8‏ واإظللاماظ #اطاعلا 2 رطم ‎Bd‏ | هاما رمات علوززهاطئ ملعائهة
-|[ ا
-
-‎2. 2. . | ‏وإتطهدلا لظ‎ 8 UeAlleDite Bs] ‏إجطتاءاتهلا‎ dblalttelte &
-Pie) ‏عللةضتماظ علزته! علس اموه‎ Bhdble Mable ‏هامازياتف'‎ | OBIE
-Lele} Unde? [Beblbfelle ‏عاماعاضير عاط لع‎ | OBB Yi ‏دهاع املك‎
-Wile Bjedb loli ‏للق لاملا‎ BADAWI | Bb ‏هلا تماركس‎ fk
-
-‎Xe} Gib le by B fob alin bist ebb) Jebdalite Bub! Bod Lelie tl) | ٠
-
-‎Weal ‏جزاجراظ‎ Auf ‏مللعلامطازما‎ BRIAR beable | are [ie lsh
-‏هلهم 8 ' اكيم علطملا‎ Hae} ‏ملمجزعة عاجاته علعلها تاك‎ Wale)
-| ‏عط علسلعاظير رجعورك رجرصط صانش‎ OY Kade ' ‏هنا ريلاظ‎
-Ee ‏جزتماركملا‎ ls) dala & ABD ‘peo ‏لكام" عللئطنا'‎
-Mele & wate ‏لاز هزم‎ abl Oo BuO, Ade) 2 xd
-
-‎OO 8 eke Om ARP OE MOORE OR HN A EN Se pn tA “AO 14 vy 7
-
-‏لامكا ‎nea‏ | ماغاضلنا حامر زملئع «اكثعلا ‎Bib lb‏ همايا إملءط مونطا |
-
-‎elias ‏هعلسلا‎ boJO\lodelala) Ble? Elinible kA Bladlede Hale} LRP 18
-
-‎{ID falile-jalldebr 1
+রং Ad x) ( os AN
+সমাজকর্মের সাথে জ্ঞানের বিভিন্ন শাখা এবং পেশার সম্পর্ক ane
+7 সৃজনশীল রচনামূলক ST
+| সৃজনশীল প্রশ্ন এ ৯টি বোর্ড পরীক্ষা প্র ৪টি অনন্য শর ২টি সমন্বিত অধ্যায় এ ৬টি প্রশ্নব্যাংক 5. 20
+রী সি Tn ১১টি erm ১১টি eae মডেল রর
+. (Sy বোর্ড পরীক্ষার arated এন এই পরী জা পর নিল ও পরের ধরা সপে জানতে গানে
+: ' TA সাহায্য করে। মানুষের আবেগ, অনুভতি ও আচরণ এবং
+চিন আবুল sie যে বিষে an করছেন সেটি সে হারলে cite হত নে ware
+'আলোচ্য বিষয় হলো আবেগ, প্রত্যক্ষণ, প্রেষণা, শিক্ষণ, ব্যস্তিত ইত্যাদি। সহায়তা করে থাকে। আবার, সমাজকর্ম নিজস্ব কৌশল ও পদ্ধতির মাধ্যমে
+RS হাম, যো য়ে পাঠদান করেন)তার আলো বিষয় হলো মনোবিজ্ঞান বভি পরীক্ষা তর মানবকলানে প্রয়োগ করে :
+মানুষ, ং ঃ উপরের আলোচনা থেকে বলা যায়, উদ্দীপকে উন্লিখিত বিষয়
+রাষ্্বিজ্ঞ নের ১ অতএব, পরের থে ? )
+৫. বান তে tomy , ২. | সমাজকর্ম ও মনোবিজ্ঞানের মধ্যে খুবই ঘনিষ্ঠ সম্পর্ক বিদ্যমান। ঃ
+গ. মি. আবদুল কোন বিষয় করছেন? ব্যাখ্যা করো। ৩ ধন গবেষণায় সন দিতে চারী।
+্‌ ঘ. উদ্দীপকে ইঙ্জিতকৃত বিষয় দু'টির পারস্পরিক সম্পর্ক আলোচনা Nee ee eis canna mean on
+করো। 8 ধরতে চায়। তাই তাকে এঁ জাতিগোষ্ঠীর উৎপত্তি, সামাজিক ,ও
+এ )গিখনবন্দ-৪ ৰ «PF বো 24%/ সাংস্কৃতিক ক্রমবিকাশ সম্পর্কে যেমন জ্ঞানার্জন করতে হচ্ছে তেমনি
+১নগবরপরশ্নেরউততর. “ তাদের জন্মহার, মৃত্যুহার, স্থানান্তর, জনসংখ্যা কাঠামো ও বন্ধন
+Ed াটবিজ্ঞানের জনক গ্রিক দার্শনিক এরিস্টটল। লক হোস তের
+চু জনবিজ্ঞান সামাজিক বিজ্ঞানের একটি শাখা, যা জনসংখ্যা এবং এ |. খ' মনোবিজ্ঞানকে 2 তো ২
+সম্পর্কিত বিভিন্ন উপাদানসমূহ আলোচনা ও গবেষণা করে। oe} A os Aer aes i rh es
+জনবিজ্ঞানের ইংরেজি প্রতিশব্দ Demography | যার উৎপত্তিগত অর্থ, |  ' ধারণা দাও। ৩৪
+জনসাধারণের জীবনযাত্রার চিত বিশ্বব্যাপী জনসংখ্যা সং বিষয়ে og, উদ্দীপকে জন্ম-মৃত্যুহার সম্পর্কিত যে বিষয়টির Bee রয়েছে
+| রিজা SUS eee nary জার উকি তার জনিত নর) 8 |
+্‌ খ্যা এবং এর পাদান, যেমন- জন্মহার, মৃত্যুহার, স্থানান্তর, |... ৮০, ৮ তি ভি
+2৮222
+সুশৃঙ্খল এবং বাস্তবভিত্তিক আলোচনা ও গবেষণা করে থাকে। A প্রশ্নের উত্তর | :
+উদ্দীপকের মি. আবদুল হাফিজ মনোবিজ্ঞান বিষয়ে পাঠদান করছেন। _ | ছু জান-বিজ্ঞানের ধারা দুইটি।
+বা মন জম্পকীয় বিধানকে মনোবিজ্ঞান বলা হয়। fag আধুনিক | ছি মনো a ee
+মনোবিজ্ঞানীদের মতে, মনোবিজ্ঞান এমন একটি বিজ্ঞান যা প্রাণী ও মানুষের মনোবিজ্ঞান সমাজের মানুষ বা প্রাণীর সামগ্রিক আচার-আচরণ সম্পর্কে .
+আচরণ নিয়ে আলোচনা করে। বিভিন্ন অবস্থা-বা পরিবেশে মানুষ ও বিজ্ঞানভিত্তিক অধ্যয়ন করে। যার মধ্যে মনপতান্িক বিষয়াবলি, আচরণ, :
+_ অন্যান্য প্রাণী কী ধরনের আচরণ করে বা ভবিষ্যতে করতে পারে এবং কেন শিক্ষণ সামাজিকীকরণ, অভিজ্ঞতা, প্রেষণা, উপযোজন প্রতি উল্লেখযোগ্য |
+এ ধরনের আচরণ করে তার আলোচনাই মনোবিজ্ঞান। Poe Te eta ie oie caine tact BERR
+উদ্দীপকে দেখা যায়, মি. আবদুল হাফিজ আবেগ, প্রত্যক্ষণ,-প্রেষণা, শিক্ষণ, আদর্শ মূল্যবোধ প্রভৃতি নিয়েও মনোবিজ্ঞান আলোচনা করে | আর এ সকল :
+Bey ইত্যাদি আলোচ্য Boys একটি বিষয়ে পাঠদান করছেন। বিষয়টি | বিষয় সামাজিক বিগ্রানের GIST | এ কারণেই মনোবিজ্ঞানকে সামাজিক
+মনোবিজ্ঞানকে নির্দেশ. করে। মানুষের. ক্ষেত্রে তাদের আবেগ, অনুভূতি, বিজানরলাহয়। .:.
+উপ mere
+$ ls র য় | $ $ : :
+করছেন। যার ফলে মনোবিজ্ঞানের বিভিন্ন শাখার উদ্ভব হয়েছে। তাই, বলা 8৬
+যায়, মি. আবদুর হাফিজের পাঠদানের বিষয়টি মনোবিজ্ঞান। * য় হচ্ছে মানুষ। মানুষের উৎপত্তি, দৈহিক গঠন, সংস্কৃতি, পরিবার, -
+হিল রাষ্ট্র, ধর্ম প্রভৃতির পাশাপাশি বিভিন্ন প্রথা ও প্রতিষ্ঠানের উৎপত্তি এবং
+Bal nS ze বত জা safe নিয়ে নৃ-বিজ্ঞান আলোচনা করে। .
+সমাজকর্ম লি বাবহরিক Tare নিন রে অন্যান্য | বিষয় ব্যাপকতার কারণে নৃ-বিজ্ঞানকে দৈহিক এবং সাংস্কৃতিক নৃ-
+বিজ্ঞান নিজ জ্ানভাভারকে বিজ্ঞান এই দু'ভাগে ভাগ করা হয়। দৈহিক নৃ-বিজ্ঞান্‌ মানুষের উৎপত্তি, .
+সামাজিক নি লা I | বিকাশ দৈহিক গঠনপ্রণালী নিয়ে আলোচনা করে। পৃথিবীর বিভিন্ন
+করেছে। এক্ষেত্রে মনোবিজ্ঞানের জ্ঞান ও তত্রেরও সহায়তা গ্রহণ করেছে। ও বর্ণ পিচ এবং তাদের ওপর পরিবেশের প্রভাব নিতে দৈহিক. -
+মানুষকে সাহায্য করতে হলে তাকে 'ও তার আচরণকে সঠিকভাবে জানা ও ২১45 কা সার সাংস্কৃতিক বৃ-বিজ্ঞানে মানুষের
+বোঝা প্রয়োজন। মনোবিজ্ঞান অধ্যয়নের মাধ্যমেই এ সব জানা AAT | তাই বর es গবেষণা করা EA) আদিম "মানবের সামাজিক,
+সমাজকর্ম ও মনোবিজ্ঞানের সম্পর্ক নিবিড়। রী অর্থনৈতিক, Wn ও সাংস্কৃতিক বিষয় সাংস্কৃতিক নৃ-
+উদ্দীপকে নির্দেশিত আবদুল হাফিজের পাঠদানকৃত মনোবিজ্ঞান এবং মি, রান De .
+cl নারি উদ্দীপকে রিফাত তার গবেষণায় ক্ষুদ্র জাতিগোষ্ঠীর জীবনযাপনের.
+84455581046: | তুলে ধরতে চায়। এজন্য তাকে & জাতিগোষ্ঠীর Beas, .
+41118 সামাজিক ও সাংস্কৃতিক ক্রমবিকাশ সম্পর্কে জ্ঞানার্জন করতে হচ্ছে।
+মনোবিজ্ঞানের বিভিন্ন পরীক্ষালথ্ধ জ্ঞান সমাজকমীদের afew প্রণয়ন ও | সুতরাং বলা যায়, রিফাতের গবেষণার সাথে জড়িত বিষয়টি হলো হৃ-বিজ্ঞান।
 
 ---
 
-<!-- Page 14 -->
+## Page 11
 
-عاتلئله| تعر ‎bite‏ |
-‎WIIG Dlaale‏ | مرج علو اإقاطيراع ‎[bolle‏ <إتقا إؤإههلا (ملعلاظا ‎MPD‏
-‏كفتك غير «ررعش جه ‎BA) bh Bible)‏ دتماة ‎thie BUI‏ مالعالا
-قغهملئعة علعازهاضير «لطة إوإعتفلا ‎Slcklb Doble BEGG lle?‏ ذملعاا |
-‎bbb‏ | 1
-
-‎Blled6?‏ 5 إاكء ]تملا ‎Illeale‏ خالاغر ‎GM lfeblaliele‏ ملطكلهز
-‎Tn a uk a ROSE Ug Penne‏
-هادا إطهة رماع ‎{dale‏ دتما ‎ROBIE (bale Hhdke BisA®‏ |
-‎‘ilk [eb BIA‏ علكلاتعاظ كلاه «اظ5 حاتباظ ‎YD Jeblaliele BA‏
-علءااماطتعيظ ‎rate “UBS lerrke‏ علا ‎Bleeleb)‏ مامفهز طزطته هنا ‎[is‏ |
-
-‎| | ‏علئا | تكلهلفا هاطزجهقرضسيظ‎ belo? Ale beled] edlaliielic ‏إعتعله‎
-
-‎QI ‏مامرط فنا‎ Bed] | Ue :9 ‏إطهولكءا‎ dla ‏علعلش ةجعلا‎ Abb
-‏علماعاضير‎ | O85] YH ‏طلاماط‎ HI ‏هاءازطهدرتماظ‎ [Ble Bhrblalkle
-: ١ ٠ ٠ ١ ‏هذا‎ Saale balls
-
-‎1 ‏عت‎ BRIO Loloabibla YH blake ‏جإضتماة‎ lak] ‏قم فاده‎
-
-‎ter oa ‏زر‎ ١ ‏طتط‎ lsjeabh isla
-IG BI ‏علعماتط هاجلتكنا‎ S44 ‏ااهل عليه‎ ieap|: 2) EW
-- B99 Bale Bak 56
-Ie | [82d ‏(جتقلها‎ 29895 dh] ‏عاءساتطيظ هلاظه‎ ٠
-|Bilsle) ‏ال‎ Olle. Bridlalic ‏ال ا‎ D “B
-jot - | [$2 [fall ‏عادئلط <تط؛‎
-‘Usdfedba) bid) Blake) ‏حزمله علساظ. تنه لوإضهلا‎ belied “Is
-ot eee ‏هلدلا‎ iB tale
-| ‏مللدرظضا‎ Beddlaliele ‏عللئم‎ BbI|eAblbla OLE dh fale '<
-Ree LB Leable ‏ع هاسازطودرتاظ‎
-| ‏جاحتهر | علمملا هاه‎ Ded) ‏ضع فلج‎ SYSb] hd |b) | [Bebledeld
-‏لتقا «عاط ا‎ 14) Idle) ‏تظاوراتماظ واكماعلهرته‎ Died Hier ‏تخاتىا‎ Bald}
-‏هدرف أ‎ | BIRD ‏هلهرت‎ Balle ‏علعملا‎ LI) ‏هرج تداع هبه رضطهر‎ Bes)
-| Bilcdebl4) BUI cI) ‏كلعلطظا كمد‎ Gilt ‏داعام زاداته‎ | BIT ‏هالع هعهر‎
-, ‏فلجاتا إواتةا هلظ هنك مقط‎ | IBID ‏علدمان‎ DIR see} ‏طلعلهالهرتها‎
-‎nav ‏عبدره‎ Wak (OR ‏كت ا«تإمشفقه‎ EIS
-
-‎| BR lucke BlecBls Dili  Ieelalieic iis
-
-‎yb hb) ‏بجطاماتخظ‎ ‘Bl (lb Bio ‏م(18د يدنه‎ Bliealiariie BEDS
-| Bile OI flalle ‏ادبم |إجته‎ jedblalbehe MDL Ae
-
-‎Q fered 8 ‏إباؤاظما‎ Olly bic Blin | Be ‏هته‎ Medd) HE
-Gao] BWI) BIBS Bw dled ‏ه‎ [bet bk, Salbata |2lbIn)
-bral) “blalteIS 1 dglajtelfe slab) Mish Ellas)
-Jrblaline | 62 ‏هرما‎ podlalne RUSIGYT wilelficdele | Gleste
-Dk KAllpIo lelfolials” Billie ‏علس زعاظ‎ wlelclflctele ‏هلالا‎
-‏هااا‎ Philo ‏علا | بطارقظا' تصضعة' بجطلطيه'‎ teh [Be ‏علاهلها‎
-‎Dikhit ‏علعاطاتها‎ [flere Diajiielic DOM ble sdlallie) . ‏هاطع ارهظ‎
-‏علدوزه ا‎ ate ‏متت عله وها‎ REP ‏علسامنصتنية‎ Blblis
-| ‏عاطتمازعط هتشك عل<تهازولها عامرعهبم‎ field BLING ‏عللكالعاك‎
-‏ا تمك زوادائج‎ Blob [Ole BIRR sialic Mien) Leia
-BLED dayYpio | BI [ALBA PBilesble fre BBR)
-oll Dodi | ‏كينا‎ OSD ‏بوتلناكا‎ Blodiile BIA Ailtepaia ‏ه‎ jeedicitsis
-| Bld ‏(«تعلتط علاهلها‎ Die ‏مارغ‎ do2isloeccble
-
-‎gytetee) Bisdielbe‏ هادع لعتضة ‎BID kde)‏ | عساعاهير 8 عاصييرج'
-
-‎olla ١ ‏عرتمليفس هنظ‎ Ble] Bladi> delle ‏لالتخا ه علدداتماظ‎
-‘Wedyb ‏تهلنا'‎ “Wake Aied| BRUM Nol ‏ته"‎ Hike ‏الت هلس‎
-| eltefad| ‏علسمرض‎ Abjb} SIeblojiele ‏رجسة‎ pisriaills
-
-‎ile bile Bayes ‏عللعاتظ رطضن‎ Hel guna) arte BS
-plate Bille) Seip ‏مزل‎ BYE} ‏علكالعاص نيرس خلاتم هدلتسض‎
-
-‎[etele Biedeblolele Dif> ‏هادمشتاج‎ Bille) ‏(ولغهملا‎ | Dlecle Blows | | :
-٠+ "| DIB ‏علدفلهر‎ ladle BIA QYkb|a ‏هازكظدز‎ SHI OP Bldedledd| 4
-
-‎ar . | ‏فا‎ lab jot
-BOYls SJ re Helab | 2 a brielle Budiielio 14} ebbille
-‏هالزجد‎ Ib talkie  اهت<‎ | 82k LIA Iban {ale ‏ولاج إناماطث‎
-ais Gh bake Bay ‏اهن‎ ya ‏شافع‎ BODE
-| ‏هذا‎ BS Ovi ‏هلازجظ مامزدا («تعلتط هلله‎ bIJebalbSle led BI ‏نما‎
-‎WOklic BUR ‏كلهعدلا‎ Skike BOY ‏عاصلطيه تعتهلضل‎ FY
-. ١ ‏ل‎ Blab ‏هج‎ SPHAT Sbip ‏ملاو ررك‎ plo SIAL BY
-> 389 Bike Bake OC Lay
-Male ‏ملظ شيع‎ Bele ‏ا‎
-‎8 - 3 | ‏اضر‎
-‎, ‏لجتعلهط‎ doom ‏ا”,- قبع بد‎ 27825 ABs ‏(ملعلاظ عنصي‎
-‏«زعلاتظ علهاكخه‎ 8 BAS ‏علج زهاحع تملعلاظ‎ 8 bes ‏رهاتلكله‎ 8
-© ! ‏ا خض‎
-‏علائط عللط»ااعاداة <لاهكا‎ Bilal? ‏كساماتحظ حجر رعق تخاءا‎ “Is
-« (tea) ‏ماءزدا- هله طإؤرتةا‎ Bown [eRe ‏.مقااطلطملط‎ |
-0 ‏ا" ,5413 9 وإخلكك-جظ علط جا‎ |
-
-‏مسيم عم مج حصو بيصن + ‎ee‏
-
-‎1 @bpate fog
-
-‎BHIOM ble HIGH Wd) BEING Ibe) EO | DPlleale ‏وإظعماظ‎
-
-‎Boj ‏3ملعلا عللمطا لماك‎ LkesbJd) 8 feedloliele “Bip ‏ماإظتعلته حملا‎
-| BIBI [Bed lable BIBI ‏علعلاجاسط‎ [ele © fale Ble}
-
-‎BIB ‏عللتم إو تحط 7ملعلاظ‎ Bietedlatiele | ‏جتنا طائط‎ LOL) ‏ادا‎
-‎٠ | ‏رورإضضاك‎ ١ماماع‎ 8 bible ‏«العفاتاع‎ jeblaile ‏هناك‎ Biblio
-2 1 ١ ‏لاك‎ Be BBW) ‏طعاءزلدامط كته كاسطارولغهلا علمزماضينا لضان‎
-| dig Yep ‏عضي‎ Ue RIED 28a ‏علاط علاط‎
-|B [eb ‏(ملعلاظ مازخ ماخاضها عله‎ ededl4 6 Jpeblaliele BSI blab
-eee | ‏هاتف‎ BI ‏علدزفله|‎ Ole felslolaota Alls) foto
-DILID | ‏لتك‎ Bid bIWS ‏وضلا‎ SbIIslle Bb ‏إطتهكمل.‎
-‏خاظط‎ sdisiiiclic ‏+للإغطراضط"‎ BUI) [ode ‏(ملسلاه جرتم علعاماضترظ‎
-‏إورإخضر‎ | fe CE lok Blowin SAI Dp] ‏علي املظ" هاملا‎
-POIOITAs) ‏إعتمله‎ BOlele) HOD | ‏هنا‎ MAUI Bladeulalis ‏<اططرضظ‎
-‏تائم‎ HOD | ESIC Sbip ‏(ململا وهاه ولط ععرما‎ BOA fyerlaliele
-WH ‏لولذهلا‎ |e [BOLI ABLe OY Blab rls Liane Biflciele Cle
-Ale Soin tlt) belle ‏هامتماداظ‎ BOIlels? HOD | ‏هنا‎ UHL) BBL aie
-BRUBIOUS B Bley ‏(ملمإائعع علكلعللا ها تظلاواظ‎ AQ | Babee ‏هلما‎
-‎Bloke LOD SUBJ) Bed|ph ‏علإداطتعلطاظ‎ | dlekelbeddlelie Blake? BSD
-| BIBI dh) din HBlio Beale ‏(ملءلاظ‎
-
-‎lx>O14) ‏عبتم‎ Bpidlnlkle ‏هلفاة‎ Woh) app gina fy
-| Blo QUSe> ‏علطلشلهر‎ beleab|
-
-‎beibi pile diab‏ تا ‎Ajith)‏ تللظ تمفتطاع ‎Pillecske‏ إوإطحضا
-‎Alphite ISDE File Ieflollls BIBL) ABT, Qe Ber) dicltelte‏
-‎Ble2lemb|‏ مكرما علدزشلهز ‎BB fb Wey) BleIpltele [fleiele | Bly DIB‏
-‎Bb‏ طالعظ «زتكازهاتملظ 0ه زودته ‎Bole} kB Bible)‏ علعاائط ‎UcdbJQ)‏
-‎ke) Balle OUR) B2e) wUlolle‏ عائية! ‎Hobs} JoBleb Bifietele | [Bb lal‏
-طليفه يتا ‎Se BID lelelllle BIBS fable?‏ علعة-ظاهالطظ علاطء-
-‎Bd bills QUlejed Bb loblelel‏ | علعلطلاداع ‎SILA QI BeIfole‏
-‎Jobe?‏ طنط ‎kGplolble)‏ ملزغ دامس ‎BUR PEYOl|s WH BO‏
-ها طتملا- ‎‘Silla‏ هيز -طمر ‎RAIN‏ علط ‎Yo belie‏ علعلاها ‎leajoagh‏
-‏علكلاعاضييا 17% ‎ladle BIO‏ زوإاهعلا تملسللظا قم ‎[Weel‏ علطلقاط ‎DIE‏
-‎biabh> Bpddiniisle leak Dole Solus‏ هلع | تا جلجهاتد
-
-‎bbs
-
-‏سا 55
-2 نلعلا ‎EE!‏
+১৭৪ ALA সমাজকর্ম প্রথম পত্র চ্ছ একাদশ-দ্বাদশ খেণি |
+জু একজন সমাজকমীর জনা উদ্দীপকে ইঞ্জিতকৃত জন্মা ও মৃত্যুহার অভ্যন্তরীণ পরক্রিয়াগুলো হলো ্রত্তক্ষণ, প্রেষণা, শিক্ষণ, আবেগ, চিন্টন
+আমি মনে করি। তে | এছাড়া সমাজস্থ ব্যন্তি, দল, সফি, সামাজিক পরিবেশ ॥
+জনবিজ্ঞান জনসংখ্যা এবং এর সাথে সংশ্লিষ্ট বিভিন্ন বিষয় নিয়ে আলোচনা | রীতিনীতি, আদর্শ, মূল্যবোধ নিয়েও মনোবিজ্ঞান আলোচনা করে | |
+ও গবেষণা করে। এ বিজ্ঞানের মুল প্রতিপাদা বিষয় হলো জন্ম ও মৃত্যুহার, | উদ্দীপকের শিক্ষক শায়লার শখ হচ্ছে মানুষের আচরণ পর্ধবেক্ষণ aay
+১১-২০-8০১0 এছাড়া মানুষের আচরণের পেছনে যেসব চালনা শত্তি রয়েছে তিনি
+জনসংখ্যা সমস্যা সমাধান AST | সেগুলো উদ্‌ঘাটনের চেষ্টা করেন। তার এ শখের বিষয়টি মনোবিজ্ঞাণনে
+উদ্দীপকে রিফাতকে তার গবেষণার জনা ক্ষুদ্র নৃ-গোষ্ঠীর জন্ম ও মৃত্যুহার, | নির্দেশ করে। কেননা মনোবিজ্ঞানও মানুষ ও প্রাণীর আচরণ, পর্যবেক্ষণ
+স্থানান্তর, জনসংখ্যার কাঠামো ও BA সম্পর্কিত তথা সংগ্রহ করতে | এবং এর পেছনে দায়ী কারণ অনুসন্ধান করে। তাই বলা যায়, উদদীপবেঁ
+হচ্ছে। যা সমাজবিজ্ঞানের অনাতম শাখা জনবিজ্ঞানকে নির্দেশ করছে। | মিসেস শায়লার শখ সমাজবিজ্ঞানের শাখা মনোবিজ্ঞানকে কেন্দ্র করে
+| ২১১৭ theta সমাজকমীকে নানাভাবে ৪৮১8, আবর্তিত হচ্ছে।
+পেশাদার সমাজ এবং সমাজের মানুষের সামাজিক সমস্যা সমাজের ন সমাজকমীর জন্য উ
+সমাধানে কাজ করতে হয়। সামাজিক সমস্যাগুলো পরস্পর সংশ্লিষ্ট | তা ও জর |
+১১১০/০০৪-৭ জরুরি উক্তিটি যথার্থ। | ae
+we 7 9) Re ]
+তর তান যা শে করে রি বলা | THAT বাড়গত, we, সমফিগত ও বিভির আ্-সনোসামাহি
+করে। আর এসব সমস্যা সমাধান করতৈ সমাজক্মীকে অবশ্যই জনবিজ্ঞান সমস্যা সমাধানে সহায়তার মাধ্যমে সামাজিক কল্যাণ সাধন করে| এক্ষেত্রে
+পাঠ করডে হয়। দেশের মোট জনসংখ্যা, নারী প্রতি প্রজনন ক্ষমতা, মনোবিজ্ঞানের বিভিন্ন পরীক্ষাল্খ জ্ঞান সমাজক্মীদের কল্যাণমূলক
+অ্থাভাবিকতার কারণ ও সমাধান ব্যবস্থা সম্পর্কে সমাজকর্মীরা জনবিজ্ঞান সমস্যা সমাধান প্রক্রিয়ায় সমাজক্মীকে নিজের আবেগ নিয়ন্ত্রণে রাখতে :
+থেকেই জ্ঞান অর্জন করে। এছাড়া সমাজকমীদের শিশুকল্যাণ, যুবকল্যাণ, BR | মনোবিজ্ঞানের জ্ঞান থেকে সমাজকর্মীরা তাদের আবেগ, অনুভূতি ও
+নারীকল্যা, প্রবীণকল্যাণ, সমষ্টি উন্নয়ন প্রভৃতি ক্ষেত্রে কাজ করতে | আচ্রণ সন্ধে জানতে পারে। আবার অনুশীলনের মাধ্যমে তারা সমস্যা
+যোজন জবান থেকে et এসব বিষয়ে ধার পায় [জনের আক সকলে রি
+[71585 nee he eee 158৮5 বি নে গড়ে |
+সমাজকমীর জন্য উদ্দীপকে ইজিতকৃত বিষয় তথা জনবিজ্ঞানের জ্ঞান উন: নি কর শি কষা afar
+অর্জন করা অত্যন্ত প্রয়োজনীয় গ্রভৃতি। সমাজকর্মের বিভিন্ন প্রয়োগক্ষেত্রে এসব শাখার জ্ঞান বিশেষভার্ব
+E | 87৮514৯7৯৮০ |
+মিসেস শায়লা একজন কলেজ শিক্ষক। শিক্ষকতা তার পেশা সমস্যা মোকাবিলা করা। এজন্য সমাজকমীদের সমস্যার কারণ,
+টি cary ae on oie oe gear ean উৎস, প্রভাব, উপাদান ইত্যাদি উদৃঘাটন করতে হয়। আর এগুলো অনুসন্ধান
+) তর শখ পুরণে লেগে যান। তার শখ হচ্ছে CIC ARC করতে গিয়ে জানা যায় অধিকাংশ সমস্যার মূলে রয়েছে Welles
+আচরণ পর্যবেক্ষণ করে সেসব আচরণের পেছনে যেসব চালনা শত্তি: | উপাদানের শক্তিশালী প্রভাব। এক্ষেত্রে মনোবিজ্ঞানের জ্ঞান সমাজকর্মীকে
+রয়েছে সেগুলো উদঘাটন করা। . বিশেষভাবে সহায়তা করে। 'এ জন্য, একজন সমাজকর্মীর মনোবিজ্ঞানের
+ক. ‘Positive Philosophy’ S724 লেখক কো? ১: | জ্ঞান অর্জন আরশ্যক। ' |
+খ. সামাজিক বিজ্ঞান বলতে কী বোঝায়? ২ | উদ্দীপকে শিক্ষক শায়লার শখ হলো মানুষের আচরণ পর্যবেক্ষণ করা যা
+গ. উদ্দীপকের মিসেস শায়লার শখ সামাজিক বিজ্ঞানের যে শাখাকে, | মনোবিজ্ঞানকে নির্দেশ করছে। সমাজের বিভিন্ন আর্থ-মনো-সামাজিক
+কেন্দ্র করে আবর্তিত হচ্ছে তা ব্যাখ্যা করো। ৩ | সমস্যা সমাধান করার মাধ্যমে সমাজের কল্যাণ সাধনের জন্য সমাজকর্ম .
+ঘ. সমাজের FREE কল্যাণে একজন সমাজকমীর জন্য উদ্দীপকে | পদ্ধতিগুলোর সুষ প্রয়োগ ও বাস্তবায়নে মনোবিজ্ঞানের জ্ঞান আবশ্যক। .
+ইঞ্জিতকৃত সামাজিক বিজ্ঞানের শাখাটির, জ্ঞান অর্জন করা | এ কারণে একজন সমাজক্মীর জন্য মনোবিজ্ঞানের জ্ঞান অর্জন অত্যন্ত
+জরুরি-_ উত্তিটির যথার্থতা নিরূপণ করো।  ' 8. | Wert ' সি রর
+| ০৪ ৯ নি ৫0৯০ | ছল ডাক বি য় অনার্সে পড়ে। নীলা যে বিষয়ে
+৩ নঘর প্রশ্নের উত্তর পড়ে তার জ্ঞান সম্পদ অর্জন, বিনিয়োগ, SOT ও সম্পদের সঠিক
+Ed ‘Positive Philosophy’ ITAA লেখক হলেন অগাস্ট HE | ব্যবহারে সহায়তা করবে। oe
+সমাজে বসবাসরত মানুষকে নিয়ে : অনুশীলন Sexy |... ক. Anthropos শব্দের ee ee, ; ১
+০৯৮৬8 2181 লি রো
+apa RE সন সমাদর বনিক পট বা sf সাদৃশ্য দি aa রিজাল oe ES
+এবং সমাজের মানুষের বিজ্ঞানভিত্তিক পর্যবেক্ষণ ও বিশ্লেষণ থেকে' :
+সামাজিক বিজ্ঞানের বিভিন্ন শাখার উদ্ভব প্রতিটি সামাজিক বিজ্ঞান সমাজ | ১৯২, aba Faun ভন থাক।দ্রকার-- বিদ্বেষ করো। ৪
+এবং সামাজিক সম্পর্কের বিশেষ দিককে Fore দৃষ্টিভঙ্গি ও পদ্ধতিতে | খ/গিবদয়দ-৫ EMA বে, EM, বে, য.
+বিশ্লেষণ করে। তাই বলা যায়, সামাজিক বিজ্ঞান সমাজ সম্পর্কিত a OLA ROMS Sate ভাব ১৮১
+আলোচনার শাস্্র। 8 নম্বর প্রশ্নেরউত্তর . .
+উদ্দীপকের মিসেস লায়লার শখ সমাজবিজ্ঞানের অন্যতম শাখা | Ed ‘Anthropos' শব্দের অর্থ 'মানুষ'।
+মনোবিজ্ঞানকে কেন্দ্র করে আবর্তিত হচ্ছে। El মনোবিজ্ঞানকে মানুষের আচরণের ৰি
+সমাজবিজ্ঞানের অন্যতম শাখা হলো মনোবিজ্ঞান। এ শাস্ত্র মানুষ ও প্রাণীর আভিবদির ail Gaus না ses acs GN)
+আচরণ নিয়ে আলোচনা করে। বাহ্যিক আচরণ বিশ্লেষণের মাধ্যমে মনোজগত | মূলত ষে বিজ্ঞান প্রাণীর মন তথা আচার-আচরণ নিয়ে আলোচনা
+সম্পর্কে মনোবিজ্ঞান তথ্য সংগ্রহ করে। মানুষ বিশেষ পরিস্থিতিতে কেন oF নিও শিক্ষা
+বিশেষ আচরণ করে মনোবিজ্ঞান এ প্রশ্নের উত্তর অনুসন্ধান করে। বাহ্যিক | সামাজিকীকরণ প্রভৃতি মনোবিজ্ঞানের আলোচনার বিষ a
+আচরণের পেছনে যে চালনা fs বা অভ্যন্তরীণ fs রয়েছে তা আবিষ্কার লে HN Hie NR রো ee les eee
+করা এর 7 | বাতিক আচার-আচরণের পেছনে প্রভাব বিভ্তারকারী | বিজ্ঞানভিতিক অধয়নই TATE |
 
 ---
 
-<!-- Page 15 -->
+## Page 12
 
-gl
-
-3
-
-إختسلاظ هاملظاط عاذ سايكا" ‎Blledeb|‏ هللماامله' ‎‘lelebI‏ مالإتظاما' ‎Ble‏
-
-Srl BIBI SI ‏ماإظكاماسل طنط | ها‎ beetle ‏إطزهثا‎ fla ‏املاع‎
-
-Bide} ae Gk ‏وه م‎ path ‏هاملظاينا‎ [ble-daleb|
-Bille 8 iglthlke ‏كأملك‎ fpdlalivle ‏علءالهها | «اتياته‎ Bidedfele)
-‏انها‎ dlekvh eTble Bib ‏ماإظاةاماكط!‎ NBplb dich? jeblaliele ‘iephito
-| DALAG Ilo biyrebiallele ‏خلجزعتها‎ Lalo Tle
-SPI bplble Baylileele Oia diene PB
-| ‏<تملا علءلاعاها‎ Bibel ila
-
-Die Fle Yor Lele
-| Bd edb2d4
-
-هلاه ‎Bile‏ نعاماعاط
-
-علاجاتها حنناكما ‎[Sb Boo lab2blo‏ جلطة ها
-حملع & ‎[alle‏ وثنقاداتط طلهةمإانططها ‎BILL)‏
-
-Ibe Blab Saabs ‏حلط‎ Say ‏علسرعاض'‎ “Says
-
-Bitecbfbblclle “QI I lle ‏4طعلاط‎ 5 allele gob belcltale
-١ BUI) bIelellele QRS ‏مالقا اغلغادلها‎ ‘orden
-‏أ ماعنا متك هرد * مدعا" عاط رط رارع" هنك ملعن‎
-| BE [ede BIblaltele IAI) B68) ‏رإجهررعها‎ Slerile 3896 FR
-eg ai 6od Billo Bal 86
-
-| 8 | [2b Jobb! Dlacke BERD! GA ‏علاتم‎ Bible? 51414 Bake “be
-10 | [B2e> [helt ‏ماههلقةة‎
-‎Balificiele AejHA wold ‘ls
-
-: ‏(طاطلقاة‎ [eb ‏علعللعنا هماته‎ “Re
-
-218 [bode Bheredlaliele IOS Barto) bel) “ed
-
-| | MeB2e ‏طاطمها‎ bebSble ‏عاطاخله| خخ هال‎ IIe.
-‏هلاردتةرتضع كرور أ‎ Bir | Hk ‏إبلتغا‎ Bible BI broke halle ‏جاساتاظ‎
-
-‎Bp DA € Elka»‏ علزهتعز
-
-‎;
-‎i¢
-‎}
-
-‎| ‏إطتعزاظ ناما 8 | مزملءا‎ sty Hele ‏جادط! حالإاتقاظ علاته علاظإعازئظ‎ SI
-| Reb) ‏تطمارتك‎ AbISY bhJoty | Bie lal> dickislola eile ‏حر عاطعلاظ]‎
-
-‎‘BEDI ‏ها‎ ١ ‏نطف‎ BABI, Lb ‏علطملا‎ Bir-S1fle Lolole ‏إ«اتهاتماظ‎ shud |
-| ‏هرظ‎ | Blac Hike ejb) ‏عللتمج‎ BIbub Balls le Bileded| | ‏علا‎ SIs |
-| Hike ba) bale Ble Dino ‏هدس‎ pasioia ERIE |
-
-‎al }
-
-‎AOL
-
-‎f
-
-‎BS
-‎8 bOledle Atel ‏علهقا هنا | حلهلفا‎ BR [ye abla pjlsiela
-‏علممائض‎ bledle [bicdoliele Sir [edialiele ‏كلزجاته‎ BiddbIiprite
-| ‏هام ررشعيلكا‎ SBE, Bilals) Lobb Site ‏علا اها تييظ ملظا عونا‎
-
-‎5 | ‏جره روظ عتم هنالعا «اهعله‎ —AIHI ABT adh ‏ملاظ‎
-‏جاملتت عزهلهقه علا برياضها‎ Blew BVT Bilals) poiaidec ‘Ls PF
-| fofeflclO tele ‏عللتم‎ Bille? IODULD Se IRBJORS BO ‏جا‎
-
-‏دادلساهلعا ‎Alia‏ همعلاهاغتمة ‎Bla wb‏ 162 هلع ‎Web‏ هبن“
-‎Ble 23/09‏ والساهلعا ‎fob) faa. Mlle) Bld LAID}‏ >52 |
-هلظ علاا<ازاهها ‎Hellal)‏ «اههاما ‎lis‏ زياف ‎Bled petelea‏ ملاجلتها هما
-هما يمي" عاهله ملجلكا' هها-نمرغم' هاعادادا ‎OIE‏ هتقام ختفئد |
-‎Buckle blab) BN Ih LIA ISIS gem Hypa‏ زجرن١'‏
-«اإعشضنعه قنم ‎BP vista)‏
-
-‎UH Sool | BR WIA Web Blodjstela ‏هماه‎ telltelaly | ‏ماقم‎
-‏وإمططاهلته هذا 0تزظدا‎ WUE) LIQ) Bobi | ‏يفخ هتف‎ LuEIa\D
-Bid BM {ha Bikar ‏دايج رماغ ساطلتع علكالتها ها هاهنا‎
-SUID ke LIAIP | ‏حملدهم خليه مالطنا هله‎ VA LI 14) ‏عبااج»‎
-‏(«تعلته ملعرائماظ‎ Ulals? BING DR BA) ‏كلطلتهاج‎ Qo ‏علطتن‎ ving
-leJo) ‏هنا | عللاه |رياضها‎ lab [OSHIP Roos Bor pric
-| plollublte ‏(ململاظ علاتم‎ bu) Diic ‏هوم رعق‎ Sosa FRY
-
-‎AS
-
-‎R
-
-‎OS ‏جاع تماظ هاس‎ Dall BloBD | ‏8103ل كلاملا‎ dbp [Id ble
-JO/WOO'salO{UEd b-bip keAMifin BBILAIP Ob Sb DlleIieAO 0 OSLO BlebOD
-
-‎١ aD ‏علاطو‎ Alfa BEB isrblalie ple lab
-
-‎PEUS ‏هلطلاه‎ Ute) Biala Bale ‘fhe led ‏هلع‎ bp) ‏هلرتمارفس‎ BSI6a
-. ٠ baad lol ‏هالع طهلاج «اططلاته‎ Sbiy [pebialisle Hla BOR
-
-‎5 bhllaDlc BU |a2d| [Od Bale BI | bP Ifacbld ‏علطضي‎
-‏هلط‎ Blaifele 26] ‏هلزج لعجا كلقا‎ Sale | te whi Hilly Bub
-‏هلتطا عله 8 هلظ‎ Iadalls ‏«اظماظ‎ | lh ‏ملاظ‎ Bede] Maddy ‏جنا‎ ele
-Wille BITE flee Bb TD) Sled? O25) | BIS lal ‏هاءاظابلكاماف‎
-‎BAR) ‏علءاما. الإضفاظ علطعط | . هلظا‎ heb bale Biledd) bold
-: ven | ‏جاده هإئط علمما|هيه‎ ebloltete
-8 ‏للعلا‎ BE ‏جلت“‎ Ila) OD | WIS balls [Oj bl] ‏كز هراض‎
-‏علعررجاهجزاتماظ .مالعلاطللهط‎ GOI ‏هلإمطاماك‎ Bled} “ellie, ‘elab2e
-
-‎bik) Spl Sukie SHIR Bald] Dodd | BW) SB.
-| ib) ‏عاجت زاجم ءاماظه <ا<عطلاظ‎ ABs BAe Ici] ‏هاماظاه‎ Blleded| |
-
-‎8 ‏هاملظاط‎ hebloliele ‏هزاط‎ | BID ‏إطتهوس‎ bIleMe| iblale billale?
-
-‎ROD ‏هلب لطاع‎  اييطاعاسلع‎ Bibby QIfb ‏علكلئا‎ didlo Bid | ‏عانم‎
-‎QED Bpredloltele ‏تملعلا‎ leblin BB ll, BOSD ‏هده‎ | bls) ShPelle ‏تملعلاظ‎
-
-‎| HELIS ‏لجلا‎ LIB Ts ‏منط!‎ Bhereblaltele ‏عاهإتما.‎ | bbls GB [BIT Ble) :
-
-‎١ ‏هللا‎ Billie Hides ‏مزجضاظ‎ & pik BRIM sifebinliee ttle ba
-
-‎[RE GOS ‏هونا حامس‎ SHRb| Ein les. Bbw 8 pl BaIbe
-Buditeedlaltele tSllele? feeblaliele ‏نظا | كاتا‎ lal |sddBdle Bldh|te
-
-‎| eRe Shy Mlb ‏(ملعلا 1ه <ملعلاظ‎ Biddle ble) QUI Udo beta
-
-‎; ١ Lele] pleate ‏علعزاهاطتكاظ ولهاظ‎
-‏علهلا‎ Bbb) ‏هذا علخ تللظ عللتم هه‎ lle? Bld Bale BY
-
-‎hibit [fetele SIA be nd “Bld‏ اا
-
-‎lee ‏لواطتي هزه هنظ | حلظ‎ belele [lteke ‏هامرع| اماف‎ Biel}
-‏هلعاظاها | علاط‎ Blade) ible ‏عله< هاظا‎ Billed] ‏للاهتفاظ علطمللغيج‎
-Uh Boda | we ‏طلا‎ Ellard) ‏«لخهانا‎ Le ‏علاظلعازظ.‎ Ble ‏هلدلا‎ ple
-BUI BI Lab) ‏قلات‎ ODI8) ‏«اطإناءا‎ ١ ‏نظ‎ laid dlefriblsta
-| dle ‏هاإعلاظ عاتهاء!‎ Pea} ‏عاط لطامت‎
-‏.عاماظاواعا. . هلهالاف‎ ooh ٠ fendking . ‏صقي‎ bbls ‏حتتزيا.‎
-‏اا‎ 0 enema renee ene:
-
-‎1 : : ont Thos oube Ob 1 ‏ل‎ yer
-‏مثو هادا لق اتملاة‎ aie Ba die) Lue Bing BN acy |
-
-‎He2Btele ‏هاطاإتفاظ‎ bb
-
-‎Lellatelate ©‏ دعا 9% طلئظ |
-
-‎fold Yale) 76
-
-‎; | Bb ally bey ‏أكقمام‎
-‎RLS ile ‏عله كرعاتهط‎ BIbiaile “Ie Dll [OP ‏ملاظ هلإتلاكطينا‎
-: | BIB2w> ble [DkIE HI) ‏توإملاظ‎ Bred ‏علطها‎
-‎Wold ‏علءازماضيياظ‎ Bib dle Lplelcbla’ 8 Bde fa db] Balp|
-‏عللهط يلتك‎ | BIB’ Jovifele ‏علاضارياخضا‎ Cajle ‏ملقهجنا‎ fh
-Mipdlalite 8 (leit i gala | ‏هلظ كلها‎ BB ‏جاه‎
-‎We Bisel) ‏جهو روما عاتصطا‎ Judie Builceh) GHD Lob | ie
-WY ‏هلاظاة‎ lee Blow lb 8 jblalite (IB ‏هسلة معط‎ dhlta
-‘ " ١ Balle ‏هاإطلته‎ ffeteda
-, ‏هزتئ هامر ئها علظفم‎ BULB ‏علعلاطاما‎ [Metele “DiI ‏جتشءز!'‎
-‎Mle Bure ‏الططاظ ملظ عل زاهاطئزءرد|‎ Biba | BD ‏كلها‎ bdcPa|
-fH ‏هاملتطظ‎ B25 ‏لزاه إماطوادا‎ Bodh ‏ه «امالعيزلطا‎ [yeblalile
-(le ‏<ارهوزت هما‎ Bificele ‏<الطغ لزع (طضاظة 8 هلان‎ ‘ielele)
-- “Bfalettle) ‏جولتك‎ ‘tlk Web LBR [Balad 1 2b tilale
-bf ‏علزاطازيايها‎ BU pclalisle PD) Biblia ‏هنلا‎ O1R> Been
-‏يريا‎ Selle ‏طازهءلت هد‎ aida spills Hy adel
-Nagy ils © ‏غنظ ا علطلهط‎ gl ani pngoa QP ‏علط‎
-
-‎8 ‏هاعاءادا‎ ‘|fed>laliele |rbbilbd|c Woes) BbIIbIs) ‏علكازية‎
-
-‏#للاهلق) علعللهلظير «زدليز ولط ا 00000
+সমাজকর্মের সাথে জ্ঞানের বিভিন্ন শাখা এবং পেশার সম্পর্ক ১৭৫
+\ উদ্দীপকে উল্লিখিত ত নীলার পঠিত বিষয়টি সামাজিক ৫ নম্বর প্রশ্নের উত্তর |
+| দের গুরুত্বপূর্ণ শাখা অতি সে সা গ্রিক শব্দ Anthropos অর্থ মানুষ । '
+সামাজিক সম্পর্কের সবচেয়ে গুরুত্ব অর্থনৈতিক সম্পর্ককে কেন্দ্র বসবাসরত মানুষকে অনুশীলন ঢু
+সারে অর্থনীতির বিকাপ ঘটছে পতি দামজিক বিজ্ানের এমন একটি রিলে হারার রান ও গরাক্ষ
+৯1৮5184447৭ রঃ [ও
+কার্যাবলি আলোচনা করা হয়। উদ্দীপকে এ বিষয়গুলোই উ্লিখিত হয়েছে। | সামাজিক বিজ্ঞানকে bil iM lc ea
+উদ্দীপকে নীলা ঢাকা বিশ্ববিদ্যালয় থেকে একটি বিষয়ে অনার্স করছে। উত্ত ১৪ ৮৮ 88085 রি dy oF রা 4 :
+বাবহার নিশ্চতকরণে সহায়তা করবে। এ থেকেই বোঝা যায়, সে অর্থনীতি সত Rees রিকি
+বিষয়ে অনার্স পড়ছে। অর্থনীতির সংজ্ঞা বিশ্লেষণ করলেই বিষয়টি আরও dha ত বিশ্লেষণ করে। তাই বলা যায়, |
+সুস্পষ্ট হয়ে Bors | বিভিন্ন অর্থনীতিবিদ অর্থনীতিকে বিভিন্নভাবে সংজ্ঞায়িত | সমাড যানি পা
+করেছেন। তাদের সংজ্ঞা বিশ্লেষণ করে বলা যায়, ব্যন্তি ও সমাজ কীভাবে | ছু উদ্দীপকে মুন্নার স্বাভাবিক আচরণে সাহায্য করার ক্ষেত্রে সমাজকর্মী
+সহিত Soa ee মনোবিজ্ঞানের সহায়তা নিতে পারেন।
+SoA করে তা নিয়ে আলোচনা করে, তাই হলো অর্থনীতি। এ সংজ্ঞার | মনোবিজ্ঞানের মূল আলোচ্য বিষয় হলো মানব আচরণ। তাই সমাজকর্মে
+ভেতরেই উদ্দীপকে Ve সম্পদ অর্জন, সম্পদের সঠিক ব্যবহার, | মানব আচরণ সম্পর্কিত কোনো সমস্যার সমাধানে মনোবিজ্ঞানের কৌশল ও
+SRS, Sec aR we Lente ea UNE I কয়া ব্যবহৃত হয়। তাছাড়া মনোবিজ্ঞানের বিভিন্ন তত্ব যেমন-_ ব্যসিত্রের
+অন্যতম গুরৃত্রপূর্ণ শাখা নির্দেশ করে। তত্র (Personality Theory), শিক্ষণ তত্ব (Learning Theory), মনো-
+সমাজকর্ম ও অর্থনীতির মধ্যকার পারস্পরিক সম্পর্কের আলোকে | সমীক্ষণ তত্ব (Psycho-Analytical Theory), বুদ্ধি অতীক্ষণ 00 Test)
+বলা যায়, সমাজকমীদের অর্থনীতি বিষয়ে জ্ঞান থাকা দরকার। প্রভৃতি সমাজকর্মের জ্ঞানের মৌলিক উৎস।
+অর্থনীতি ও সমাজকর্ম সামাজিক বিজ্ঞানের দুটি গুরতরপূর্ণ শাখা । উভয় | উদ্দীপকে ১৪ বছর বয়সী মুন্লা একজন মানসিক প্রতিবন্ধী | বয়সের তুলনায়
+শাখাতেই সমাজবদ্ধ মানুষের আচরণ ও কল্যাণ নিয়ে আলোচনা করা হয়। | বুদ্ধি কম হওয়ায় তার আচরণ অন্যান্য Frys মতো স্বাভাবিক নয়। এ
+সমাজ বহির্ভূত মানুষের আচার-আচরণ সমাজকর্ম ও অর্থনীতির বিবেচ্য | প্রেক্ষিতে তার বিশেষ সুবিধা ও সঠিক পরিচর্যার প্রয়োজন। এজন্যই একজন
+বিষয় নয়। মানুষের আর্থ-সামাজিক সম্পর্ক অবিচ্ছেদ্য বিধায় উভয় শাস্ত্রের | সমাজকর্মী gas স্বাভাবিক আচরণ ও পড়াশোনা করতে সক্ষম. করে
+মধ্যে ঘনিষ্ঠ যোগসূত্র গড়ে উঠেছে। মি তোলার প্রয়াস চালাচ্ছেন। এক্ষেত্রে তাকে অবশ্যই মনোবিজ্ঞানের জ্ঞানের
+সমাজকর্ম ও অর্থনীতি উভয় শাস্ত্রের লক্ষ্য হলো সম্পদের সর্বোত্তম ব্যবহার | আলোকে মুন্নার আচরণ বিগ্লেষণ করতে হবে। কারণ মনোবিজ্ঞান শিশুদের ze
+fife করা। এ লক্ষ্যে সমাজকর্ম সীমিত সম্পদের সদ্ধ্বহারের ওপর | এ ধরনের মানসিক প্রতিবন্ধিতার কারণ ও প্রতিকার নিয়ে কাজ করে AT | ৮৯
+গুরুত্বারোপ করে, যাতে সমস্যার Ways ও স্থায়ী সমাধান সম্ভব. হয়। | কেবল এ বিষয়েই মুন্নার মতো বিশেষ শিশুদের সঠিক পরিচর্যার ক্রিয়া-
+সুতরাং এক্ষেত্রে অর্থনীতির জ্ঞান সমাজকমীকে সহায়তা করে। একজন সমাজকর্মী | কৌশল সম্পর্কে আলোচনা করা হয়। মনোবিজ্ঞানের সহায়তায় তাই সহজেই
+সম্পদ ও অর্থনীতির জ্ঞান ব্যবহার করে ব্যন্তিকে তার নিজস্ব সম্পদ ব্যবহারের | মুন্নার সমস্যার প্রকৃতি বিশ্লেষণ করে সে অনুযায়ী ব্যবস্থা গ্রহণ. করা সম্ভব। | দ্র |
+মাধ্যমে আত্মনির্ভরশীল করে গড়ে তুলতে পারে। এক্ষেত্রে সম্পদের বিকল্প | সুতরাং বলা যায়, উদ্দীপকে উল্লিখিত মুন্লার সমস্যা সমাধানে মনোবিজ্ঞানের |
+না তি oe তা জজ | |
+পূরণে কার্যকরভাবে সমাজকরমের জান ও পদ্ধতি গরয়োগ করতে me | | উদীপকে মার মতো দমানসিক প্রতিবাদ টি
+plese nla 2৯৮৮ Petal সমাজকর্ম ও মনোবজানের সমবত প্রয়োগ মনব প্রকৃতি ও আচরণ
+ছয়ে সুরার ব্যস ১৪ বছর। সে সমবয়সীদের সাথে ক্লাসে পড়াশোনা: হয়। মুন্নার মতো মানসিক প্রতিবন্ধীদের ক্ষেত্রেও এ পদ্ধতি ফলপ্রসূ হবে।
+চালিয়ে যেতে অক্ষম হওয়ায় এবং বাড়িতে অস্বাভাবিক আচরণ করায়; | মানসিক প্রতিবন্ধিতা শিশুদের স্বাভাবিক আচরণকে বাধাগ্রস্ত করে। এর
+।তাকে তার বাবা একজন মানসিক ডান্তার দেখান | RTA বলেছেন মুন্নার | ফলে শিশুরা সামাজিকভাবে অবহেলিত হয়। এ অবস্থা থেকে তাকে সুস্থ
+, বয়সের তুলনায় বুদ্ধি'কম। তাই তাকে বিশেষ শিক্ষা প্রতিষ্ঠানে শিক্ষার! | ও স্বাভাবিক জীবনে ফিরিয়ে আনতে হলে প্রথমেই তার সমস্যার ধরন নির্ণয়
+| ব্যবস্থা করতে হবে এবং চিকিৎসা করাতে হবে। মুন্নার বাবা তাকে একটি: করতে হবে। এক্ষেত্রে মনোবিজ্ঞানের জ্ঞান সহায়ক হতে পারে । এরপর
+' বিশেষ শিক্ষা প্রতিষ্ঠানে ভর্তি করান। সেখানে একজন সমাজকমী মুন্নাকে: | শিশুর জন্য কী ধরনের পরিচর্যা ও চিকিৎসা প্রয়োজন, সেটিও মনোবিজ্ঞানের .
+স্বাভাবিক আচরণ করতে ও পড়াশোনা করতে সাহায্য করেন। [| সহয়তায় নির্ধারণ করতে হবে। একজন সমাজকমী এই ব্যবস্থাপত্র .
+। ক. Anthropos শব্দের অর্থ কী? . ১৭] অনুসরণেই সমস্যাগ্রস্ত শিশুর মানসিক বিকাশেসহায়তা করবেন। এক্ষেত্রে
+1 খ. সামাজিক বিজ্ঞান ধারণাটি বুঝিয়ে লেখো। ...  ২'| তিনি প্রয়োজনীয় সকল সহায়তা প্রদান করে সমস্যা মোকাবিলায় ধীরে ধীরে .
+1  গ, উদ্দীপকে মুন্নাকে স্বাভাবিক আচরণ করতে সাহায্য করার। | তাকে সক্ষম করে তুলবেন। এভাবে সমাজকমী শিশুর সুষ্ঠু মান্সিক বিকাশে
+| ক্ষেত্রে সমাজকমীকে কোন সামজিক বিজ্ঞানের জ্ঞান সহায়তা। টিপার ক পি
+| দিতে পারে? ব্যাখ্যা করো। :.... 0) | সকল শিশুর জন্য এ ধরনের সমন্বিত ব্যবস্থা নিশ্চিত করতে পারলে তারা
+| ঘ. উদ্দীপকে মুন্নার মতো .দেশের অন্যান্য মানসিক প্রতিবন্ধীদের | সমাজে স্বাভাবিক জীবনযাপন করতে পারবে। |
+1. সমস্যা সমাধানে, কোন সামাজিক বিজ্ঞানের জ্ঞান কীভাবে! | পরিশেষে বলা যায়, মানসিক প্রতিবন্ধী শিশুদের সমস্যা সমাধানে একজন -
+1 __. প্রয়োগ করা যায়? বুঝিয়ে লেখো। ই... 81] সমাজকমীকে মনোবিজ্ঞানের জ্ঞান ও সমাজকর্মের পদ্ধতির প্রয়োগ ঘটাতে
+খরিদ PPR OY | হবে। oe
+4 ৬ থেকে ৯ ক্রমিক নম্বরের বোর্ড পরীক্ষার প্রশ্নোত্তর ফ্রি ডাউনলোড করে নিতে ব্রাউজারের আ্যাদ্রেস বার-এ panjeree.com/ci1 -
+(861077%. টাইপ করো এবং Enter চাপো। এরপর wafers ফাইলের জন্য 04/824 কোডটি টাইপ করো।...'. ..... :
+৬, রাজশাহী, বরিশাল বোর্ড 2099 প্রশ্ন নম্বর ৫......................................................০০০০০০০০০০০০০৭০৪116169-01/011
+৭. রাজশাহী, বরিশাল বোর্ড ২০১৭। প্রশ্ন ন্বর ৮......................................৮...০০পসোেসৌেিদসসসাপিসিপপ৮0911959-001/011
+€ গকল বোর্ড ৫55৬ TBR নর ৫:.১...........১............৯০:৭১০৯ পাপন.
+৯. সকল বোর্ড ২০১৫। প্রশ্ন AW ৬.......................................৮.০০০০৮৮পপপদানাপদাদাসপপপশ০1081959,0071/011
 
 ---
 
-<!-- Page 16 -->
+## Page 13
 
-yee a 9 ing ce ‏اله مقط‎
-‏ل[‎
-
-|| a waa Se yl | Bleep
-
-ie. = | [B2e ‏لاتقلاما‎
-
-| Suse ‏هلها خلظة هتضط‎ bike} kena ‏هلتاظ‎ BHI]
-
-| ‏ماهد‎ “BUBaY gies). ovisice “be Wk Of ‏قلا‎ 5 |
-ia | Bee [fe ‏خظتد؛‎ JalaDbe| ‏لإحزاتط‎ eld ‏ا‎
-‎| ‏علازهاف (طهسرادلظ‎ QBRE] OOo KOMI ‏وإقله‎ SMW “Is
-١ Dee Spee Hise ‏ع لا عاك‎
-‏ل‎ ate eee ee ‘>
-
-| eansde Balt |
-Bed Sone ‏هامر‎ teDfhlte mnt) wlbblé> ‏ا‎
-
-14202824 Blake ‏عاجاتها وإتهحمالة‎ ROE ‏هد‎ tks} ‏فيه‎
-‎. Bish ‏هادلعاحماظ‎ ‘BRB ‏«عازج‎ ‘Botha Laas ‏كلشلعظ'‎ Tela ‏«اتطتءا‎ |
-kia DIGI | LAPD fobs Abbr Lela Burpele {flee
-‏ها‎ Yep wal Si Bille ipdicbla be) [Mele Bale ‏هنك‎ ||
-BHDWDUIE Yel ‏«اخماطا‎ alls ‏تنه‎ taut ‏نه‎ ERIE |
-
-000
-0 es wba aus co
-| ‏اله‎ UB eae Meni IBS
-
-en sen i gens sto walla gy |
-
-Ae £8208 Hide ‏جقصة شغطاة‎ 8 (Be LG bilode
-
-‎ake Bris) | |‏ ه ‎Ob)‏ هرا
-‎Bkoblnlkle QI | BIS folb) [Dike ke bala fable, BieIbiolile |‏
-‎Baypl | |‏ إعهتاله زا ‎Hk]‏ جزاتغ اروس ‎BI‏ | <ا ‎UeMeDL lable‏ 5 إجتقلهاد.
-‎BOB lle © HIS blelfale 8 Dblle) Silo | Ge p[fléd Blodisbla | |‏
-‎Wee Lele hafleln Bhddlaliele [١ ٠‏ تاه اماك «جإطرتهظ ‎hifi,‏
-
-‎| Bod ‏علج‎ |
-
-‎S ‏لطن‎ Biel: pei aI 1 uid
-(gti Gey gir | ‏عن‎ agin Bb mb) ‏عادد ههه إمرنث‎ Soins
-| ‏إونتشازعله‎ Hllee? hebloltele Perle ‏قل اونما‎
-
-‎! ‏هنا‎ [Bee [Rac S> ‏درماركاظ‎ Ladle 8 ‏خبطا‎
-
-‏تلطه ‎BIB).‏ بجعا | جا ‎Bile kb)‏ ولطلظ ‎POPE,‏ قله وه
-حلشكلها رجكا' ‎orb)‏ «اضاظ ‎eee sihbla loblhlc “Wnblle-lslble‏
-‎WISI fhyDie Bible)‏ علاجزظدله ها<ماظتهزوإاتماظ ‎‘LResb{b Islebele) (Holey‏
-
-‎BD | Ble ‏علاطا 8 تعلطا‎ Be ‏هادا‎ bai Balle ib) ‏ا عله رهاط‎
-
-‎| Ode poker}
-
-‎Bale louise} ‏ملطالعاث‎ OLE aYrule lee eigllle ‏كانه‎
-‎| Bib ‏عير زجطاط إمادلنها‎ Dells?
-{iia Suo|idialiee ‏5019م‎ Apmis, arfebicele Lede BOS ES
-
-‎- 599 BRI BRE DS
-BR ie ‏جنا‎ Ey ‏علش ياك‎ LBs
-‏د‎ Lips Lied hklalh) dba) -
-
-‎8 | Bll Gila ‏عامرقييطة‎ LPIA ‏هناك‎ Baltinny ‏مارعه‎
-
-‎blk bp ‏و‎ Oslo <
-
-‎| Bb Ile Labia ble [ole Bladltele ‏نه"‎ Bb bole bl J “BR |
-
-‎© ١ ‏هلجلا هنظا‎ Loa) Edie ‏(ملسللقا‎ belt) ‏علاتهط‎ Labelle “Is
-
-‏ع" عجمال ركع عالعنازهاظ ‎Peale ted)‏ جلغملا مارج | 3
-
-‎١ ‏ملاإجاعلا بماهاغما هنظ‎ ls eked
-
-‏<' علجهاظماكزته' ‎Ob‏ علزتها ‎ANID APMIS,‏ علوززماخيتياظ ملتسا
-‎alike Bais! tp “pB2eb hs;‏ علكازعاطتييظ ‎fzndblio dlceske‏ |
-
-‎[bebe B} |‏ علهما ‎Bd [Oitfele DIGAIA MIDEI>‏ هلتك ‎١‏ لي
-
-‎WRIA‏ هلظ ‎Ba|Rd) ell,‏ «شلعويتها هرفوي ها
-
-‎[lle Slade ‏(مرزقندم‎ SOE WAI BID ‏حلط‎ price} ‏أعلطلهاخيي‎
-
-‎QWs Lod | WAITS Welles Blob Burien] ae
-
-‎JoBalia alk biol | LAI ‏هلعلا هلاكنادا تفيها‎ Bie [deb
-
-‎Seo sauna ay te te EE
-
-‎splusle Bilao) S207 ‏ملاعلا‎ BOYD) Brion pike ‏علكللعاط تير‎ |
-
-‎nce ng bk oun sh gyi ail) Hag aA > |
-
-‎ep le ua my Ma se? 3
-
-‎“| ‏ختضا‎ buble Hil) ‏علاطره1‎ Blclog) ‏قلع عاملاظ‎ WAR
-
-‎| BIBe> lolol, [Dh ‏إ«تعلتط‎ BED Hibflebliove abbr ‏عاض زترتامل‎
-BuDeleob |e SUilele? ‏ملجاز هاطع‎ Hllecbflaliele sieht ‏إ<ةزتطرعظ‎ Hla) |
-(Slab | BUN Bib Helle Loi Minnie OJAI cable lll
-3 ‏عضا رهسن‎ edslBls ‏عاضا هعمس‎ [dule} ‘lemb|lbdte الك٠طتلل‎ Jalal
-
-‏علكلاقاط تا رهلا تامزج هذرتماظ هقرس لاز هرتط ‎SEE, | mote [Bed [oS‏
-
-‎Bld bled] ‏هنذا‎ GEbm ‏علعلاطاكا لضا رزجهرتلظ هلما <لاماهورته‎
-blll Bayle © lak “Ae Uae Sli ‏عماماغضر‎ ule
-| dfleblfovo ‏زههة ضاخ هقرم‎ Mie
-DiI | WAS ‏عش‎ pi) LalorBdln BOY kde ‏غظتء‎
-‎dy} led ple Mele Ye aileld bilefle stile | Bap
-Lede ‏إإنطا 5 علعلمالاظ علعلاجاءا‎ 4 Bad] ‏هلظ‎ Bb lobed} labalio BuIhle
-Jpblolile Bile | ‏هلزكظد‎ ble 22 Hebb] Elldlledio Lee ene
-
-‏علنها ارج هرد ‎Biden Bibby‏ كلكا ‎ellols‏ |
-
-‎BbIe Ike Lalla Yelle flfled> ‏علعاائماظ‎ ‘h) ‏هرا‎ bie jie ‘LP
-| Gralla ‏عللتط‎ Bijele) fpsblalieke
-- pile Leela ‘Iie lab ‏حلت‎ | ellie BBs wis ddubDle pl ‏إعلءاتطظ‎
-‎Tbh bale ‏هالهولوظعا‎ Bedell [ede bb) dle? ‏علالهيز‎ Bilas)
-fedlalicle ‏هنا | «لظلفا‎ [OW Lelbltele Be>ble> Bificlele Beyb| ‏علكالياظ‎ ©
-Leh, “Bf ‏علملاهلمه!‎ W2fhlle ‏علعزاهاتعلض| | (ملءإلمالظ علءزإماط تيلظ‎ 24/23
-‏هملظ‎ Bide ‏هقرها ه‎ sblellead) Dlake jedlaliele | ‏علكازه اط تيرظ مإ إخزجة2‎
-lol ‏ذا‎ BIO | Lab 146) [liad ‏ملت رجا‎ Ay}. ‏عمطظعرتط‎
-‎DIS ‏حرطهاه‎ Bolin | ‏ختضر‎ lal fodiflee ‏عالئدط إملءاتماظ‎ Lebel
-| Bllodale ‏هؤماظهر‎ BIKA ‏ها‎ BUAI > SbIEIke letelia | [lla
-GQ ‏تهإملاظ‎ As ‏عاماظ علمازهاط/طعدلا‎ “Yee Qjedty ‏حلاجلتعا‎ Ble) lle
-‏<لهدهييا‎ 8 [elles Bifletele ‏«زضاظ‎ lable dlejilie ‏تمازجط'‎ ‘alledhato
-‘plane Bale [| ‏[#ز[#‎ jublele {ddl
-
-‎05
+১৭৬ ANCA সমাজকর্ম প্রথম পত্র ্ একাদশ-দ্বাদশ খেণি
+pn Gi GA Bi
+(QR "নায় কমন ones নন eaten AF) non ce ot তেল বাবর জীন করো
+ও প্রাণীর | আচরণ, আবেগ, carat, ag ও বুদ্ধার্ক নিয়ে আলোচনা
+পড়াশোনা করছে য৷ মৌলিক বিজ্ঞানের HIST এবং মানুষ পঠিত fren WF করে।
+আচরণ, আবেগ, প্রেষণা, বাস্তিতব ও বুদ্ধাঙক নিয়ে আলোচনা করে। 145 ae lagen trem
+কিন্তু তার বন্ধু যাকোব একই বিশ্ববিদ্যালয়ে সামাজিক বিজ্ঞানের: sie সমাজ থেকে Bs ও. বহুমুখী ap
+ভনতর্ত একটি বাবহারিক বিষয় নিয়ে পড়াশোনা করছে যা একই are মনোবিজ্ঞান মানুষের পাশাপাশি অন্যান্য গ্রাণীর আচরণ
+সাথে বিজ্ঞান, কলা ও পেশা হিসেবে পরিচিত। বর সাজা লে জানাও এ সংকর ay
+ক. অর্থনীতির সংজ্ঞা দাও। ১ | MCR আলোচনা করে। মনোবিজ্ঞানের পরিধি অপেক্ষা সমাজকর্মের পরিদি
+খ. নৃবিজ্ঞানের সংক্ষিপ্ত ধারণা দাও। ২. | অত্ত্ত ব্যাপক এবং Ags | সমাজকর্ম একটি সাহায্যকারী পেশা হিসেটে
+গ' ভানজিনের পঠিত বিষয়টির নাম Boras বর্ণনা করো। ৩. | VES) অন্যদিকে, মনোবিজ্ঞান মানুষের আচরণের সাথে সম্পর্কিত জৈনিক
+ঘ' তানজিন ও যাকোবের পঠিত বিষয় দুটির মধ্যে বৈসাদৃশ্য | ও সামাজিক বিষয়গুলো নিয়ে আলোচনা ও গবেষণা করে।
+নিরূপণ করো। B | পরিশেষে বলা যায় যে, মনোবিজ্ঞান মানুষের সবরকম মানবিক গুণাবলি
+১০নঘরপ্রশ্নেরউ্তর. . PR Tey Pee a A
+সীমাহীন অভাব . অনুভবকারী TE ও সমাজ কীভাবে সীমিত | BCH গপি রহমান ও দীপা জামান কলেজ শিক্ষক। শিক্ষার্থী এশি
+সম্পদের সর্বোচ্চ ব্যবহারের মাধ্যমে অভাব পূরণের জন্য পছন্দমতো | রায় পপি ম্যাডামের কাছে জানতে চাইল যে তিনি কোন বিষয়ের শিক্ষক।
+কটন করে তা নিয়ে যে শাস্ত্র আলোচনা করে তাই অর্থনীতি। 55৯17৮০4588
+নৃবিজ্ঞান বিজ্ঞানকে hes করে তার বিজ্ঞানভিত্তিক সমাধান দিয়ে থাকে” | দীপা ম্যাডামকে
+a esas a এর ' অনুরুপ প্রশ্ন করলে তিনি বললেন, “আমার বিষয়টি সম্পদ, ভোগ, বষ্টন
+RPS Pree ইংরেজি প্রতিশব্দ হচ্ছে ‘Anthropology’ | যা গ্রিক শব্দ |: বিনিয়োগ ও সম্পদের সঠিক ব্যবহার নিয়ে আলোচনা করে” |
+'Anthropos' অর্থ “মানুষ' এবং 'Logos' অর্থ “বিজ্ঞান' থেকে BET | এ | ক. সমাজবিজ্ঞানের জনক কে? ” ১.
+৮১৮৭৮১১৮871 খ. নৃবিজ্ঞানকে মানব সম্পর্কিত বিজ্ঞান বলা হয় কেন? .. ২
+ধারাকে পর্যালোচনা করা হয়। সাধারণত মানুষের জন্ম পরিচয়, জন্ম |. গ. উদ্দীপকের পপি ম্যাডাম কোন বিষয়ের শিক্ষক? বুঝিয়ে লিখ | ৩.
+| ইতিহাস, সংস্কৃতি, পরিবার, রাষ্ট্রধর্ম রতি প্রথা ও প্রতিষ্ঠানের উৎপত্তি ও |. ঘ. উদ্দীপকে উল্লিখিত দীপা ম্যাডামের বিষয়টি চিহিত করে পপি
+| ক্রমবিকাশ নিয়েই নৃবিজ্ঞান আলোচনা করে থাকে . 1 ম্যাডামের বিষয়টির সাথে সম্পর্ক নিরূপণ করো।  . ৪
+উদ্দীপকের তানজিনের পঠিত বিষয়টি সমাজবিজ্ঞানের অন্যতম শাখা |... aay  তৌনিত মোহ মা FIT হা,
+৪17044৮৮785 টড ১১ নম্র প্রশ্নের উত্তর | |
+আচরণ আলোচনা করে। আচরণ বিশ্লেষণের মাধ্যমে | & = ০ ৫
+. মনোজগত সম্পর্কে মনোবিজ্ঞান তথ্য সংগ্রহ. করে। মানুষ বিশেষ | দুর সমাজবিজ্ঞানের জনক ফরাসি দার্শনিক অগাস্ট কৌৎ।
+পরিস্থিতিতে কেন বিশেষ আচরণ করে মনোবিজ্ঞান এ প্রশ্নের উত্তর | টু নৃবিজ্ঞান মানুষের দৈহিক ও-সামাজিক জীবন নিয়ে আলোচনা করে :
+অনুসন্ধান করে। বাহক আচরণের পেছনে যে চালনা শস্তি বা অভ্যন্তরীণ | বলে একে মানব সম্পর্কিত বিজ্ঞান বলা হয়। .
+প্রক্রিয়া রয়েছে তা আবিষ্কার করা এর মূল লক্ষ্য। বাহ্যিক আচার- | নৃবিজ্ঞান শব্দের শাব্দিক অর্থ মানব বিজ্ঞান।_ এর ইংরেজি প্রতিশব্দ
+প্রত্যক্ষণ, প্রেষণা, শিক্ষণ, আবেগ, চিন্তন, অনুভূতি, বুদ্ধি Tey Lor | | অর্থ বিজ্ঞান থেকে উদ্ভুত। মানুষের জন্ম পরিচয়, জন্ম ইতিহাস, সংস্কৃতি, :
+এগুলো মনোবিজ্ঞানের,বিষয়বস্তুর পরিধিভুন্ত। এছাড়া -সমাজস্থ ব্যন্তি, দল, | পরিবার, রাষ্ট্র ধর্ম, api প্রথা ও প্রতিষ্ঠানের উৎপত্তি ও ক্রমবিকাশ নিয়ে :
+was, সামাজিক পরিবেশ, “রীতিনীতি, আদর্শ, মূল্যবোধ নিয়েও নৃবিজ্ঞান আলোচনা SCA | তাই নৃবিজ্ঞান মানব সম্পর্কিত বিজ্ঞান। i
+শি নর naval ou Gi Recta 55
+২ মানুষের আচরণ পর্যবেক্ষণ করা। এছাড়া মানুষের আচরণের পেছনে পা 8৭2
+যেসব চালনা MAS রয়েছে তিনি সেগুলো উদ্ঘাটনের চেষ্টা করেন। তার | মানুষ অনেক সময় গতিশীল এ সামাজিক সম্পর্কের সাথে সামঞ্জস্য স্থাপনে
+এ শখের বিষয়টি মনোবিজ্ঞানকে নির্দেশ করে। কেননা মনোবিজ্ঞানও ad হলে নানারকম সামজিক সমস্যার সৃষ্টি হয়। এ সকল সমস্য
+মানুষ ও প্রাণীর আচরণ পর্যবেক্ষণ এবং এর পেছনে দায়ী কারণ অনুসন্ধান সমাধানের মাধ্যমে মানুষকে তান সামজিক পরিবেশের সাথে
+করে। তাই বলা যায়, তানজিনের পঠিত রিষয় হলো সমাজবিজ্ঞানের্‌ স্থাপনে সম করে তোলার লক্ষে ই সমাজ ach teed ET
+ই, ৃ | উদ্দীপকে পপি ম্যাডাম তার শিক্ষকতার বিষয় সম্পর্কে বলেন যে তার
+জু উদ্দীপকের তানজিন ও যাকোবের পঠিত বিষয় দুটি যথাক্রমে | বিষয়টি ব্য, দল ও সমস্টির সমস্যা BRO করে তার বিজ্ঞানভিত্তিক
+মনোবিজ্ঞান ও সমাজকর্ম এদের মধ্যে যেমন ঘনিষ্ঠ সম্পর্ক বিদ্যমান, | সমাধান দিয়ে থাকে। এটি সমাজকর্মের কার্য প্রণালী ও উদ্দেশ্যকে BSS
+তেমনি মৌলিক বৈসাদৃশ্যও বিদ্যমান। | করছে। সমাজকর্ম সমস্যগ্রস্ত BS বা সাহায্যাথীকে মনো-সামাজিক ;
+সমাজকর্ম হলো মানুষের সন্তোষজনক জীবন-যাপন ও সামাজিক সম্পর্ক | অনুধ্যানের মাধ্যমে সামাজিক ভূমিকা পালনে সক্ষম করে তোলে । এক্ষেত্রে. !
+লাভের জন্য সুসংগঠিত সাহায্যকারী পেশা | অন্যদিকে, মনোবিজ্ঞানের মূল বিভিন্ন জ্ঞান, পদ্ধতি ও কৌশলের সহায়তা নিয়ে থাকে। পপি ম্যাডামের
+আলোচ্য বিষয় মানব আচরণ। এটি সমাজে মানুষ বা প্রাণীর সামগ্রিক | বিষয়টিও সমস্যা চিহ্নিত করে সমস্যা সমাধানের প্রচেষ্টা চালায় । তাই বলা
+আচার-আচরণ erg বিভিন্ন বিষয়ের বিজ্ঞানভিত্তিক অধ্যয়ন। যায়, পপি ম্যাডামের পড়ানোর বিষয়টি সমাজকর্ম |
 
 ---
 
-<!-- Page 17 -->
+## Page 14
 
-١
-‏8ل‎
-
-3 ا
-ف ‎Maa‏
-
-| [bledblete ‏تطلالج‎
-
-“ot na np aap an gt ‘beg
-
-USD fale bolero bobble QYLBIL) “bOrkD Suk) BEER LILI) Ob Agjb) folllod SeIblk ‘bag
-
-“él IbleDbielle "<< ‏هزعا‎
-
-وإتطهدلا |
-
-i sh anit no at ap: $09
-
-dip Boolia Ib ‏فرعا-ج؟” «امتمطاميها‎
-
-| BE lab Lele] esleihia ‏علعزاها زه هه ءانث‎ ‘894,
-
-218m eb ‏جإظاتماظ إ<ود رسا‎ [> bIleabliaitele “OT-Ha
-
-. . ٠ ١ ‏علفللها‎ Woe Keb MeO bli ‏علعزاها زط هه لظ‎ 4
-
-هعا-؟4" علكلاهازههة رماع ‎bible‏ علوطلطا ‎"bib Rb)‏
-
-,  اهلفهجل- ‏ل‎ 8 fpeblaliete £ ‘eleab yale ‏ه‎ Jeblalee Ml
-
-00 ١ ‏هلط مانا هرظا‎ like Bak mae
-
-اتات ‎0k) Lis anil tamil aos‏ وزو يه عق
-علتظظ هقلاتملا كلها.5نهاعلاجطة جور ءاضمله علماطيراط
-
-هنما-؟4" علعالهازهكاتاظ عاهها طاع | ‎٠5 ١‏
-هلعا -؟ 5* علا( لياضها (ملعالظ ‎Lake‏ ملع هال '
-‎“AC-RB‏ عللاإماهير جاه
-هلعا -؟2* هاجسازوظ ‎6b) bila‏ +"
-هزما-86”" ‎lajSSE Biediead|le‏ مإجماط ‎did‏
-‎feb belle Bilal afta ikke BhI|eas) “OC- jake‏
-هعا-؟<” طعا تملسلائجاة ‎٠.2‏
-‏هزغا؟؟' ‎alo‏ إجعلما «اظ ‎‘dhe‏ هادوبالهظ هلها ‎“OS‏
-‏(مإعلامله علالجعلاملا إماطاظها 882
-‎*OC- Is‏ علعهارظماكاته جه ‎edie‏ روتام ودممل, ‎Sidljblalie‏ ها ‎sda‏
-‏هزع-4” ‎2d [bedle BeIelaliele QIOJS) BALD) Isld)‏
-جرجا-ه' ‎SEMAID 29 SIAI,‏ -جاخا هاج ‎Bale] i>‏ ينتطع منطط/
-هزما- 5" هاما إههدرتماظ 901 ‎OU‏ |
-‎“A-ha‏ علمززهارطهةرتماظ ‎bey dbig‏ .
-هزعا -2' مجع ازجظ ‎leadle‏ ماه |
-رك ‎Ew YW‏ قهل' ف
-جره -ع * ‎B49). Sodoupuy‏ هاج 0
-
-[9 ‏تطلهر‎ kale 16 6 18) ‏هذ تل" جذ‎ ‘2
-/42 ‏قفا‎ b ‘Ub? 9 “yy Ew) ib
-. dd) dhl) Bre2e Aydosojiyg ANISOd, ‏هماه"‎
-‎PAG, 18) ‏مغل" ل‎ bf) YW) 4/ Lae [Blk ‏هدردا إجهعرتماظ‎ "O-KD
-(8%, 21) ‏/نضط‎ bb) ‏هرجا -؟ ' ظاجة إطهة تملظ هادا‎
-
-- abjh ‘baa. | '
-
-‎BD-SPHALD, SIAID, dole ballile 389.‏ هلح فلإ ناض تلطه ,على إشظلة, |
-
-‎: ‏ها خا‎ Bh- SPNAID, ‏ههه‎ SIAID, Iola. balla *Ao-fp:
-
-‏الل علريوه زيلب ‎pla‏ عاض رجه ‎ld) blow Uae‏
-
-‎. ٠ ٠ Hb Menblie ‏هزه جاواة عتم‎ "26-8
-
-‎ٌ .  مهتر«‎ Ba lala
-
-‎no me als BIGDLcd Paks) State : “bag
-
-‎Obed B2b> belay [bled BUI cd diced {Ailtedte * ‏هلعا-86‎
-
-‎: 7 ‏ار‎ Jobat belt”
-
-‏بهظ؟ ' كلتكا رجف رتل إمهتاحظظ ‎lek‏ تش رهط ‎Dapp)‏ حغ< ‎heb‏
-‏06-8" خلا رجهو رساظ ‎Lake BRD ERD|‏ ترهط ‎[A "dj‏
-
-‏% قلا ‎Jeeleltele‏ :8 كلعل ‎‘loledip|‏ لطر وكير عم
-
-‎' ١ ‏«ائظ‎ Bd ‏لاجد <زدائانا‎ Blote)
-‏«ليفزة‎ Slaglejb? ‏هرود اولع‎ 6 lita lp) Blane blade boa
-
-‎wtadie Bie Chui INDI Bla athe sid pela ‏مثا‎ |.
-| claltele 2b} ‏[#تعلقط‎ lade? ‏«اض رع عالط الظاض‎ feblalsle ‏جمد ؟‎ |
-
-‎. * ‏ملغلطهة‎ Bb] ‏عللد هلضع تلعلا إ«تعلته‎ Qld) “COrtela
-
-‎[re bead! BibeRle fable Baa |‏ عأ -رههفرط:.
-
-‎3 Lalit) bleab| ‏علشجزاة‎ {hele ‏5م00"‎
-‎(Velde olfled>b elie ‏هتشع هتس‎ Bisdioabl-B ole} 2808
-
-‎Ue elu Bidleab|-B ‏قلغا-<64' ليله‎ |
-
-‎apne
-
-‎ery 8 ‏حل فل‎ ok alt ae re .
-252d ‏ماجلكما‎ bel [> Bouin Biedleab|-f ” ‏دزغاد جه‎
-
-‎BI ‏إعزتغا وإتطهدلا‎ BRbi> Slaiin BaIPle bleadI-b ‏علاهمط روط‎ BOD | .
-
-‎bO-bie‏ علا هطروت ‎Loeb 18e kb blend be‏ ختظ
-
-‎| USE) ‏رباك (ملتطاسلا‎ SLI tele ‏تلطه‎
-
-‎lake 5‏ طنط ‎lalielle‏ علجلعلكا بويهمهنا
-‎“AEH‏ ريلد ما رفظ هلها ‎dig‏
-
-‎- ١ Bd ‏كلاتطلفط‎ 1a lla
-
-‎uy ‏و جرع‎ hued) ‘Giles Bribie beabl-b 2214) ‏وهم‎
-‎ZBI ‏عارئمط ركعلا‎ be} b> ‏-رج هرس‎ ل١‎ wel) '2<: ‏هزعا‎
-
-‎, ١ Gils ‏بورك ,8001 مإتهاظ هاج‎ Boa
-
-‎Afb ‏ماج‎ Blade, ‏,301ب‎ hy ‏دها-<9'‎
-
-‎| BIBI bad ‏علعزمارج هراض‎ Ie ‏جلها‎ “BOA
-
-‎dante ‏هقط‎ Bideoblialile 2]0e Ob “OR-Leo
-era em crmeenaet rece
-
-‎(|e ‏جلمكيئ مانا‎ priaildle Uebel Sy ‏هاما‎ Bede ‏لههاوز‎ Bla Act
-{8a eat ‏معلا‎ Bjleltle ‏ج؟ ملظ‎ د١‎ xO Bho dlakleblnbin Blob ‏وإ تفلك‎
-
-‎or 5‏ لعن /ولهة:00لنار5 || 624 ‎[2b‏ جاه ‎JO]UF‏ كلدم | املظ هازعفه غرجتماظ ‎QIAN) PZSMOS fila‏ 2/4م!
-‎b = as Pg oS legible ONG‏
-
-‎bas eat tanh 8 sn Lb ied ©
-blab BE all te) ‏وإتضعاغ‎ ©
-
-‎[aioe ‏هام‎ Oda) ‏بعد‎ BUG ‏هلع‎ ١ [ad ‏حظاظ‎ Iblis ‏علملتةا هلظ‎
-‏هاهة جع‎ ١ Ib ‏هجر بومالمكا‎ Bb ‏ماإغتهنما عنتهمز‎ fred adidas Arete
-BEIUDBIls BUIG ‏علاضلا‎ BEUDBIe jo ‏<زاتعاظ ماإخاط‎ Be Rledd| ‏<إجها تمائءاظ‎
-| Bb algedlla BIS loll ‏ملعك بعلمل (واقششحلتط‎ te ‏هلهج‎
-‎Dbiile | WIilaldd) ‏علعلملاظ‎ plo [Alam | bss IBS bold bila ‏عآماظهاته‎
-‎Yb OS Balk BeIYWbin LIA Balla WA ‏هتهج‎ | bye
-NE AD, Dalle Bide} DhloD ‏حل بعاساتطظ‎ ١ As BI ‏لماتسلعضز‎
-‏تا‎ bilaio Bil) Bua By) | bole bhle) sion [arity
-
-‎M6
-
-‎(Paya, 0 Fyousay )
-Puy ef yauiaqul
-
-‎ts sie vision wee tan‏ هالماتظ ‎UAE.‏ بويا
-‎Bel) eink‏ عط لماشاطفاط ‎mt‏ 5
-‎BB2I6g‏ متسل تمتك ‎Edd‏ مجلتسراسا دن ‎‘hd‏ ج* 159 ‎bbe‏
-‎Se‏ عاضا 1 ‎fey‏
-‎BUA 5‏ رارع ‎be ay,‏
-‎teak eS wile —bhb) rin cic Bla‏
-‎Blo 110 ley‏ مإقتطتها تطنة 230 ‎Weg Budfela) ١ BIB‏ '
-
-‎\
-‎P hte B Die kee pedlaliele ‏والاقلقا‎ |
+সমার্জকর্মের সাথে জ্ঞানের বিভিন্ন শাখা এবং পেশার সম্পর্ক ১৭৭
+রে ডদ্দীপকে নির্দেশিত দীপা ম্যাডামের বিষয় অর্থনীতির সাথে পপি উদ্দীপকে বর্ণিত সম্পা সমাজকর্মের একজন ছাত্রী। সে ভবিষ্যতে
+ম্যাডামের বিষয় সমাজকর্মের নিবিড় সম্পর্ক বিদ্যমান। সমাজকমী হলে তার কাজে চিকিৎসা পেশার যে দিকগুলো সহায়ক হবে
+উদ্দীপকে জানা যায় যে, দীপা ম্যাডামের বিষয়টি সম্পদ, ভোগ, বন্টন, | তা হলো- জাতি, ধর্-বরণ নির্বিশেষে সব মানুষের প্রতি সমান দৃষ্টি্তা
+বিনিয়োগ ও সম্পদের' সঠিক ব্যবহার নিয়ে আলোচনা করে। দীপা | পোষণ করে সেবাকারযরুম পরিচালনা করা এবং গণতান্ত্রিক মূল্যবোধ
+্যাডামের বিষয়টি অর্থনীতিকেই নির্দেশ করছে। সমাজকর্ম ও অর্থনীতি. | অনুসরণ করে কর্মসূচি প্রণয়ন করা। HTS মানুষের প্রতি উদার
+৯5 ক
+এ |
+১4৮: করে বাতির প্রয়োজনের প্রেদিতে সেবার ধরন Pca সম্পাকে চিকিতসা -.. -
+pei যেমন সামাজিক উদীয়ানের সহায়তা দরকার হয়, তেমনিভাবে বিজ্ঞানের জ্ঞান সহায়তা করতে পারে। সমস্যা সমাধানের ক্ষেত্র ব্যন্তির
+সামাজিক উন্নয়নের জন্য অর্থনৈতিক উন্নয়নের সহযোগিতা অপরিহা্ষ। মানসিক দিকের প্রতি গুরত্ব দেওয়ার পাশাপাশি শারীরিকভাবে মানুষটি
+আবার সমাজকর্মের বহুমুখী জ্ঞানের অন্যতম উৎস হলো অর্থনীতি। কতটুকু সামর্থ্যবান সে বিষয়টি বোঝার ক্ষেত্রেও সম্পাকে চিকিৎসা
+অর্থনীতির মৌলিক জ্ঞান ব্যতীত সামাজিক সমস্যা সমাধানে মানুষকে | বিজ্ঞান সহায়তা করতে গারে।
+সাহা্যা করা যায় না। 'দারিদ্য, Ana at lh gl El উদ্দীপকে বর্ণিত দিকগুলো ছাড়াও সমাজকর্মের সাথে চিকিৎসা. .
+ইত্যাদি সমস্যাসমূহ সামাজিক সমস্যার পাশাপাশি অর্থনীতির সাথেও | পেশার সম্পর্কের আরও অনেক দিক রয়েছে।
+সম্পৃস্ত। এ সমস্যাসমূহ প্রতিরোধে সমাজকর্ম কাজ করে। সমাজকর্ম | উভয় পেশাই মানবসেবামূলক। মানবসেবার দর্শনের ভিজ্িতে উভয় পেশার .
+পেশায় যেমন পেশাগত সুনির্দিষ্ট নীতিমালার প্রয়োজন, তেমনিভাবে | জন্ম হয়েছে। উভয় পেশাতেই সমস্যা বা রোগের প্রতিকার ও প্রতিরোধের
+যেকোনো অর্থনৈতিক পরিকল্পনা ও কর্মসূচি গ্রহণ করার ক্ষেত্রেও নির্দিষ্ট | প্রতি গুরুতু দেওয়া হয়। উভয় পেশাতেই জনসেবার মান উন্নয়ন এবং নতুন
+নীতি বিবেচনায় আনতে হয়। আর এসব নীতি নির্ধারণ ও কর্মসূচি | নতুন সমস্যার সমাধানে গবেষণার প্রতি গুরুত্র দেওয়া হয়। চিকিৎসা এবং
+বাস্তবায়নে সমাজকর্ম অর্থনীতিকে সাহায্য করতে পারে। সমাজকর্ম উভয় পেশা বৈজ্ঞানিক জ্ঞান এবং দক্ষতানির্ভর। উভয় পেশাতেই
+উপরের আলোচনার পরিপ্রেক্ষিতে তাই বলা যায়, উদ্দীপকের বিষয় দুটি | ব্যবহারিক প্রশিক্ষণের প্রয়োজন হয়। উভয় পেশাতেই বিশেষ ক্েত্রতিভ্িক
+অর্থাৎ সমাজকর্ম ও অর্থনীতি পরস্পর সম্পর্কযুন্ত। অনুশীলনের, জন্য বিশেষজ্ঞদের আওতায় কাজ করতে হয়। চিকিৎসা
+cs . | erie বর্তমানে সমাজকর্মের মতো রোগীর পারিবারিক, সামাজিক কারণ .
+হাসপাতালে HS ওয়ার্ক সম্পন্ন করেছে। সেখানে গিয়ে তার এক নতুন, | অন্য পেশাকে অনুশীলনগত পূর্ণতায় সহায়তা করে থাকে | | ৃ্‌ রী
+অভিজ্ঞতা হয়েছে। হাসপাতালে আগত অসহায় দুস্থ রোগীদের চিকিৎসার: | দীর্ঘদিন ধরেই সমাজকর্ম ও চিকিৎসা পেশার পরিপূরকতা লক্ষ করা যাচ্ছে। PY
+ক্ষেত্রে ডান্তারদের আন্তরিকতা দেখে সম্পা সত্যিই অবাক হয়েছে। তাছাড়া! | এখন সকল শারীরিক চিকিৎসাকেন্দ্রে চিকিৎসা সমাজকর্মী এবং মানসিক টু
+বিভিন্ন রোগে আক্রান্ত রোগীদের নিরলসভাবে সেবা দিয়ে যাচ্ছেন এসব | হাসপাতালসমূহে মনোচিকিৎসা সমাজকর্মী নিয়োগ দেওয়া হয়ে থাকে। |e!
+চিকিৎসকরা | কোনো AAAS নেই, নেই কোনো অবহেলা। সম্পা ভাবল: | আবার অনেক সমাজকর্ম প্রতিষ্ঠানেই শারীরিক ও মানসিক চিকিৎসক | -
+। চিকিৎসকদের এ ধরনের আচরণ ভবিষ্যতে তার কাজে সহায়তা করবে।: | নিয়োগ দেওয়া হয়ে থাকে। সমাজকর্মের সাথে চিকিৎসা পেশার রয়েছে
+ক. জনবিজ্ঞানের সংজ্ঞা দাও। ই... ০:১1] নির্ভরতার সম্পর্ক। চিকিৎসা পেশার অনুকরণেই fs সমাজকর্মের সমস্যা
+খল ই aal সাথে সমাজকর্মের পার্থক্য: | নিরূপণ ও সমস্যা সমাধান প্রক্রিয়ার নামকরণ করা হয়েছে।
+৷ - পরিলক্ষিত হয়_ ব্যাখ্যা করো। 2১ ২1| পরিশেষে বলা যায়, সমাজকর্ম ও চিকিৎসা পেশা নানা দিক দিয়ে
+গণ” উদ্দীপকে বর্ণিত সম্পার ক্ষেত্রে চিকিৎসা প্রেশার কোন দিকগুলো! ]'পরস্পর সম্পর্কিত।' তাই সেবা প্রদানের ক্ষেত্রে উভয়ের জ্ঞান উভয়ের
+সহায়ক হবে? ব্যাখ্যা করো। ৩1] জন্য সহায়ক
+ঘ. এ দিকগুলো ছাড়াও সমাজকর্মের 'সাথে চিকিতসা পেশার! |...
+| . ১২ নষ্বর প্রশ্নের উত্তর: . জন লা |
+Ea @ বিজ্ঞান জন্সংখ্যা সম্পর্কিত চলুক সম্পর্কে অধ্যয়ন করে তাকে | : লারা | .
+জনবিজ্ঞান ae) Tage eae, ক. শাহ ১
+| রি Pg) “সংবাদপত্র হলো দর্পণ লেখো। ২
+ভি মাজকর্ম এবং জনবিজ্ঞান উভয়ের মধ্যে [| গ. উদদীপকের করিয়া কোন পেশার সাথে সাদৃশ্য THAT
+হি ও ৃ j Fat | ১৪ a
+১:১৯ 1 ঘ. “জনমত গঠন ও সমাজকর্ম পেশার প্রচার ও প্রসারে ইজিতকৃত,
+বিশেষ সামাজিক বিজ্ঞান হলেও পেশা AN) তাছাড়া জনবিজ্ঞানের |: EHS RY San eee
+সমাজকর্মের ACO! Seat, পদ্ধতি রা কৌশলের দক্ষতা থাকতে হয় না। | ; me —
+তাই বলা যায়, সমাজের মানুষ" এরং তাদের উন্নয়ন সমাজকর্ম এবং ia! vTRT-4 a nk ০২. ২.২ ৮৮৫
+জনবিজ্ঞানের লক্ষ্য হলেও উভয়ের মধ্যে পার্থক্য রয়েছে। ১৩ নম্বর প্রশ্নের উত্তর , ৃ
+মানবতাবোধের অনুশীলন, মূল্যবোধ চর্চা, উদার দৃষ্টিভ্তি পোষণ, | Ei Civis অর্থ নাগরিক এবং Civitas TE নগর রাষ্ট্র। _
+চিরে দির arte ied Maia ee Tee Bd সংবাদপত্র যেকোনো জাতির সামগ্রিক অবস্থা আমাদের সামনে
+করবে। ৃ vt | তুলে ধরে বলে সংবাদপত্রকে জাতির দর্পণ হিসেবে আখ্যায়িত করা হয়।
+প্রকৃতপক্ষে সমাজকর্ম. এবং চিকিৎসা পেশা উভয়ই মানবসেবামূলক পেশা। | সংবাদপত্র সমাজে ঘটে যাওয়া বিভিন্ন বিষয় বা ঘটনার Gib
+উভয়ের কর্ম প্রক্রিয়া ও সেবার ধরন ভিন্ন হলেও এদের মধ্যে পারস্পরিক | অনুসন্ধানপূর্বক সত্য ঘটনা তুলে ধরে। ফলে এঁ TTS বা
+সম্পর্ক রয়েছে। তাই সমাজকমীর নানা কাজে চিকিৎসা পেশার জ্ঞান | সার্বিক চিত্র আমাদের সামনে ফুটে উঠে। এজন্য সংবাদপত্রকে জাতির
+সহায়তা করে থাকে। দর্পণ বলা হয়। তে
+| . )
 
 ---
 
-<!-- Page 18 -->
+## Page 15
 
-رز مطل" قت مطل" فد مشا" ع مطل )9. ‎date‏ 0067 86/ | مبوظيياها | إجهذاييا +التفظ جلتك' إجهقاها ‎Blab} ajdt‏ هقلما جز علملاطيج
-
-: ‏تطإطالثا‎ [> lob Mls] ‏عالعل قاط‎ “Cmte
-MW Wy ‏مطل"‎ YB ‏عد‎
-‎Oe [lab lead ‏تطعا عالعزززهاظ‎ 2blsab|ibedte ‏جرع -ج”‎
-
-لامها ‎Boe‏ |
-بوه علاط الماك
-
-‎blll.‏ حوزخاة
-‎bib) “OD-Be‏
-
-‎ISRIA ‏طلم‎ O08 LID ‏بوه‎ Dbille Bladltee Lela)
-1B ‏عليه‎ nbs Bebe BE IM) ‏مل عله‎
-
-‎WEIS Bibi lable ddlolie {tule lak ‏(ملعلاظ‎ beeblaltele ‏هويا‎ “899
-Bley ‏مامه‎ Lae ‏تللظ‎ Jeeblaltele ebielR tie "$D-fla
-2 1804 Bie (25 ‏عللته عااتهاها‎ B42 Ulallals)
-BIS . ‏فالعطا‎ - dlalielle peblaiele “bag
-eae $1294 Bb ‏لا‎
-‏علاتهادا‎ Pllc ‏ملتعه؟ <رتماظ‎ BloDBls UBIId dialitelle heebialiele “OI-kD
-rs 2 22 ‏علاطا 8 تمسللظ علعللظه فلتلل‎
-
-‎Haley Bede Jublalicle “leks Bllels) ‏علرةه إزماخه!‎ 8 jedlalielc ‏أل‎
-‎| Bid bi BBL dhjto bribed i> ‏عا هل إزج<ءاءاماك‎ GIDE, ‏علالعظ‎
-
-‎. Debio} ‏هاماظاج.‎ Bild) Sb ‏.هاماظاط‎ hedlalicle ‏هزاط‎ ‘Bed
-ABI bel BBE dhlte ‏<اطعدزاتط‎ beled) QIEIl, ‏علالعظ‎
-‏إمتعلاظ هاماظاج إاظعائطا‎ Sb ‏هاءاظاط‎ jeblaliele dlhiin ‏قلم-48*‎
-‎| Bde ‏لتعلئط هرما‎
-Mlle dla|iieic BOM
-: £B)b lal
-DUT) BIAS ‏همالك‎ Adin: bheredlaltele HNeltnle) Abel) “ASHP -
-"| [dlls ‏إمإتطزياه‎ [odeBdle ‏هاإجاطاظ‎ 6 lk UIC << ‏علكلعللا علعزز جز سام]‎
-
-‎8 Isle) BOYD) ‏ملتط1‎
-
-‎Buoy Kalin Goby ‏علمزفاهتيك‎ Delis?
-
-‎BloG ‏ولغ لظتداظ‎ B jodubIbls Ik bled ‏إطتعلط‎ Abbr eiet> BaP beleab}
-1 8B [lab Mea] bIV/09 Ried) habdicle Aualta AGJA) BloddlBle ‏علا‎
-‎ladebIble ‏هوهلا علظتج‎ |b Bd lI) ‏علاجاظداهاتط (ضاضلا إهتعله‎ BOA
-* 6 "te & ‏نمز"‎ SB] Ub) |b Oded bsload| ‏قلثا-<8'‎
-
-‎| Heeb! ‏هلاتمارة؟‎
-‎BuIeHb |e ‏هالقضديع‎ Bil Le Nbc “Marr. lel) wWBarle | ‏ملنفا‎
-‎Beeabi bee EIS. eget Perle ke) BIB [kV ‏هقانا‎
-‏ها‎ Sileledtel -b) Isls) BloIBAlIO Hdblte ١ ‏تطعا‎ BIS ‏دلتطهدلا‎
-‎dlolD Ab} bh] Sabato) ‏ه‎ Papas SlISalte blulte lols lisleAb/lbte
-١ [eB Ufo ‏:كلامالعلك‎
-
-‏عط ارجف لظ عبتملا ‎Heeb)‏ عله هذا ‎Bibi‏ هللفظما 8
-مغ 8" عاتم رجهو انظ هازتمالة! ‎Ist}‏ طمملا ‎US2e>‏ |
-
-‎| Be by BRI alts br ‏عرئعه'‎ hdd ‏عتفظر<‎ | bslemd|
-
-‎QOH Qbliece ‏عللته‎ Ales lallele [Lee Ws|eablialiele ‏جام زيائك"‎ |
-
-‎lee? bible ‏«اضية‎ febloliele Biblin ١ ‏خض‎ [Rib] Sialic
-[acd ‏جاطارياتك* علعارهاره هفسا‎ | Bled [EQS B>IBdIEL ‏.هر‎ bd.
-IQ) HRD] ‏ملسلا زهفه‎ [bolle Blndliele fredlaltele | leap) ‏هاه قط‎
-Joleake Bale ‏جاطارياتك" علطا اهاضفي‎ | bieBb| PBI dlebb> ‏علعلزها رج هفلس‎
-| tele diy Bed! all &
-‏علتقع‎ IOS ‏إ«ودرتلظ‎ dlaliieic bleablialiele ‏عله‎ kelaliele 8
-let) [bllelin llsabjlalile  ريظاهازعلغ‎ *6<- ‏قلغ[‎
-
-‎| ‏ملجااتعاظ إ<هة مر رهظ جزجزلاسر‎ bleabllallele 1294 [Lad ‏«اخضو اغا‎ | lebed|
-
-‎ISD wood) “Uses | “IBIBO.‏ مون 9 إتماظ_ هارتمارة
-
-‎~ “fabQlia & ¢ ‘ ‏ةد"‎ ‘Lal sp * b
-bib BEUle ‏جاع‎ | lead] BHdid Slaiitelle ‏علكلزها زه هق لها عازساتظ‎
-' ١ Be [ob b1eab! Bloditle &26|tp ‏هنا <ثما‎ [eb ‏حاجلتها‎
-‎8 fo Polalblead| ‏علعلاتعاظ‎ hIhle beIjeablialele +BAR
-j 5-5 218% ‏علءازئقاظ إجهوزما ههلا‎ eb) dbeeabliaiiele "© ‏فعا‎
-
-‎Gb Ola Maw Bilal) glia “b ‏له-8‎
-‎| ‏هملز هنا‎ [babes ‏<زهدىزتك‎ Shia lato? ‏لعظ: هلاجم‎
-GRE [lob [> ‏:<ارهدوزتط‎ Rio] Bilels) Elta “DS-RF
-| ‏هنا‎ QO} ‏عللعتزوات إوإظاءلها‎ 9
-Bldwlto DsbElio RIAL Bloriiele Irie Billo? ‏هالعاوبه‎ BED
-‏عللكلزوزء (بلضاملها إواليه هنا‎
-‏ى‎ Bldhiio ‏علعاتهاظ علإطتهظ هلإعماءبك‎ Whe Ball) "28-8
-: | ‏رجهملا علواهاضيز‎ yllsdis ‏تلطا‎
-‏إولطهمل علسررعاضير‎ |Le7 [lol bla ‏علكزهاطتكرظ‎ Dds) [kcsdld) BER
-AS ‏ججلظدلا‎ Mlle Bhedblaliele' PIs) ‏إو رجهملا‎ “BARE
-| BI ‏هنا «زضلعا‎ dleliPdicb ily ‏م‎ SALLIlls
-Lebalele 2k] Bo Bod) ‏عاذلؤنه‎ Ubdicbla Olek ‏عسرج درن‎ ‘bad
-EBIb ‏هما فرطلا‎ BIER (> ‏هاه رهوةرسا‎ “O8- IP
-‘AydesZowaq] [Loe ‏هاما رجو رتماظ ع ذتظ لها «لهعءاط‎ bad
-‏تسلو ؛‎ blade ‏8-8ج” هام رج هف انماع «نظرها‎
-| ‏«ززمائه‎ Ip) LIWOUOA!O, ‏ءاه‎ SB} ‏مله‎ 01 bad
-BID PIR) ‏علط‎ MILI Aole ‏هلها -8»* [2د1010‎
-| ‏هين‎ Glake ‏صج هملظ منؤلة‎ boydnin BES
-4 ‏صتريع‎ Olek Bile ‏هنج اه رماغ‎ ba te2pate hi
-|
-‏عاضيع‎ ib ‏هام يمينا ه علج‎ Uae WllebRI> dain 3
-dle loladhld ‏عاموسرجة‎ =
-Bllels) Mallon ‏ه‎ beblaltele 'g>leste
-sedi 6 Alanis tet 6 nM: ‏لق ره‎ Baile
-| (sledb| DIBSic L|dipie o BSE
-‏على اإغطتطظ‎ QBicidleb BIBSIob [le Alle? feta Dfsiala “BOS
-lg Bille? ‏هلام‎ Dislala “AO-RP
-
-‎Plaale Bllele) Sb Lalla LOY) MIO pede Byedeplalis
-
-‎Tie eign oaths CECE)
-BQ] Of) bee ‏ملغلضلةا لملريكك‎ | BEI ‏ع 15ل لظ ملظيرامكا‎
-‏هو مإتفظا همجاهم امات تعلاط قلعا تملست جاع جساماغعله ماعاطييرطا‎
-| 1 ab) ‏تنا‎ BBE
-Shite ‏جلظدبالوتك‎ [KB/S [kB] Sialic, ‏علعزماره هفتا‎ “CS-fela
-Eo) ‏هرتغ ازهاسر‎ ble Ble2leablloliele Ake Bledlaliele *0<- ‏قلغ[‎
-‎| (BIeb [half ‏هاطع لظ (ططلطءل!‎ elle BieIeblaliele “6-H
-| [52d [half —bleob| Ble Bl lolle la? DYilee) “A6-Bd
-‏هيا تطلطلقاة‎ Oiled bleab ILI ' ‏هنع -؟‎
-| ‏تولعلاظ علدماط تماد‎ Ikcds>J4) ‏8ع-؟0' عللاهاضكر هط(‎
-| ‏ملاع‎ YoBlh Bllele? ALPS |e ‏قلعا-86'‎
-‎| [Bde ‏هللفظه|- طالدللا‎ bleite (pleEb
-Tb! (eye epi) wh ‏(مساطوظ‎ buIcableie ‏هرعا-؟8'‎
-‎| [BD
-‏طلادلنا‎ —dOUkEb B10) ‏طاضهلظ‎ 8 W/E ‏(ملسللثا‎ Jedlalile ‏هلما-؟0'‎
-‎bbe) ‏دملا ذا‎ Lele] dish] |ow>bBilelle ‏عل«العادائط‎ © Diitebe) ‏هزغز-؟ج”‎
-‏ختطط/‎ bite bidble plbUdle/ ‏رملؤ هد‎
-‏حوزظاة‎ pubele dIerialicle ‏جإهائط‎ Llellale © ‏هرهز -؟؟* (مزاظم الك‎
-| ‏ماله‎ obs ‏إطئلا علممائط‎ splallielic ‏هزع - 0" 2لا إتعظ‎
-‏(طإطازلئاة‎ |b Diab blellele ‏هزعز-©'‎
-
-‎g
-
-‎3
-
-‏3
-‏لذ
-
-‎7 ae.
-
-‏لشعوةت هالمشدع ‎[okies‏
-‏هلما-ه" بعااطلطملظ ‎[lee‏ هلالظ ‎fale} RUDI Oped! — Lolo‏ |
-ماإظماليفه هنا - طلاءللا طتظا ‎١‏ .
-هها-ط' علمفا ‎Ole bh‏ طءارطكرشاظ عالت علءزاهاطتعلظ ‎fe>blle‏
-‎wIle|tablte “ALD‏ كللملط علسازطك إطهاما طعلا هنا تضماة ‏ ,
-هلعا -2 * ‎Slr ©ةيل١لع BLIUblle‏ لاج ‎١‏ /بلية ‎ka)‏ ضقسم ‎Mele‏
-
-‏رع قد" لك تعد" كذ طل” وذ ‎wib'w‏ هد مغل ‎bi‏
-‏هزعز-8 ' ‎belo)‏ إطهعءاتظ هللكظةداظ ‎Lele)‏ دعلا قا حكاءللا ‎re‏ |‘
-
-‎bas
+পাঞ্চোরী সমাজকর্ম প্রথম পত্র জর একাদশ-দ্বাদশ বৌ
+a সমাজকমী, জনগণ
+সাংবাদিকতা PSAs
+i akg lh সাদিক মাজা সামাজিক সই
+সাংবাদিকের কাজকেই সাংবাদিকতা বলা হয়। সাংবাদিকতা পেশা সমাধান করতে গিয়ে সমাজকগীকে অনেক বাস্তিগত তথ্য জানতে হা
+১৮৮১ দুলা এ সাংবাদিক | ধরনের aa তথয জানার ক্ষেত্রে সমাজকমীদের সাংবাদিকতা দেখ
+সাৰিক চিত্র ভুলে ধরতে যথাযথ | ২ শ্রমিকদের নিল্নমজুরি
+ং সহায়তা করে | উদাহরণস্বরূপ বলা যায়, ॥ বানা
+অনুসন্ধানের মাধামে সমাজে ঘটে যাওয়া ঘটনার তথ্য সংগ্রহ করে অন্যান্য সমস্যার ব্যস্তিগত তথ্য সা»
+প্রতিবেদন ডৈরি করেন। এরপর তিনি কোনো রা er শিশুশ্রম, pyle ‘ops সীবোদিকাপি। একে অপরের সহ
+করেন। গণমাধাম তথাটি জনগণের কাছে তুলে ধরে। উদ্দীপকেও 0 Bais aa করে সমাজক্মীগণ তাদের a
+রকিয়াটি ভুলে ধরা হয়েছে। উদ্দেশ্য, কর্মক্ষেত্র, সমস্যা সমাধান প্রক্রিয়ার প্রয়োজনীয়তা সরকার )
+ছকচিত্রে একটি প্রক্রিয়া তুলে ধরা হয়েছে যেখানে ক্রমানুসারে প্রেরক, জনগণকে জানাতে পারে। ৫
+তথা তৈরি, মাধাম নির্বাচন, তথ্য-প্রেরণ, জনগণ প্রড়ৃতি উল্লেখ রয়েছে।
+আর সাংবাদিকডা পেশায় একজন সাংবাদিক অনুসন্ধানের মাধ্যমে তথ্য | আধুনিক তথ্যপ্রযুস্তির যুগে সমাজকর্ম ও ৬ আরও why
+ডৈরির পর গণমাধাম নির্বাচন করে সেখানে তথ্য প্রেরণ করেন। | হয়েছে। বর্তমানে উন্নত দেশসমূহের সমাজকর্ম সং গুলো মিডিয়ার ap
+শণমাধাম তথাটি জনসাধারণের কাছে IT করে তাই বলা যায়, | হাত ধরাধরি করে চলে তাছাড়া জাতীয় নীতি নর্ধারকগণ ও সমাজকমীনে
+উদ্দীপকের কর্মপরক্রিয়া সাংবাদিকতা পেশার সাথে সামঞ্জস্যপূর্ণ মধ্যে সেতুবন্ধন সৃষ্টিতে সাংবাদিকরা সহায়তা PAR | সাংবাদিকগণ
+চুর ঘা. সমাজকর্ম পেশার প্রচার প্রসারে উদ্দীপকে ইঞ্জিতকৃত সাংবাদিকতা | বিভিন্ন বিষয়ে তথ্য Tele ও জনসমর্থন সৃষ্টি করে সমাজকমীর কাজৰে
+পেশার যথেষ্ট গুরুত্ব রয়েছে-_ উত্তিটির সাথে আমি একমত। সহজ করে তোলার ক্ষেত্রে ভুমিকা পালন করেছে। ও
+সমাজকর্মের THA সাংবাদিকতা পেশার গুরুত্ব অপরিসীম | আলোচনায় এটা প্রমাণিত হয় সমাজকর্মের TRACT সাংবাদিকতা
+সাংবাদিকতার মাধ্যমে সমাজকমী এবং সমাজসেবা সংগঠন সম্পর্কে ৮৮০ শি ‘ ‘
+pn and ARE sp li Gl a eal: AL
+io See wa parece ভু
+২ (কু) সত অধ্যায়ের সৃজনশীল ্রশ্নোতর . ne নি লোকে নিত পরের অধ |
+co টি : fe 8 u $ >
+{ Sd সিন GEE | a পরান een |
+E | চাকরিজীবী বাবা-মা একমত সন্তান শুভুকে তেমন সময় দিতে বরে om ৪৭ : 210 |
+P| পারেন না। কিশোর শুভ পাড়ার বন্ধুদের সাথেই বেশি সময় কাটা়। তার উদ্দীপকে বর্ণিত কিশোর শুভর বন্ধুরা ঈগল গ্যাংয়ের সদস্য । তারা বিভিন্ন |
+1 বন্ধুরা নিজেদের ঈগল গ্যাং-এর সদস্য বলে পরিচয় দেয়। এ গ্যাংয়ের। অপরাধমূলক কাজ করে। একদিন ক্রিকেট খেলাকে কেন্দ্র. করে তাদের :
+” সদস্যরা নানা অপরাধমূলক কাজ করে। একদিন ক্রিকেট খেলাকে কেন সাথে অন্য গ্যাংযের মারামারি হলে একজন কিশোর খুন্‌ হয়। এক্ষেত্রে দুই :
+করে অন্য গ্যাং়ের সাথে মারামারির সময় এক কিশোর খুন হয়। পুলিশ | গ্যায়ের সদস্যরাই কিশোর এবং এরা সবাই কিশোর অপরাধী। এসব :
+অন্যদের সাথে শুভকে ধরে থানায় নিয়ে যায়। তার আযডভোকেট চাচা! কিশোর অপরাধমূলক সমস্যা সমাধানে সমাজকর্ম কাজ করে। তাই বলা ।
+তাকে সহায়তা করার জন্য সবরকম ব্যবস্থা করেন। ১1 | যায়, উদ্দীপকে উল্লেখিত সমস্যা সমাধান কার্যক্রম সমাজকর্মের অন্তভূত্ত।  :
+bt Esa Pea mie be 4 Sr ২1 ছু শুভর চাচার পেশা তথা আইন পেশার সাথে উত্ত বিষয় অর্থা |
+গ. উদ্ীকে Bote সমস্যাটির সমাধান HEE কোন বিষয়ে সমাজকর্ম গভীর সমপরকবিদ্মান। ২]
+SHEET? ব্যখ্যা Feat | ৩; বা 7 রর ধার দিক |
+shy বিশ্লেষণ ! | আইনজীবীরা সাহায্যার্থীর সমস্যা সমাধানের ত ও
+ও ১৪:১০:০০ fete! অধিকার সংরক্ষণে কাজ করেন্‌। বর্তমানে সমাজকর্ম পেশায় সমাজকমীদের :
+এ ছটা. 5৫ MTT এ মানুষের স্বার্থ ও অধিকার রক্ষায় আইনবিষয়ক জ্ঞান অর্জন করতে হয়। |
+| ও রি এ, নেক সময মাজবনীর মনের রথ ও জার রায় সরাসরি আই!
+১৪ নম্বর প্রশ্নের উত্তর ear Sa নেন। তবে বৃহত্তর পুরিসরে আইন পেশা সমাজকর্মের একটি
+পে OR অনেক সর বাতি একাধারে সমজকমী ও আইন Gee
+১৯৪২ সালের বিভারিজ রিপোর্টের ভিভিতেসমাজকর্ের সূচনা হয়। ee ee ee oe পূরণে তিনি অই |
+4585 পেশাকে সহুয়ক হিসেবে বিবেচনা করেন। আধুনিক সমাজকর্ম অপরাধ ও
+দক্ষতা, ন্যায়পরায়ণতা প্রভৃতি প্রশাসনকে বোঝায়। ৷ | কিশোর অপরায় নিরসনে শাস্তির পরিবর্তে সংশোধনমূলক ব্যবস্থাকে বেশি
+সুশাসন একটি . গতিশীল ও চলমান ধারণা। এটি. শাসনব্যবস্থা গুরুত্ব দেয়। এক্ষেত্রে বিভিন্ন ধরনের সংশোধনমূলক কার্যক্রম যেমন_.
+২ বিবেচনা করে! মূলত বলিষ্ঠ ও ন্যায়ানুগ উন্নয়নকে পৃষ্ঠপোষকতা দেয়ার আইনজীবীরা বিশেষ ভূমিকা পালন করেন। এতে দেখা যায়, আইন পেশা ও.
+জন্য of ea মাধমে অনুকূল পরিবেশ তৈরি করা এবং তা | সমাজকর্ম ঘনিষ্ঠভাবে সম্পর্কিত। |
+| বজায় রাখাই হলো সুশাসন। aa উদ্দীপকে চি পুত কা ইন গ্যাংয়ের সদস্য । তারা বিভিন্ন
+রা উদ্দীপকে উদ্লেখিত সমস্যাটির সমাধান কার্যক্রম অর্থাৎ কিশোর অপরাধ | অপরাধমূলক কাজ করে। খেলাকে কেন্দ্র করে অন্য গ্যাংয়ের সাথে
+সংশোধন কার্যক্রম সমাজকর্মের MTGE | তর রি বাত
+আধুনিক সমাজকর্ম যেসব কার্যক্রম রুনা করে পা ide বন্ধুদের pel Dah i ১ ad ৪ বু
+44৮45 1 রানে Gen ফিরিয়ে HSA জন্য সাজকমী এবং আইনজীবী একসাথে কাজ BAT ' |
+বিনষ্টকারী অপরাধী এবং কিশোর অ স্বাভাবিক & ২ ৃ কপ
+আনার জন্য বিভিন্ন কার্যক্রম পরিচালনা করে। এ ধরনের কার্যক্রমের মধ্যে ৮৮7825১81 |
+কিশোর অপরাধ সংশোধন, কিশোর আদালত, প্রবেশন, প্যারোল, মুস্ত | পেশার সাথে সমাজকর্মের খুবই সম্পর্ক রূয়েছে। | |
+দি [ও ) টি
 
 ---
 
-<!-- Page 19 -->
+## Page 16
 
-طول علمماض إططليلكا |
-#اامكتطظ ‎lolfled‏ علاطتما علطلقلها ‎[eb‏ | «اهادط! « ملو ‎BIRD)‏ كلاج
-‎fhePaite‏ ختظ | هلهلفا علعلاطضير 8 ‎bleablialiele‏ وهتئاع ‎fdulo‏ دتمل
-علعناجطاما ‎ale}‏ هلا آملاكسل ‎Voir 52d‏ تعلعلط عل اعلا علعلزجاتها عالط
+; সমাজকর্মের সাথে জ্ঞানের বিভিন্ন শাখা এবং পেশার সম্পর্ক ১৭৯
+EEL জামিল সাহেব সমাজের অপরাধ বা র নেশার হাত | লক্ষ্যে সমাজকর্ম জাতি-ধর্ম-বর্ণ নির্বিশেষে সর্বস্তরের মানুষের সামাজিক,
+১৮৮৮1 অর্থনৈতিক, দৈহিক, মানসিক সকল প্রকার সমস্যার স্থায়ী ও বাস্তবধমী
+সম্পর্কিত বিজ্ঞানের ওপর পড়াশোনা করেছেন। বর্তমানে এনজিওতে | সমাধানের মাধ্যমে একটি সুখী, সুন্দর সমাজব্যবস্থা গড়ে তোলার প্রচেষ্টা
+[সমাজকমী হিসেবে কাজ করে তিনি বুঝতে পেরেছেন সমাজের কল্যাণ চালায়। জামিল সাহেবের কাজেও এ ধরনের তৎপরতা লক্ষণীয়।
 
-Uciee ‏عليه‎ ple ‏علممائطظ‎ dlaliteiic edlaiiele “bIaifiein
+'মাধনে তার Sige. বিটি পনির আর যাক জামিল সাহেব শিশুদের কল্যাণে কাজ করছেন। জাতির ভবিষ্যৎ প্রজন্মকে
+।গ্রিকল্পনার সফল বাস্তবায়নে প্রত্যক্ষভাবে সহায়তা করে থাকে। তিনি | সুন্দরভাবে গড়ে তুলতে তিনি আগ্রাণ চেষ্টা করছেন। তার এ কাজ
+মনে করেন, এ বিষয়টির সাথে সমাজকর্মের সম্পর্ক অবিচ্ছেদ্য | সমাজকর্মের পরিধিভুন্ত। সমাজকর্ম মূলত বৈজ্ঞানিক জ্ঞান ও দক্ষতার ওপর
+ক. সুইজারল্যান্ডে কত সালে ‘Study Group’ সমাজকমীদের জন্যে | প্রতিষ্ঠিত সমাজসেবা। পেশাদার সমাজকর্মের মাধ্যমে সমাজস্থ ব্যন্তি, দল
+্ পেশাগত নীতিমালা নির্ধারণ করে? ১ | ও সমষ্টির বিভিন্ন সমস্যার কার্ষকর সমাধান দেওয়া হয়। এছাড়া সমাজকর্ম
+খ. ইংল্যান্ডের সামাজিক বিমা সম্পর্কে ধারণা দাও। ২ | পেশার অন্যতম মৌলিক দিক হলো জনগণের আত্মনির্ভরতা অর্জন এবং
 
-إحتقلهط ‎1dlls) le‏ علعلاها علسلا ‎[Bb bla bea‏
-وله 2229 ‎١‏ ملعلزهازط هفلك ‎lalieic‏ 8 للع ارهاظ ‎B>Ieele‏ |9 ماعلتلي
-ف جلا ا ‎Seek‏ ا ‎Rie‏
-‏لك زماظ..تهت؟ علكازهاره هقانا 8 علعتهاضي عالعزازماط ‎Ble e0b)‏
-علعلاهاظعر & علعلاهازه هق ءا ‎[Te‏ عالعل ازاك إ<هل املظ ماله إطتمله عللها |
-ا ‎allele & jeblaltele‏ جهو انا: :
-علاجتماظ ‎bePfelte‏ إسهاك ‎AI, lead] Ab‏ 5تماتد |«
-‎“Ba‏ وإطلصطلا" جلجدعا 8 ملع ‎$I)‏ هلام ‎Bib‏ لسكا
-‎“beable‏ علسللهازج هام" ‎“alta.‏ وله رهطلا" علسطارة زذ هلا ع
-‎“Ladle blaiflead)‏ ,علساماخع ‎BH‏ هقلط 8 هلعطلة. خا إجورن'
-داجاظ علمملض ‎Bh | bitelab|‏ علمسائحيظ ‎UY‏ علط تهج حغة' ‎"D‏
-‏ملظم ‎WII‏ | «افاملج هقرضكاظ ‎BAb)‏ عللغناغ ‎Bhilai pele‏
-ته ‎blalsIs Wlea‏ هلظ ‎Dk) bead] Lelfietr heblaltele Besldhiian‏
-‎Si 7Tolte‏ عللسطلعتج) علعلملكاظ علعلزجاها ‎lelfloe> SDD‏ عل جتماظ هاملا
-تكلا لماط ‎i lallieilc 3b “Ble belsad)‏ ماطلة ‎Job obiiele‏ |
-‎BeI|ead! blailielic jeeialtsle‏ «اضيه ‎M21) febioliele | Lalla peSBLs‏
-‎Jpebla|tete‏ ه هفزتماظ إطلعة ‎“Lalla‏ : 3
++, জামিল সাহেব কোন পেশায় নিয়োজিত ব্যাখ্যা করো। ৩ | শিশুদের স্বার্থ সংরক্ষণে বিশেষ গুরুত্ব প্রদান | তাই বলা যায়, জামিল সাহেব .
 
-يمت 3
+।  ঘ. তুমি কি মনে কর যে, সমাজের কল্যাণ সাধনে জামিল সাহেবের | সমাজকর্ম পেশার সাথে জড়িত। i
+|... পঠিত বিষয়টির জ্ঞানের ভুমিকা অপরিসীম? মতামত দাও। ৪8 ৬ র
 
-.
+.._.. . এটীলিক নোহাগদ এমনি রবি ও লনা ee
+4 ডেড 5 ৫ এর সময়ে রি মনোবিজ্ঞান বিষয়ের জ্ঞানের ভূমিকা অপরিসীম |
 
-* ١ ‏إماتظاتت هال ططاعيا خذظ كملته مللتضل‎ Bb ‏غلدتها ملاعم‎ aioe ‏حلتى تهلعضا دلظظامامر‎ | apie LBL) Blak Ip
-elle ‏رجه ظاعللد‎ bb bie CRIS Hake Blablo ‏لهاع ه(‎ [Pl ‏تقزم غإملتة‎ Bio Bib ‏ملقيساظ هللاا‎ ‘ida ‏هاج بنفظ ذأغظ ماص‎
+ৰ .... হারদ-জর-রগিড Om a নছর-১ . | 1
 
-| {BO labled) ‏هعلاط إلاتملا‎ Bledihae ‏علعراماذتيزة‎ ه١‎ bead
-L4G, ‏زغل" 9 1‘ قط‎ SW ‏تخا | قد‎
-‏(خضط ?12 )؟/‎ | |S)
+রি | মনোবিজ্ঞানের মূল আলোচনার বিষয় হলো মানব আচরণ। আর সমাজকর্ম
+১৫ নম্বর প্রশ্নেরউত্তর :. মানুষের আচরণ বিষ্লেষণ করে তার বিভিন্ন চাহিদা ও সমস্যার সমাধান দিয়ে
 
-8 كلاعل الج هنا & ‎PRBR) Phas SBlesblls Kote Bydoioinc‏ | ,ى.
+[নর ১৯৫৭ সালে সুইজারল্যান্ডে ‘Study Group! সমাজকমীদের জন্যে | থাকে। সমাজকে সুষ্ঠুভাবে চালাতে এবং সমাজের সার্বিক কল্যাণ নিশ্চিত
+পেশাগত নীতিমালা নির্ধারণ করে। করতে হলে Ast আচার-আচরণ নিয়ন্ত্রণ করা প্রয়োজন। এক্ষেত্রে .
+Ee el eae sere oe eats aes মনোবিজ্ঞানের জ্ঞান অত্যাবশ্যক। গর
 
-LAG, 1) 8 ‏كذ مغل" وذ نشل"‎ “Wy ‏قز‎ 96 als) ed]
-| ‏علسملتض هلظادا طزه‎ bees ||beDhe-
-| 182 lab!
-QRS ‏علساط‎ Alte) file Biren Simabjfe 8. jpdlalite
+, fete হিসেবে স্থীকৃত। টপ আধুনিক সমাজকর্মে সমস্যথস্ত Rta oS, দল ও সমষ্টির সমস্যার
+সামাজিক বিমা কর্মসূচির মাধ্যমে জনগণ কিছু সুবিধা ও সেবা পায়। এই.| সমাধানে মনোবিজ্ঞানের জ্ঞান ব্যাপকভাবে ব্যবহৃত হয়। বিশেষ করে
+সেবার মধ্যে রয়েছে সাধারণত অবসরভোগীদের জন্য পেনশন ব্যবস্থা, | সমাজকর্মে চিকিৎসা মনোবিজ্ঞানের জ্ঞান ব্যাপকভাবে প্রয়োগ করা হচ্ছে চা
+অক্ষমতা বিমা, বেঁচে থাকার সুযোগ-সুবিধা, সাধারণ ভবিষ্যৎ তহবিল | তাছাড়া নির্দেশনা মনোবিজ্ঞান, শিক্ষা মনোবিজ্ঞান, পরীক্ষণ মনোবিজ্ঞান, পর a
+এবং বেকারত্ব বিমা। এ বিমায় সমহারে টাদার পরিবর্তে আয়ভিত্তিক | সমাজ মনোবিজ্ঞান প্রভৃতি উল্লেখযোগ্য ভূমিকা পালন করে চলেছে। এছাড়া (1 *-*
+চাদা ও সুবিধা প্রদানের ব্যবস্থা sat হয়। : | শিল্প বিপ্লবোত্তর আধুনিক সমাজব্যবস্থায় সমাজকর্ম পেশাতে মনোবিজ্ঞানীদের
+চু জামিল সাহেব সমাজকর্ম পেশায় নিয়োজিত। | অংশগ্রহণ একটি অত্যাবশ্যকীয় বিষয় হিসেবে ভূমিকা পালন করছে। টি
+সমাজকর্ম মানবকল্যাণকে কেন্দ্র করে আবর্তিত হয়। এটি একটি সাহায্যকারী | পরিশেষে বলা যায়, সমাজের সার্বিক কল্যাণ সাল মনির |
+পেশা | আধুনিক সমাজকর্ম সমাজের সামগ্রিক ও সুষম উন্নয়নে বিশ্বাসী। এ | ভূমিকা অপরিসীম । : | তি
+fi সৃজনশীল ন  প্রশ্নব্যা কি... ০৭ এ প্রশ্নগুলোর অনুশীলন তোমাকে আত্মবিশ্বাসী হতে সহায়তা করবে। উত্তর ALTAR
+Cpe 8177 প্রগূলোভুমিলুগার Ba সাহা a নুরে | [ও
 
-‘a
+GS |) BY পৌরনীতি ও সুশাসন বিভিন্ন.বিষয়ে আলোচনার সাহায্যে সমাজকর্মকে
+ee : | সমাজকর্মের অন্যতম লক্ষ্য হলো সেবামূলক কর্মকান্ডের মাধ্যমে
+| prey । | জনগণের কল্যাণ করা। আর পৌরনীতি ও সুশাসন রাষ্ট্র ও নাগরিকের
 
-°
+po [sare |} —| te fe} — চেহরীন ] 1] fat বিষয়াবলি নিয়ে আলোচনা করে। এ সকল আলোচনা ও বিশ্লেষণ
+. মানুষ ও প্রাণীর আচরণের বৈজ্ঞানিক] |মানুষের মানসিক সমস্যার প্রকৃত |. ০43
 
-ااا لله
+| ব্যাখ্যা প্রদান, মূল বিষয়বস্তু হলো - কারণ নির্ণয়, বৈজ্ঞানিক প্রক্রিয়ায় ৰ CFE সমৃদ্ধ ও বিস্তৃত 4 aS pet
+আচরণ ও মানসিক প্রক্রিয়া, . পার | | yee
+সামাজিকীকরণ, ব্যন্তিত্ব বিকাশ. লিগার নদ OD ডু? কে ঞঠের BENE জাগা HT কবে__
+| : = 1 | scifi সম্পর্কে ধারা দাও।
 
-555
+ক. অর্থনীতি কাকে বলে? : yy) | ছু মনোবিজ্ঞান সমাজকর্মের জ্ঞানের উৎস হিসেবে কাজ করে-_ বিশ্লেষণ.
+খ. পৌরনীতি ও সুশাসন কীভাবে সমাজকর্মকে সমৃদ্ধ করে? a! | করো।
+a শাখাকে নির্দেশ ace? ব্যাখ্যা করো। . ৩] হযে সুদূর কানাডা থেকে আগত একদল বিজ্ঞানী বাংলাদেশের
+বিষয়ের জ্ঞানের উৎস হিসেবে কাজ করে? ছকের আলোকে! || সমস্যা সমাধানের জন্য একটি গবেষণা করেছেন। এক্ষেত্রে তারা.
+দি এ | প্র সং ধ্যমে করেছেন।
+এ গিগদয়ন-8 [gti fem FIRMA HOT FOTO 'গবেষণালব্ধ ফলাফলের ভিত্তিতে তারা পরিবার পরিকল্পনা কর্মসূচি গ্রহণ,
+১৬ নম্বর প্রগ্নের উত্তর ' বাল্যবিবাহ, বহুবিবাহ রোধের মাধ্যমে জনসংখ্যা সমাধানের ওপর
 
-4
+নর অর্থনীতি হচ্ছে সম্পদের উৎপাদন ও বণ্টন সংক্রান্ত ব্যবহারিক বিজ্ঞান। | TATA করেছেন। | | 2 a Re
 
-command ‏و‎
+র্‌ a | :
 
-‎Way‏ عادبا يودلعا
+---
 
-‎EBT: ‏نلعا‎ Silacbi> diskebpliaddlc ‏مارغرهته‎ KBilla Keb} ‏احلظاه‎
+## Page 17
 
-‎BId) wD Ri aig Re led Hl RS
-|
+06 ant সমাজকর্ম la ও CoAT
+শিক্ষাগরহণ প্রত্যেক শিশুর অধিকার। কিনতু Berge শিক্ষার অভাবে সে | দিলে তারা Bags পরিবেশে বেড়ে উঠতে পারবে। শিশুদের সুষ্ঠভাবে
+৮৮7১11৬৮১54 তোলার জন্য মানসম্পন্ন বিনোদন যেমন_ খেলাধুলা ও সাংস্কৃতিক
+হবে। তবেই তারা জাতীয় উন্নয়নে অবদানের স্বাক্ষর রাখতে এবং করার a দি হবে তাহলে জাদের TN তি যবে যা
+সুন্দরভাবে জীবন যাপন করতে পারবে। এছাড়া অর্থ সমস্যার বেড়াজালে | সার্বিক জীবনে ইতিবাচক বার্তা সংরক্ষণ করবে। |
+আবদ্ধ হয়ে অনেক শিশুই নিরক্ষরতাকে পুঁজি করে জীবনধারণ করে। | উপরের আলোচনা থেকে এটাই প্রতীয়মান হয় যে, ড. রোহনের yp
+বাংলাদেশের বিশেষ করে গ্রামের দ্রদ্র পরিবারের শিশুরা তাদের পরিবারের | সংগঠন শিশুদের জন্য শিক্ষামূলক, অর্থনৈতিক সহায়তামূলক
+অস্তিত্ব রক্ষার্থে কর্ম পরিবেশে প্রবেশ করে অর্থ উপার্জন করে। অথচ এই | বিনোদনমূলক কর্মসূচি গ্রহণ করার ফলে শিশুরা পরম আদরে রয়েছে।
+সময়ে তার পড়াশোনা করার কথা। তাই তাদের কিছু ক্ষেত্রে অর্থ সহায়তা »
+© প্রফেসর মোঃ আতিকুর রহমান | : : | internet ink)
+08) মোহম্মদ শফিকুল হক ও মোহাম্মাদ মাসুদুর রহমান. জে
+টি নু
+3600071221959০11011 টাইপ করো এবং Enter Dem | এরপর কাজি ফাইদের জনয 04524 কোডটি টাইপ করো।......-২২
+জানমূলক প্রশ্ন eter |) | রশ্ন-২৩. কত শতকৈ সমাজবিজ্ঞানের উদ্ভব হয়েছে? |
+@ ee Oa: ২৫ ৰ উত্তর: উনিশ শতকে সমাজবিজ্ঞানের উদ্ভব হয়েছে। -
+্রশ্ন-১. রাষ্ট্রবিজ্ঞানের জনক কে? re রো ১১/ 8 রশ্ন-২৪. থ্িক ‘Logia’ শব্দের অর্থ কী?
+৮ম SHR, জ্ঞান-বিজ্ঞানের ধারা কয়টি? Mr রো, A বো, Am, হ রে: 2% | উত্তরঃ LIF ‘Logia’ শব্দের অর্থ পাঠ। '
+Ney RIT ্রশ্ন-৩. ‘Positive Philosophy’ Ika লেখক কে? ent-xe, দৈহিক নৃ-বিজ্ঞান কী নিয়ে আলোচনা করে?
+aks /র! নো, হ বো, & OM, বরো ১] উত্তর দৈহিক নৃ-বিজ্ঞান মানুষের উৎপত্তি, বিকাশ ও. তার দৈহিক
+= | ০০48 nm : গঠনপ্রণালি নিয়ে আলোচনা করে। 7৮ " .
+1 লো. FO, FM, চ লো, 1 বো, হ বো:)?- FT বো) লিত ন:বিজ্ঞানের 2 | |
+ট ্রশ্ন-৫. অর্থনীতির সংজ্ঞা দাও। ৮5৮৮ ধারার or ও : কাজ কী?..
+রশ্ন-৬. সমাজবিজ্ঞানের জনক কে? : ক দক নির্দেশনা টা SRT Toes
+... প্রশ্ন-৭. জনবিজ্ঞানের সংজ্ঞা দাও। 785 ৩ , nie
+্রশ্ন৮, ‘Civis & Civitas’-4 অর্থ কী? /গচাঁটর কাননে জলেস। ২১২৫ ৬ ৪৯১৪ ক |
+রশ্ন-৯. কোন রিপোর্টের ভিত্তিতে সমাজকর্মের সূচনা হয়. . gach aera eee oe Gita রানে
+্রশ্ন-১০. সুইজারল্যান্ডে কত সালে ‘Study Group! সমাজকমীদের জন্যে উত্তরঃ oy Sakae : eta ভাষার টা গঠন-কাঠামোর
+পেশাগত নীতিমালা নির্ধারণ করে? ও aaa তুলনামূলক রঃ ৮৬ টি হর তি হা
+্রশ্ন-১১. লর্ড কিনস এর মতে, অর্থনীতির কাজ কী? রা ] রশ্ন-২৯. ফলিত বিজ্ঞানের উদ্দেশ্য কী? .. ডা .
+SH, আইন পেশা কী? .. | ben he রি Ee weet
+প্রশ্ন-১৩. রিজ্ঞানের প্রধান দুটি শাখার নাম কী? ' Nes ee ন্‌ ০ 14
+প্রশ্ন ইংরেজি প্রতিশদকী রী | প্রশ্ন-৩০. মনুষ্য সম্বন্ধীয় বিজ্ঞান কোনটি? . - ..
+oo ee র ইংরেজি প্রতিশব্দ কী? +: | উত্তরঃ মনুষ্য সন্বন্থীয় বিজ্ঞান হলো নৃ-বিজ্ঞান | oe
+pie ells . হর ae ieee. কোনটি ja cre Fe বিচে সমাদৃত
+oe Rat Aa ৮ - ' , | উত্তর: সমাজকর্ম সাহায্যকারী পেশা হিসেবে WANTS |
+| নদ ১৩৯ 5 a 7 | প্রশ্ন-৩৯ সমাজকর্ম কীসের প্রেক্ষিতে rere রূপরেখা প্রণয়ন করে থাকে?
+al ol all ee . | উত্তর: সমাজকর্ম সমাজের বিভির জ্ঞান ও কার্যক্রমগত বৈশিষ্ট্যের প্রেক্ষিতে :
+উপরের জানমূলক প্রশ্নগুলো ভুমি ইতোমধ্যেই উদ্দীপকসহ সৃজননীল নিজস্ব রূপরেখা প্রণয়ন করে থাকে! , ০৯ ও
+EA eae CeO করেছ। রায় নিশ্চিত কমন পেতেটগিবভিতিক -| mp সমাজকর্ম ও মনোবিজ্ঞান; সমাজকর্ম এবং পৌরনীতি ও সুশাসন .
+1 ita নিচের পরশ্নপুলোও অনুশীলন করো । _____  প্রশ্ন-৩৩. মনোবিজ্ঞানের বিষয়বস্তুর মূল কেন্দ্রবিন্দু কী? ... : |
+ঞ্ সমাজকর্ম ও সমাজবিজ্ঞান; সমাজকর্ম ও নৃ-বিজ্ঞান : : -. | উত্তরঃ. মনোবিজ্ঞানের বিষয়বস্তুর মূল: কেন্দ্রবিন্দু বিচিত্র এবং বহুমুখী
+-.. প্রশ্ন-১৯. সমাজবিজ্ঞানের প্রধান প্রতিপাদ্য বিষয় কী? :. | মানব-আচরণ।  , ৃ
+উত্তর; সমাজবিজ্ঞানের প্রধান প্রতিপাদ্য, বিষয় হলো সমাজ। : ::- : : || প্রশ্ন-৩৪. মনোচিকিৎসক কাদের সেবা প্রদান করে থাকেন?
+|. প্রশ্ন-২০. সমাজবিজ্ঞানকে কী ধরনের বিজ্ঞান বলা হয়? উত্তর: মনোচিকিৎসক কেবলমাত্র চিকিৎসাকেন্দ্রে আগত রোগীদের সেবা
+উত্তরঃ সমাজবিজ্ঞানকে অধ্যয়নধ্ী বিজ্ঞান বলা হয় | : দিত উ £.
+॥» . প্রশ্ন-২১. এথনোলজি বা জাতিতত্ব কী? 02. | thee, আভিধানিক অর্থে মনোবিজ্ঞান কী?
+/ উত্তর: এখনোলজি বা জাতিত্ব হচ্ছে মানবসমাজের তুলনামূলক বিশ্লেষণ বা | উত্তর: আভিধানিক অর্থে মনোবিজ্ঞান হলো মনসম্পকীয় বিজ্ঞান।. .
+গবেষণা | | | ' | প্রশ্ন-৩৬. ল্যাটিন শব্দ 'Civis! এবং'01%85-এর.অর্থ কী?
+i প্রশ্ন-২২. মানবসেবা কী?. | উত্তর: ল্যাটিন শব্দ '01%19''01%153-এর অর্থ “নাগরিক' এবং ANTAL’ |
+Bea: মানুষের কল্যাণ নিশ্চিত করতে যেকোনো ধরনের সেবামূলক | প্রশ্ন-৩৭: পৌরনীতি মানুষকে কী Ro গণ্য করে? , ,..
+| উদ্যোগই মানবসেবা। ূ উত্তর: পৌরনীতি মানুষকে রাজনৈতিক জীব হিসেবে গণ্য করে।
 
-‎BBY. Binsbid dlshieh|feDe Hilla) Klin & fedlaile ‏هلةا-:6”‎
+---
 
-‏لفل+هطا ‎Malo)‏ عللدلها هده |
+## Page 18
 
-‎DBS fb pbk) ‏هنا‎ EH BLIBL ‏متشامن‎ 6 [Wald ‏تهعلط‎
+পমা্কর্মের সাথে জ্ঞানের বিভিন্ন শাখা এবং পেশার সম্পর্ক ১৮৭
+্রশ্ন-৩৮. HIS অর্থে পৌরনীতি কী? ্রশ্ন-৪. কোন বিজ্ঞানকে আচরণের বিজ্ঞান বলা হয়? ব্যাখ্যা SCA |,
+উত্তর: TANS অর্থে পৌরনীতি হলো নগররাষ্ট্রে বসবাসরত নাগরিকদের / লো, দি কো, হে কো, চ লো. /ছ বো, TI
+আচরণ ও কার্যাবলি সংক্রান্ত বিজ্ঞান। ্রশ্ন-৫. নৃবিজ্ঞানের সংক্ষিপ্ত ধারণা দাও | oe ডেম ara, ঢাকা!
+pg সমাজকর্ম ও অর্থনীতি; সমাজকর্ম ও জানবিজ্ঞান; সমাজকর্ম ও চিকিৎসা ্রশ্ন-৬. নৃবিজ্ঞানকে মানব সম্পর্কিত বিজ্ঞান বলা হয় কেন?
+পেশার সম্পর্ক; সমাজকর্ম ও আইন পেশার সম্পর্ক প্রশ্ন-৭. লক্ষ্য এক হলেও জনবিজ্ঞানের সাথে সমাজকর্মের পার্থক্য
+god. অর্থনৈতিক কার্যকলাপ কী? পরিলক্ষিত হয়- ব্যাখ্যা করো। .
+উত্তর: অর্থনৈতিক কার্যকলাপ হলো অর্থ উপার্জন ও অর্থ ব্যয় সংকন্ত | Ab. Pa em হুল লিজ টিসি FACS tea FN
+art | et», সুশাসন বলতে কী বোঝায় চাপা
+pa ত ,কার্যাবলির কয়টি ek & 1
+্রশ্ন-৪১, Economics শব্দটি কোন শব্দ থেকে এসেছে? 98845 eg a a ads ys
+উত্তর: Economics Bh শব্দ ৮০০৭ থেকে এসেছে। | প্রশ্ন-১২. গৌরনীতি ও সুশাসনকে নাগরিকতা বিষয়ক বিজ্ঞান বলা হয় কেন?
+৪২. জনবিজ্ঞানের ইংরেজি প্রতিশব্দ কোনটি? রশ্ন-১৩. সমাজকর্ম পেশায় দক্ষতার ভিত্তি বহুমাত্রিক_
+উত্তর, জনবিজ্ঞানের ইংরেজি প্রতিশব্দ Rel Demography. কর চির রর ধা
+্রশ্ন-৪৩. জনবিজ্ঞান কী ধরনের তথ্য প্রকাশ করে? প্রশ-১৪. মনোবিজ্ঞানের বিষয়বস্তুর মুল কেন্দ্রবিন্দু হলো বিচিত্র এবং
+উত্তর: জনবিজ্ঞান মূলত জনসংখ্যা সংশ্লিষ্ট বিভিন্ন তত্ব নিয়ে সুশঙ্খল | বহুমুখী মানব আচরখ- ব্যাখ্যা করো।
+গাণিতিক ও পরিসংখ্যানিক তথ্য প্রকাশ করে। রশ্“-১৫. সাংবাদিকতা পেশার ধারণা দাও।
+্রশ্ন-৪৪. চিকিৎসা ক্ষেত্রে .সমাজকর্মের প্রধান ধারণা কী? ্রশ্ন-১৬. সমাজকর্ম এবং চিকিৎসা পেশার সম্পর্ক লেখ।
+উত্তর: চিকিৎসা ক্ষেত্রে সমাজকর্মের প্রধান ধারণা হলো চিকিৎসা সমাজকর্ম | প্রশ্ন-১৭. মনোবিজ্ঞান বলতে কী বোঝায়?
+এবং মনোচিকিতসা সমাজকর্ম। ; ্রশ্ন-১৮, পৌরনীতি হলো নাগরিকতার বিজ্ঞান_ ব্যাখ্যা PC |
+রশ্ন-৪৫. কোনটির মাধ্যমে সমাজের মানুষের আইনগত অধিকার ও  প্রশ্ন-১৯, সমাজকর্মের সাথে অর্থনীতির বৈসাদৃশ্য ব্যাখ্যা করো। -
+সামগ্রিক নিরাপতা নিশ্চিত হয়? ্রশ্ন-২০. সমাজকমীর নিকট সমাজবিজ্ঞানের জ্ঞান প্রয়োজন কেন? ৮৩
+উত্তর; আইনগত পেশার মাধ্যমে সমাজের মানুষের আইনগত অধিকার | প্শ্ন-২১. সমাজবিজ্ঞান 'সামাজিক কয়া-গতিক্িয়া' ধারণাটিকে অধিক উর
+ও সামগ্রিক নিরাপত্তা নিশ্চিত হয়। ুত্ দেয় কেন? ; ০০ ret
+্রশ্“-৪৬. আইন পেশায় frye ব্যত্তিবর্গকে কী বলা হয়? ৃ ১ 9 5 pam
+উত্তর: আইন পেশায় নিযুস্ত ্যস্তিবর্গকে আইনজীবী বলা হয়। উপরের অনুধাবনমূলক প্রশ্নগুলো তুমি ইতোমধ্যেই উদ্দীপকসহ সৃজনশীল | নু
+PY প্রশ্নোত্তরে অনুশীলন করেছ। পরীক্ষায় নিশ্চিত কমন পেতে নিচের Ss
+্রয্-৪৭. আইন পেশার প্রধান sep Noe =
+উত্তর: আইন পেশার প্রধান দিক হলো আইনজীবীরা সাহায্যার্থী মানুষের | Mtr SMS অনুশীলন sear) hl, (inde iia
+সমস্যা সমাধানপূর্বক তাদের স্বার্থ ও অধিকার সংরক্ষণে নিবেদিত থাকা। || প্রশ্ন-২২. সমাজবিজ্ঞানকে কেন সমাজের বিজ্ঞান বলা হয়? 4
+পরশ্ন-৪৮, কোনটি পেশাগত সমাজকর্মের.একটি অন্যতম হাতিয়ার হিসেবে | উত্তর: সমাজবিজ্ঞানের মাধ্যমে সমাজের বিজ্ঞানভিত্তিক বিশ্লেষণ ও
+কাজ করে? অধ্যয়ন করা হয় বলে এটিকে সমাজের বিজ্ঞান বলা হয়| ,
+উত্তর: সামাজিক আইন পেশাগত সমাজকর্মের একটি অন্যতম হাতিয়ার | সমাজবিজ্ঞান মানুষের সামাজিক কর্মকাণ্ডের বিজ্ঞান। এই শাস্ত্রে প্রধান
+রশ্-৪৯. আধুনিক সমাজকর্ম অপরাধ এবং কিশোর অপরাধ নিরসনে কার্যাবলি, উরবিনযাস, পরতিষঠান-ু্ঠান, সামাজিক ও আচরণ, সামাজিক
+শাস্তির পরিবর্তে কোন ব্যবস্থাকে অধিক গুরুত্ব দান' করে? | আন্তরকরিয়া, মিথস্কিয়া, সামাজিক পরিবর্তন প্রভৃতি স্মাজবিজ্ঞানের আলোচ্য
+উত্তর: আধুনিক সমাজকর্ম অপরাধ এবং কিশোর অপরাধ- নিরসনে | বিষয়। এককথায় বলা চলে সমাজবিজ্ঞান সমাজের বিজ্ঞানভিভিক অধ্যয়ন।
+শান্তির প্ররিবর্তে সংশোধনমূলক ব্যবস্থাকে অধিক গুরুত্ব দান করে। ্রশ্ন-২৩. সমাজকর্ম ও সমাজবিজ্ঞান আলাদা কেন? .
+প্র সমাজকর্ম ও সাংবাদিকতা পেশীর সম্পর্ক; সমাজকর্ণ জ্ঞানের বিভিন্ন | উত্তর: সমাজকর্ম এবং সমাজবিজ্ঞান সামাজিক বিজ্ঞানের হওয়া সত্বেও
+ধা ও পেশার সমবিত যোগ cer টে সা বিজ এটি ক বিন a, সমালক হচ্ছে সপ
+এব = Soe Th এ জ্ঞান। অন্যদিকে, হচ্ছে সম্প্‌ৎ
+রে we ks os a tk Be
+‘ Ge . 'করে তা দূরীকরণের চালায়। : ¢
+as lp set ee ORNS | সমাজকে বিশেষণ করে। আবার স্মাজকর্ম একটি নবীন পেশা।
+: : :] অন্যদিকে, সমাজবিজ্ঞান হলো সমাজ উৎপত্তির সাথে সম্পর্কিত একটি
+রন-৫১. আধুনিক সমাজকর্ম পেশার মূল লক্ষ্য ক? | বিজ্ঞান। সুতরাং দেখা যাচ্ছে, এ দুটি বিষয় এক নয়।
+উতর: আধুনিক সমাজকর্ম পেশার মূল লক্ষ্য মানুষকে সকল প্রকার প্রতিকূল | এ : লা
+পরিস্থিতি থেকে মুস্ত রার্যকর পরিবেশ সৃষ্টি করা। ৬৯৬-1-5842155
+রশ্ন-৫২, কোন পেশা সমাজের সার্বিক চিত্র-তুলে ধরতে যথাযথ ভূমিকা রি 19 সালোচ্য বিষয় মানুষ তথা ata আচরণ ও
+৮১ মনোবিজ্ঞানীগণ মানব আচরণের ইতিবাচক ও নেতিবাচক দিক নিয়ে ব্যাপক
+উতর: সাংবাদিকতা পেশা সমাজের সার্বিক চিত তুলে ধরতে যথাযথ A | গবেষণা করে থাকেন। মানবীয় আচরণের পেছনে যে-চালিকাশতি বা. .
+গার SPS Is ee ae i reeset এরিয়া রয়েছে লে সঙ্গে আলা বর
+রর Pao "৯ বন রাং দেখা ' তথা আচরণই মনোবিজ্ঞানের
+€) aaa | pi ক প্রশ্ন ও উত্তর | os eee oe .
+রশ্ন-১, জনবিজ্ঞান বলতে রী বোঝায়? FT বো St) | প্রশ্“-২৫, বিজ্ঞান বলতে কী বোঝ? /রু বো, র বো. ১৯/ .
+রশ্ন-২, মনোবিজ্ঞানকে কেন সামাজিক বিজ্ঞান বলা হয়? উত্তর: সাধারণভাবে কোনো বিশেষ শ্রেণির FB বা ঘটনা সম্বন্ধে পর্যবেক্ষণ
+/ রা, রো, Pt বো, £ নে! 5৮/] বা পরীক্ষণের ভিত্তিতে অর্জিত সুসংবদ্ধ বিশেষ জ্ঞানকে বিজ্ঞান্‌ বলা হয়।
+রশ্ন-৩. সামাজিক বিজ্ঞান বলতে কী বোঝায়? 1. | বিজ্ঞান হচ্ছে এমন 'একটি বিশেষ জ্ঞান যা পর্যবেক্ষণ ও পরীক্ষণের উপর
+/ লো, % বো, ঠ রো, র রে: 2৮ ফরুদ রে১%/] নির্ভরশীল । বিজ্ঞানী পারের মতে, বিজ্ঞান একটি বিশেষ জ্ঞান যা সুসংবদ্ধ .
 
-‎fea Bis ladle 8 Issue ‏هقط هنا | امات يمرجه جرعنا‎ Bilas?
+---
 
-‎bd‏ تضامن ‎BeIH‏ متها ‎Bk Id)‏ علطا ‎Blk‏ :فتك بورجهنا
+## Page 19
 
-‎PL lade Sk ‏وتشحتطاما‎ qoP Bielable ‏لؤااهلها تهت‎
-
-‎| ‏إجتصرود‎ Ica} lake? © Ibis) ‏نيع لماه علطي‎ Wels) ‏إكزغهلا‎ ‘BG
-
-‎| Os ‏جاغدا‎ Bllels? ‏بوزخهلا‎ bce} [bled (lbiablelis 6 ‏درعا‎
-
-‎| ‏رعق‎ DALY Bleinto een ‏كلم ع‎
-
-‎diel ‏ملب‎ stale O lodnbdlo ‏دتما دلغلها-كاقاطا'‎ leo) “Le
-
-‎[lab dipole | tlle ‏خض‎ bola b2ihlts ‏كز تسا‎ bin lodalBls ‏دإج ةط دا‎
-
-‎AR
-
-‎JORIS Whlle llllo® SdI ‏علاجاك‎ |
-
-‎. ‏و رجهلا‎ Jee laltele 8 :
-
-‏لأإج هلها ‎Blk labia Place‏ |/24 قغذ' 4 قشل" ليذ قط ‎tb‏ 8/ | ما"
-‎BAN Las Wa) Bog‏ علط ‎BIB‏ ,غل, 8 بر ‎QBS BAG BHI‏
-‎Bick Kgl‏ يوملعاناتط ‎Bloda Bota © [lke LLMBT BHAI & Olek‏ دعر ‎١‏ ها
-
-‎| ROBIB slasle Glos Biy|enb IMs lle ‏هاه عله زماط نظ‎ | el
-Bib [Olek Mille Ulele sblaliielle 5 ibbelie Bab] OBO ladiisle
-‏همقلا علسزعاضي تيع‎ isd|eDb| lbh JAPAIC\ | Ie ‏جاتمالفسل‎ BD} belgie
-Blo) ‏ه‎ Mele ‏عليه‎ SIH) ‏رعرع‎ IH] 8.٠ aSato-Bldln ‏عقاف‎
-‎pallie feblaiele | 82d ielpeleltn Bio. ‏ختكته‎ Rylelleld ‏لهاع يام‎
-
-‎—
-
-‎١ HRs) BLP ible Bd fabled fli fel leap ke sa
-
-‎8 fubloliele ‘| S2@ ‏إطتمتههاتط علشثاهر‎ bea ‏عكارزطوعرلع‎ bIlatn
-yale | blbib) Plasle ‏خا زاج هفرتساظ ارط تفط‎ ladle Bpblaile
-
-‏لا علا فاضي 5 ‎Ubip Jblalcle ‘Loner‏ ذملاغ يال 5 علعالعلنا
-‎Svbllecle BlacBle leabl-b 9‏ |
-
-‎BIG Ib’ Be tedule blato‏ علعزتها : ‎MIlbliele [flelele GG‏ عادشلحظ
-لالتعا ‎[Bixeblaliele‏ علساظ ‎Peele dh) BAIS) Bojdedic 8١‏ هلا
-ملاظ ‎sdlellte) aviele‏ وها ‎poleab|-fe ٠١ bleabl-fe [Te‏ جاجتخاتمظ
-‎Bioditele “aliele‏ لطع ‎Sbb‏ حرتماظ ‎feb‏ ,8 خللكظم | ‎Bedlaliele Biblio‏
-هل مركم ‎BISA jeblaliele © blepb|-b | BID‏ ورور ‎Heb}‏ دتما
-775ب ‎Hi Qiebedle‏
-‎BHIO0 blembl-fe 8 hpeblaliele‏
-
-‎Pop’
-‎cE
-‎1 00
-|B Joti ‏علعماض >آماا‎ Db llecblls ‏ملعلا‎ lkcde|4) 8 ‏علج اإهاطي‎
-1 Bll ‏جإظدلا‎ PIbvele ‏علج رهاظ‎
-, [66 ‏مطل‎ 8) BY | [Bid
-RbUb) BET, Budleablelo LIA 6 ‏فعا‎ Olle [eden
-5 [9G 187 tt ‏مطل"‎ bf ‏لك زغل" يط تغل'‎ | Bid
-
-‎RD | Arb Lleb Iho
-[6 ‏قط" عد قط‎ 9 Sw) yw) i | Be
-
-‎Yo 'w Sw yw if
-
-‏علوازواطيراتناظ ‎BOYebsh fled‏ جفرتلكا «رتخإهادرائلها ‎Rit‏
-‏هارا[ ‎deste‏ جلظدل| ازه |
-
-‎a
-
-‎“OS
-‎“OK
-
-‎“66
-
-‎LG ‏مهد" 2 مغر‎ Uh] | Seb [Geld Jobb ‏8و هادا زط هه ز1ماظ‎
-S wry:
-
-‎4
-
-‎| PSI
-Meters
-
-‎ely , ١ ‏هلئا‎ Web ‏عامل زط هلعا هابتشا حلهادا‎ {be
-‏رين‎ eee Ble Baga ‏هلفقم‎ 8 ly ble | ain
-‏يريا‎ Bes bio 9 Ob ‏اولظ‎ ba ae GOWE lade dalle B
-TPM ateerie ‏طتماتضل'‎ big slide ba ‏علطلهارج هكلم‎ adielo
-Ry A ‏حلوااهاطتولظ‎ War lave ‏عللءاهلعلاز يلاها‎ so7le BleIbIBIIo
-hae Yi) Me] Blokes ‘Melle WRIA ‏عالسازعاف‎ ‘jlddl
-7 le hoblte | ‏عالتطعلطلك مإمجزلج‎ Ogee [lle eblatiele
-5 | Bib ‏علطللها‎
-‎"Eile ‏جز روطلا‎ Babe La bl ‏هلكا علدم ازع‎ Buble 19g,
-‏لبا لتقا‎ —toloab|lodh Pa Ida BUDIEA ‏قن -ج4' علعارماطترزنا‎
-by | bell Bb Malle Kets
-ig? ‏حزرج«زعااطاظا‎ pda fbedrialiele Blble) ‏علاتسلاج اماك‎ Wheslty
-Ci ee ‏اطاط ورد حبق‎ Stej8 ale Ha ‘ail
-leh) ‏ما مزعي‎ dloebsl2le BedBa Bale) Woadiy | ta)
-
-‎bh,
-
-‎lle le Lb iy ‏ها‎ De Ilo feblalile (flee
-
-‎١ fbloltele ‏طلخا‎ [ab ‏خلته | هاده‎
-
-‎Weab|-b | ‏إجهفاتملظ منهذه‎ diolitelle
+১৮৮ পাঞ্জেরী সমাজবর্ম প্রথম পত্র প্র একাদশ-্বাদখ ৫.
+বব
+পর্যবেক্ষণ, পরীক্ষণ এবং যুত্তিতর্কের মাধ্যমে অর্জন করা যায়। সুতরাং বলা | দেয়। এক্ষেত্রে বিভিন্ন ধরনের সংশোধনমূলক কার্যক্রম, যেমন--
+পুরাণ এ বের মেল a পতিত We TE প্যারোল, কিশোর আদালত গ্রভৃতিতে সমাজকমীরা কাজ করে am
+জ্ঞান ও জ্ঞান অর্জনের বাস্তব গ্রকিয়া। এক্ষেত্রে সংশোধনমূলক সেবায় সমাজকর্মী ছাড়াও আইনজীবীরা দি
+pire থাকেন শী
+রশ্ন-২৬. মানবতাবাদী সেবা হিসেবে চিকিৎসা পেশার ধারণা দাও। ভুমিকা পালন করে থাকেন।
+উত্তর; চিকিতসা পেশা একটি মানবতাবাদী সেবা ও পেশা হিসেবে বিবেচিত। ্রশ্ন-২৮. সমাজবর্মের জানের উৎস হলো মনোবিজ্ঞান-_ ব্যাখ্যা করো
+গ্রাচীনকাল থেকে মানবসেবার একটি ৮১১91 উত্তর: মানুষের আচরণ সম্পর্কিত জান দান করে মনোবিজ্ঞান সমাউন
+যে কোনো ধরনের অসুস্থতা থেকে মুক্ত রাখা যার প্রেক্ষিতে চিকিৎসা | সহায়তা করে। টবে
+পেশার উদ্ভব হয়। মানুষের জৈবিক প্রক্রিয়া কর্মক্ষম ও সচল রাখার জন্য | সমাজকর্ম হণো সুসংগঠিত সাহায্যদান পদ্ধতি। মানুষের সুপ্ত
+যেসব চাহিদা ও প্রয়োজন গুরণের দরকার হয়, সেসব পূরণ করতে | বিকাশ, সামাজিক ডুমিকা গালন, ক্ষমতার উন্নয়ন এবং an
+চিকিৎসা পেশা সাহায্য করে। পরিবেশের সড়ো সামগসাবিধানে সহায়তা করা সমাজকর্মের মল লক
+্রশ্ন-২৭. সমাজকর্ম ও আইন পেশায় সংশৌধনমূলক ব্যবস্থার গুরুত্ব সঙ্গে Aare a Bais মিল বলেছেন, 'মানুমের বাতি 1
+তুলে ধরো। ও সামাজিক সম্পর্ক বুঝতে হলে তার মানসিক বৃত্তি ও প্রকৃতি fara
+উত্তর: বর্তমানে আইন পেশা ও আধুনিক সমাজকর্ম অপরাধ এবং কিশোর | প্রয়োজন' । মানব বিকাশ ও আচরণ সমাজকমীদের জ্ঞানের অপরিহার্য ঈ
+অপরাধ নিরসনে শাস্তির পরিবর্তে সংশোধনমূলক ব্যবস্থাকে বেশি গুরুত্ব | যা মনোবিজ্ঞান অধ্যয়নে অর্জন করা যায়। | [অঙ্গ
+a ... জনা nee টি জা ...
+(€ (কত ৫ Baers oe অয় সবধরনের ও“ পরের উতর করতে পর
+১. নৃবিজ্ঞান সম্পর্কে ধারণা দাও। /7 বো, ? বো. /ছ বে যু বো ১৮/ | ৭. অর্থনীতি সম্পর্কে ধারণা দাও। শি
+২. সমাজকর্ম ও নৃবিজ্ঞানের জ্ঞানের মধ্যে নিবিড় সম্পর্ক রয়েছে_ [ot রো, ছি রো, লু বো, 2 লো, হক,
+বিশ্লেষণ করো। ' [৮ সমাজকমীদের জন্য অর্থনীতির জ্ঞানের প্রয়োজনীয়তা নিষেধ!
+৩. মনোবিজ্ঞান সম্পর্কে ধারণা দাও। Bal | /1 বো, £ বো, ত বো, 2 বো, 1 বো! 5% =
+—— /সক্ল বোর ১: ৪! লে, ₹ বো. চ বো, ব বে! 2] ৯. জনবিজ্ঞানের ধারণা ব্যাখ্যা করো। /র নো, র বো! 5%
+জা ৪. মনোবিজ্ঞান ও সমাজকর্ের মধ্যকার পারস্পরিক সম্পর্ক বিশ্লেষণ | ১০" সমাজকমীদের জন্য জনবিজ্ঞানের ITE আবশ্যকতা বিশে
+Py করো | Fer লোড ১৯/ করো | ot নো, / নো, 1? বো, যু রো /5% 4
+৯1৫. সমাজক্মীদের জন্য TEI জ্ঞানের প্রয়োজনীয়তা মূল্যায়ন ++. Seer নীতি হল ওজন জানিজালর পুরু নিযে
+E করো। AL, FM, EM, ব বো ১৮/ ১২, ১2
+a" মনোবিজ্ঞান ART মধ্যকার COMPO FAHEY করো। ১৩. সমাজকর্ম ও চিকিৎসা পেশার পারস্পরিক সম্পর্ক মূল্যায়ন করো।
+অধ্যায়ের PISA তথয, পরীক্ষার আগে যার উপর চোখ বুলিয়ে নেওয়া প্রয়োজন বা অবশ্যই মনে রাখতে হবে এমন বিষয়সমূহ এখানে ্ুঁ টি
+একনজরে দেওয়া হয়েছে। যাতে তোমরা গুরুূর্ণ তথ্যগুলো হজে আত্মস্থ করে নিজেকে আত্মবিশ্বাসী করে তুলতে পারো । . ইস
+e eeu ee লি টে
+জর সমাজকর্ম ও জ্ঞানের বিভিন্ন শাখা; a সর সমাজকর্ম ও নৃ-বিজ্ঞান::. .. i
+সমাজকর্ম সামাজিক বিজ্ঞানের একটি গুরুত্বপূর্ণ rat | সমাজকর্ম কোনো | সমাজকর্ম ও নৃ-বিজ্ঞান সামাজিক বিজ্ঞানের অত
+মৌলিক বিজ্ঞান নয়, জার abate একটি. সমন্বিত রূপ। বি ক্রমবিকাশ এবং 753
+মানুষের নানামুখী সমস্যার সমাধান এবং কল্যান সাধনের জন্য | আলোচনা করে। নৃ-বিজ্ঞান ও সমাজকর্ম উভয়ের উপজীব্য বিষয়
+যে জ্ঞান প্রয়োজন তার অধিকাংশই সমাজকর্ম অন্যান্য বিজ্ঞান থেকে | সমাজ সমাজের * কর্ণ ভাটির য় হলো
+আহরণ করেছে। এজন্যই জ্ঞানের বিভিন্ন শাখার. সাথে সমাজকর্মের ॥ সমাজের মানুষ এবং তাদের কর্ম ও আচরণ | আবার সমাজকর্মের
+গভীর সম্পর্ক বিদ্যমান। এই সম্পর্কের প্রতি লক্ষ রেখেই VERS, এ. | জ্ঞানের অন্যতম মৌলিক উৎস হলো নৃ-বিজ্ঞান। নৃবিজ্ঞান অধ্যয়নের ৷
+. ফ্রিল্যান্ডর বলেছেন, “সমাজকর্ম এর জ্ঞান ও BUGS রাষ্ট্রবিজ্ঞান, | মাধ্যমে সমাজকমীরা সমাজ ও সংস্কৃতির বিভিন্ন দিক সম্পর্কে জ্ঞান
+: . মনোবিজ্ঞান, সমাজবিজ্ঞান, অর্থনীতি, চিকিৎসাবিদ্যা, মনোচিকিৎসা, নৃ- | অর্জনে সক্ষম হয় যা তাদের সমাজে উদ্ভুত সমস্যা সমাধানে সহায়তার
+তন্তু, জীববিদ্যা, ইতিহাস ও' দর্শনশাস্তর থেকে আহরণ করে সমন্বয় |. মাধ্যমে মানুষের কল্যাণ সাধনে ভূমিকা রাখে। এজন্য বলা যায় সমাজকর্ম
+সাধনের মাধ্যমে নিজস্ব একটি বিজ্ঞান গড়ে তুলেছে” | ও নৃ-বিজ্ঞান পরস্পর সম্পর্কিত। | |
+জ্ম সমাজকর্ম ও সমাজবিজ্ঞান: দিত সমাজকর্ম ও মনোবিজ্ঞান; সমাজকর্ম এবং পৌরনীতি ও সুশাসন
+: সমাজকর্ম ও সমাজবিজ্ঞান হলো সামাজিক বিজ্ঞানের শাখা। | সমাজকর্মের set মনোবিজ্ঞানের অবিচ্ছেদ্য স:
+গা দিক রি শী সজো জান রর
+্। সমাজ ও সামাজিক সম্পর্ককে কেন্দ্র করে উভয়ের বিষয়বনত stones vail Pacha ties WONT সহায়তা Aes
+গড়ে উঠেছে। সমাজবিজ্ঞান সমাজ ও সামাজিক সম্পর্কের বিজ্ঞানসম্মত | মনোবিজ্ঞান বাহিক আচরণ বিশ্লেষণ কে করে- গড়ে ছে!
+৮৮ cea কাদে টি, lis তত হাক আচরণ বিশ্লেষণ করে মানবীয় আচরণের পেছনে যে ;
+- অন্যদিকে, সমাজকর্ম সামাজিক সম্পর্কের পর্যায়ে সৃষ্ট সমস্যা ্াত্তরীণ চালনাশস্তি রয়েছে তার অনুসন্ধান করে! সমাজকর্ম মানুষের
+সমাধান দিয়ে আলোচনা করে এবং সেসব 'সমস্যা সমাধানে মানুষকে | পারস্পরিক আচার-আচরণ ও ক্রিয়-প্তিক্রিয়া থেকে সৃষ্ট সমস্যা ও তার |
+সাহায্য করে। তাছাড়া সমাজকর্ম ও সমাজবিজ্ঞান উভয়ের লক্ষ্য হলো | সমাধান নিয়ে আলোচনা করে। তাছাড়া মনোবিজ্ঞানের জ্ঞান সমাজকমীদের |
+মানুষের কল্যাণ সাধনে সহায়তা করা। এজন্য এ দুটি বিষয়ের মধ্যে | সমাজে উদ্ভুত বিভিন্ন মানবীয় ও সামাজিক সমস্যা সমাধানে সহায়তা করে
+ঘনিষ্ঠ সম্পর্ক বিদ্যমান। | থাকে। তাই সমাজকর্মের সাথে মনোবিজ্ঞানের ঘনিষ্ঠ সম্পর্ক ATR)
